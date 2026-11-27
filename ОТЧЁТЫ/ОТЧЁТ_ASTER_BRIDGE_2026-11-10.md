@@ -1,3 +1,12 @@
+---
+id: ASTER-01
+status: DO-NOT-SEND
+severity: Low
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+blocker: Low не маппится на in-scope impact, EV $0
+---
+
 # Aster Bridge (AstherusVault) — отчёт ревью (2026-11-10)
 
 ## Объект

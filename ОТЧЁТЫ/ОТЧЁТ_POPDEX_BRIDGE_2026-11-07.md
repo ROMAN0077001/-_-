@@ -1,3 +1,12 @@
+---
+id: POPDEX-01
+status: DO-NOT-SEND
+severity: Low
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+blocker: нет программы/контакта, privileged keys вне скоупа
+---
+
 # PopDEX Bridge — отчёт исследования (2026-11-07)
 
 ## Объект

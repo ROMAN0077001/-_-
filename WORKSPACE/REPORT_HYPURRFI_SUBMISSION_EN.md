@@ -1,3 +1,12 @@
+---
+id: HYPURRFI-P9
+status: VERDICT-SEND
+severity: Medium (conditional)
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+blocker: нужен свежий live-rerun и подпись перед отправкой
+---
+
 # [MEDIUM, conditional] HypurrFi WHYPE oracle path accepts stale Pyth HYPE/USD prices without a maximum-age check
 
 **Protocol:** HypurrFi Pooled Markets, an Aave V3 fork  

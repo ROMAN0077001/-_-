@@ -1,3 +1,12 @@
+---
+id: MORPHO-PT
+status: FP
+severity: Info
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+note: артефакт evidence, не oracle-баг (factor16_resolution.json)
+---
+
 # Morpho PT-kHYPE-24SEP2026 — final disposition: DO NOT SEND
 
 **Final validation date:** 2026-11-25  

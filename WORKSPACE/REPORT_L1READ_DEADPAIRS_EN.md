@@ -1,3 +1,12 @@
+---
+id: L1READ-census
+status: DO-NOT-SEND
+severity: Low/Info
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+blocker: вне in-scope impact, EV $0
+---
+
 # FINAL DISPOSITION — HyperEVM L1Read frozen-pair census: DO-NOT-SEND
 
 **Final audit date:** 2026-11-24  

@@ -1,3 +1,12 @@
+---
+id: STRATO-01
+status: VERDICT-SEND
+severity: Medium (conditional)
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+note: в тексте ниже статус 24.11 — DO-NOT-SEND «как новая уязвимость»; реестр 27.11 — VERDICT-SEND (отправка как informational/precendent, честная формулировка про отсутствие гейта)
+---
+
 # НАХОДКА: STRATO CDP / LendingPool — оракул без enforcement свежести (+ неверная семантика timestamp)
 
 > **ФИНАЛЬНЫЙ СТАТУС 24.11.2026: DO-NOT-SEND как новая уязвимость.** Техническое наблюдение подтверждено, но оно уже публично описано в issue #5297; PR #5308 добавил `priceMaxAge`, PR #5386 явно откатил его по issue #5365, где выбрали manual pause и отложили автоматизацию. Честная классификация — Informational/Low, ожидаемая выплата $0. Старые данные и Severity Medium ниже — исторический черновик. Актуальный итог: `WORKSPACE/REPORT_STRATO_ORACLE_SUBMISSION_EN.md`.

@@ -125,6 +125,10 @@ Looping contracts compile successfully with `forge test --via-ir`; the repositor
 - `crypto_lab/tmp/hyperlend_isolated_20261125/hyperlend-isolated/`
 - `crypto_lab/tmp/hyperlend_isolated_20261125/looping-contracts/`
 - `crypto_lab/tmp/hyperlend_isolated_20261125/audits/`
+
+> 2026-11-27: три каталога выше удалены при чистке tmp (750M): `hyperlend-isolated/` и
+> `looping-contracts/` — git-клоны, восстанавливаются `git clone`; `audits/` — вендорные PDF.
+> Остальное (снапшоты, api_*.json, verified_pair_sources, audit_text, скрипты) на месте.
 - `crypto_lab/tmp/hyperlend_isolated_20261125/audit_text/`
 - `crypto_lab/tmp/hyperlend_isolated_20261125/snapshot_isolated.mjs`
 - `crypto_lab/tmp/hyperlend_isolated_20261125/reconstruct_isolated_positions.mjs`

@@ -1,3 +1,12 @@
+---
+id: STARGATE-INTENTPOOL
+status: NEEDS-MORE
+severity: Low/Info (не маппится)
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+blocker: нет живого деплоя IntentPoolNative; KYC — решение юзера
+---
+
 # Stargate IntentPool — scope/submission verdict 2026-11-25
 
 ## 1. Scope check (Immunefi Stargate, last updated 24 Nov 2026)

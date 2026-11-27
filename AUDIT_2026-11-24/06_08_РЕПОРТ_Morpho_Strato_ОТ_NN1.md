@@ -1,3 +1,12 @@
+---
+id: MORPHO-USD
+status: HOLD
+severity: Low/Info
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+blocker: KYC Cantina, до 03.12
+---
+
 # 06+08 — Аудит репортов Morpho и STRATO (NN1, 2026-11-24)
 
 <!-- КТО ДЕЛАЛ: оба субагента (волна 1 «РЕП-MO», «РЕП-ST»; волна 2 объединённый) погибли по квоте subagent_account_limited — аудит выполнен NN1 напрямую. Strato-замер live НЕ ВЫПОЛНЕН (RPC недоступен с машины, см. 02). Морфо-замер live — 23.11 23:20Z (см. 02). -->

@@ -1,3 +1,12 @@
+---
+id: ACROSS-01
+status: DO-NOT-SEND
+severity: Low/Info
+updated: 2026-11-27
+registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
+blocker: вне in-scope impact, EV $0
+---
+
 # ФИНАЛЬНАЯ ПРОВЕРКА · Across Solana MulticallHandler
 
 **Статус на 24.11.2026: FINAL DO-NOT-SEND.**  
