@@ -1,10 +1,10 @@
 ---
 id: LISTA-PYTH
-status: NEEDS-MORE
+status: FP
 severity: Info
 updated: 2026-11-27
 registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
-blocker: живой путь цены не через PythOracle; нужен адрес реального потребителя
+note: followup 27.11 опроверг гипотезу — см. crypto_lab/tmp/lista_pyth_followup_20261127/NOTES.md
 ---
 
 # LISTA-PYTH — getPriceUnsafe без гейта свежести (репо), live-путь другой
@@ -30,6 +30,15 @@ blocker: живой путь цены не через PythOracle; нужен а�
 сравнение publishTime с ts блока. Сейчас: все три oracle-прокси реверсят latestRoundData.
 
 ## Что нужно для вердикта
+
+> **Followup 27.11 (криптовая проверка) — ВЕРДИКТ: FP.**
+> Клон `0xa5e8…ffbf` — не заглушка, а живая реализация BtcOracle (`peek` → ResilientOracle
+> `0xf3af…c750`). У ResilientOracle есть гейт свежести: `timeDeltaTolerance = 360` c
+> (`ResilientOracle.sol:231`). Все три фида BTCB (Chainlink/Binance/RedStone) свежие (<60 c).
+> Ungated `PythOracle.sol` нигде не задействован. Доказательства и скрипты:
+> `crypto_lab/tmp/lista_pyth_followup_20261127/` (NOTES.md, s1–s3).
+> Хвост: для BBTC/FDUSD/solvBTC/weETH/wstETH оракулы на 0xf3af не вскрывались (Pyth в их
+> конфигах не упомянут) — при желании дособрать getTokenConfig'ом.
 1. Найти живого потребителя, который реально читает PythOracle (`lista` скрипты, dashboard).
 2. Если есть — rerun probe на этом адресе: age publishTime против ts блока.
 3. Определить программу (Lista на BSC — есть ли Immunefi/иммунити-контест), решить по EV.
