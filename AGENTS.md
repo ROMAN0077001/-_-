@@ -36,6 +36,7 @@
 | Лендинг/CDP: займ под раздутый/фейковый залог («воздух») | `lending-airloan-assessment` |
 | Оракулы: OracleManager/адаптеры, staleness, decimal-баги | `oracle-path-analysis` |
 | Kava Lend / Compound-fork cToken / ERC4626: инфляция interest-index | `kava-class-scan` |
+| Инвариантный фаззинг Medusa по протоколу с исходниками | `medusa-invariant-hunting` |
 | Valve / Steam / HackerOne Valve, Steam API | `valve-bug-bounty` |
 
 Правило приоритета: при верификации унаследованного пакета ведёт `bounty-claim-verification`, `valve-bug-bounty`/`crypto-exploit-hunting` добавляют специфику программы. При пересечении (лендинг+оракул) читать оба скила: `lending-airloan-assessment` → `oracle-path-analysis` (Door 1) → `kava-class-scan` (Door 3).
