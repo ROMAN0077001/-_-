@@ -1,7 +1,7 @@
 {
   "name": "valve-bounty-toolkit",
-  "version": "0.4.0",
-  "description": "Bug bounty + crypto exploit hunting workflow: Valve/Steam, DeFi lending airloan assessment, oracle path analysis, Kava-class interest-index inflation, hack-news verification, live scope checks, fuzzing methodology.",
+  "version": "0.5.0",
+  "description": "Bug bounty + crypto exploit hunting workflow: Valve/Steam, DeFi lending airloan assessment, oracle path analysis, Kava-class interest-index inflation, hack-news verification, Medusa invariant fuzzing campaigns, live scope checks.",
   "author": {
     "name": "ragim + ZCode"
   },
