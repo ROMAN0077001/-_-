@@ -1,0 +1,964 @@
+{
+  "status": "partial",
+  "files": 237,
+  "compiler": {
+    "version": "0.7.6+commit.7338295f"
+  },
+  "contractName": [
+    "contracts/SwapRouter02.sol:SwapRouter02"
+  ],
+  "evmVersion": "istanbul",
+  "optimization": "true/1000000",
+  "viaIR": null,
+  "sourcesInMetadata": 63,
+  "list": [
+    {
+      "rel": "metadata.json",
+      "len": 48305
+    },
+    {
+      "rel": "sources\\contracts\\SwapRouter02.sol",
+      "len": 788
+    },
+    {
+      "rel": "sources\\contracts\\V2SwapRouter.sol",
+      "len": 3905
+    },
+    {
+      "rel": "sources\\contracts\\V3SwapRouter.sol",
+      "len": 9474
+    },
+    {
+      "rel": "sources\\contracts\\base\\ApproveAndCall.sol",
+      "len": 5092
+    },
+    {
+      "rel": "sources\\contracts\\base\\ImmutableState.sol",
+      "len": 573
+    },
+    {
+      "rel": "sources\\contracts\\base\\OracleSlippage.sol",
+      "len": 8251
+    },
+    {
+      "rel": "sources\\contracts\\libraries\\Constants.sol",
+      "len": 612
+    },
+    {
+      "rel": "sources\\contracts\\base\\MulticallExtended.sol",
+      "len": 1003
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\ISwapRouter02.sol",
+      "len": 447
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IV2SwapRouter.sol",
+      "len": 1576
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IV3SwapRouter.sol",
+      "len": 3104
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IApproveAndCall.sol",
+      "len": 2564
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IImmutableState.sol",
+      "len": 448
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IOracleSlippage.sol",
+      "len": 1421
+    },
+    {
+      "rel": "sources\\contracts\\libraries\\UniswapV2Library.sol",
+      "len": 3660
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IMulticallExtended.sol",
+      "len": 1528
+    },
+    {
+      "rel": "sources\\contracts\\base\\PeripheryPaymentsExtended.sol",
+      "len": 1117
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\token\\ERC20\\IERC20.sol",
+      "len": 2696
+    },
+    {
+      "rel": "sources\\contracts\\base\\PeripheryValidationExtended.sol",
+      "len": 377
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\drafts\\IERC20Permit.sol",
+      "len": 2115
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\token\\ERC721\\IERC721.sol",
+      "len": 4584
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\introspection\\IERC165.sol",
+      "len": 786
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\libraries\\FullMath.sol",
+      "len": 5114
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\libraries\\SafeCast.sol",
+      "len": 1048
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\libraries\\TickMath.sol",
+      "len": 8638
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\base\\Multicall.sol",
+      "len": 964
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\libraries\\Path.sol",
+      "len": 2787
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\base\\SelfPermit.sol",
+      "len": 2003
+    },
+    {
+      "rel": "sources\\contracts\\base\\PeripheryPaymentsWithFeeExtended.sol",
+      "len": 1019
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IPeripheryPaymentsExtended.sol",
+      "len": 1599
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\libraries\\BytesLib.sol",
+      "len": 4200
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\libraries\\LowGasSafeMath.sol",
+      "len": 1696
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\base\\BlockTimestamp.sol",
+      "len": 428
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\token\\ERC721\\IERC721Metadata.sol",
+      "len": 682
+    },
+    {
+      "rel": "sources\\@uniswap\\v2-core\\contracts\\interfaces\\IUniswapV2Pair.sol",
+      "len": 2424
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\IUniswapV3Pool.sol",
+      "len": 809
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\IMulticall.sol",
+      "len": 705
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\libraries\\PoolAddress.sol",
+      "len": 1820
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\token\\ERC721\\IERC721Enumerable.sol",
+      "len": 936
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryPayments.sol",
+      "len": 2459
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\ISelfPermit.sol",
+      "len": 3882
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IPeripheryPaymentsWithFeeExtended.sol",
+      "len": 1283
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\libraries\\OracleLibrary.sol",
+      "len": 9340
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryValidation.sol",
+      "len": 297
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\IERC721Permit.sol",
+      "len": 1459
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\libraries\\TransferHelper.sol",
+      "len": 2538
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\external\\IWETH9.sol",
+      "len": 376
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPoolInitializer.sol",
+      "len": 1162
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryImmutableState.sol",
+      "len": 574
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\libraries\\CallbackValidation.sol",
+      "len": 1471
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryPaymentsWithFee.sol",
+      "len": 1984
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPeripheryPayments.sol",
+      "len": 1424
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolState.sol",
+      "len": 6510
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolEvents.sol",
+      "len": 5964
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolActions.sol",
+      "len": 6304
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolImmutables.sol",
+      "len": 1811
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPeripheryImmutableState.sol",
+      "len": 419
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPeripheryPaymentsWithFee.sol",
+      "len": 1182
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\callback\\IUniswapV3SwapCallback.sol",
+      "len": 1293
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolDerivedState.sol",
+      "len": 2602
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolOwnerActions.sol",
+      "len": 1188
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\INonfungiblePositionManager.sol",
+      "len": 8604
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-periphery\\contracts\\interfaces\\external\\IERC20PermitAllowed.sol",
+      "len": 1203
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\base\\ApproveAndCall.sol",
+      "len": 5092
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\base\\ImmutableState.sol",
+      "len": 573
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\base\\MulticallExtended.sol",
+      "len": 1003
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\base\\OracleSlippage.sol",
+      "len": 8251
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\base\\PeripheryPaymentsExtended.sol",
+      "len": 1117
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\base\\PeripheryPaymentsWithFeeExtended.sol",
+      "len": 1019
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\base\\PeripheryValidationExtended.sol",
+      "len": 377
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IApproveAndCall.sol",
+      "len": 2564
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IImmutableState.sol",
+      "len": 448
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IMulticallExtended.sol",
+      "len": 1528
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IOracleSlippage.sol",
+      "len": 1421
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IPeripheryPaymentsExtended.sol",
+      "len": 1599
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IPeripheryPaymentsWithFeeExtended.sol",
+      "len": 1283
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\ISwapRouter02.sol",
+      "len": 447
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IV2SwapRouter.sol",
+      "len": 1576
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\interfaces\\IV3SwapRouter.sol",
+      "len": 3104
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\libraries\\Constants.sol",
+      "len": 612
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\libraries\\UniswapV2Library.sol",
+      "len": 3660
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\SwapRouter02.sol",
+      "len": 788
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\V2SwapRouter.sol",
+      "len": 3905
+    },
+    {
+      "rel": "sources\\contracts\\swap-router-contracts\\V3SwapRouter.sol",
+      "len": 9474
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\SwapRouter02.sol",
+      "len": 788
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\cryptography\\ECDSA.sol",
+      "len": 3895
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\drafts\\EIP712.sol",
+      "len": 4705
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\drafts\\ERC20Permit.sol",
+      "len": 2664
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\math\\SafeMath.sol",
+      "len": 7217
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\token\\ERC20\\ERC20.sol",
+      "len": 10781
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\utils\\Context.sol",
+      "len": 941
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\utils\\Counters.sol",
+      "len": 1511
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\libraries\\BitMath.sol",
+      "len": 2790
+    },
+    {
+      "rel": "sources\\@uniswap\\v3-core\\contracts\\libraries\\TickBitmap.sol",
+      "len": 4112
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IQuoter.sol",
+      "len": 2791
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IQuoterV2.sol",
+      "len": 4958
+    },
+    {
+      "rel": "sources\\contracts\\lens\\Quoter.sol",
+      "len": 6713
+    },
+    {
+      "rel": "sources\\contracts\\lens\\QuoterV2.sol",
+      "len": 10433
+    },
+    {
+      "rel": "sources\\contracts\\libraries\\PoolTicksCounter.sol",
+      "len": 4148
+    },
+    {
+      "rel": "sources\\contracts\\test\\ImmutableStateTest.sol",
+      "len": 268
+    },
+    {
+      "rel": "sources\\contracts\\test\\MockTimeSwapRouter.sol",
+      "len": 562
+    },
+    {
+      "rel": "sources\\contracts\\test\\OracleSlippageTest.sol",
+      "len": 1788
+    },
+    {
+      "rel": "sources\\contracts\\test\\PoolTicksCounterTest.sol",
+      "len": 530
+    },
+    {
+      "rel": "sources\\contracts\\test\\TestERC20.sol",
+      "len": 301
+    },
+    {
+      "rel": "sources\\contracts\\test\\TestMulticallExtended.sol",
+      "len": 590
+    },
+    {
+      "rel": "sources\\contracts\\test\\TestUniswapV3Callee.sol",
+      "len": 2085
+    },
+    {
+      "rel": "sources\\@uniswap\\v2-core\\contracts\\interfaces\\IUniswapV2Callee.sol",
+      "len": 159
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\IMixedRouteQuoterV1.sol",
+      "len": 3844
+    },
+    {
+      "rel": "sources\\contracts\\interfaces\\ITokenValidator.sol",
+      "len": 2682
+    },
+    {
+      "rel": "sources\\contracts\\lens\\MixedRouteQuoterV1.sol",
+      "len": 9506
+    },
+    {
+      "rel": "sources\\contracts\\lens\\TokenValidator.sol",
+      "len": 6636
+    },
+    {
+      "rel": "sources\\node_modules\\@openzeppelin\\contracts\\drafts\\IERC20Permit.sol",
+      "len": 2115
+    },
+    {
+      "rel": "sources\\node_modules\\@openzeppelin\\contracts\\introspection\\IERC165.sol",
+      "len": 786
+    },
+    {
+      "rel": "sources\\node_modules\\@openzeppelin\\contracts\\token\\ERC20\\IERC20.sol",
+      "len": 2696
+    },
+    {
+      "rel": "sources\\node_modules\\@openzeppelin\\contracts\\token\\ERC721\\IERC721.sol",
+      "len": 4584
+    },
+    {
+      "rel": "sources\\node_modules\\@openzeppelin\\contracts\\token\\ERC721\\IERC721Enumerable.sol",
+      "len": 936
+    },
+    {
+      "rel": "sources\\node_modules\\@openzeppelin\\contracts\\token\\ERC721\\IERC721Metadata.sol",
+      "len": 682
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v2-core\\contracts\\interfaces\\IUniswapV2Pair.sol",
+      "len": 2424
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\IUniswapV3Pool.sol",
+      "len": 809
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\callback\\IUniswapV3SwapCallback.sol",
+      "len": 1293
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolActions.sol",
+      "len": 6304
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolDerivedState.sol",
+      "len": 2602
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolEvents.sol",
+      "len": 5964
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolImmutables.sol",
+      "len": 1811
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolOwnerActions.sol",
+      "len": 1188
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolState.sol",
+      "len": 6510
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\libraries\\FullMath.sol",
+      "len": 5114
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\libraries\\LowGasSafeMath.sol",
+      "len": 1696
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\libraries\\SafeCast.sol",
+      "len": 1048
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-core\\contracts\\libraries\\TickMath.sol",
+      "len": 8638
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\base\\BlockTimestamp.sol",
+      "len": 428
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\base\\Multicall.sol",
+      "len": 964
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryImmutableState.sol",
+      "len": 574
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryPayments.sol",
+      "len": 2459
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryPaymentsWithFee.sol",
+      "len": 1984
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\base\\PeripheryValidation.sol",
+      "len": 297
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\base\\SelfPermit.sol",
+      "len": 2003
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\IERC721Permit.sol",
+      "len": 1459
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\IMulticall.sol",
+      "len": 705
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\INonfungiblePositionManager.sol",
+      "len": 8604
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPeripheryImmutableState.sol",
+      "len": 419
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPeripheryPayments.sol",
+      "len": 1424
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPeripheryPaymentsWithFee.sol",
+      "len": 1182
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\IPoolInitializer.sol",
+      "len": 1162
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\ISelfPermit.sol",
+      "len": 3882
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\external\\IERC20PermitAllowed.sol",
+      "len": 1203
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\interfaces\\external\\IWETH9.sol",
+      "len": 376
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\libraries\\BytesLib.sol",
+      "len": 4200
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\libraries\\CallbackValidation.sol",
+      "len": 1471
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\libraries\\OracleLibrary.sol",
+      "len": 9340
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\libraries\\Path.sol",
+      "len": 2787
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\libraries\\PoolAddress.sol",
+      "len": 1820
+    },
+    {
+      "rel": "sources\\node_modules\\@uniswap\\v3-periphery\\contracts\\libraries\\TransferHelper.sol",
+      "len": 2538
+    },
+    {
+      "rel": "sources\\SwapRouter02.sol",
+      "len": 787
+    },
+    {
+      "rel": "sources\\V2SwapRouter.sol",
+      "len": 3904
+    },
+    {
+      "rel": "sources\\V3SwapRouter.sol",
+      "len": 9473
+    },
+    {
+      "rel": "sources\\base\\ApproveAndCall.sol",
+      "len": 5091
+    },
+    {
+      "rel": "sources\\base\\ImmutableState.sol",
+      "len": 572
+    },
+    {
+      "rel": "sources\\base\\MulticallExtended.sol",
+      "len": 1002
+    },
+    {
+      "rel": "sources\\base\\OracleSlippage.sol",
+      "len": 8250
+    },
+    {
+      "rel": "sources\\base\\PeripheryPaymentsExtended.sol",
+      "len": 1116
+    },
+    {
+      "rel": "sources\\base\\PeripheryPaymentsWithFeeExtended.sol",
+      "len": 1018
+    },
+    {
+      "rel": "sources\\base\\PeripheryValidationExtended.sol",
+      "len": 376
+    },
+    {
+      "rel": "sources\\interfaces\\IApproveAndCall.sol",
+      "len": 2563
+    },
+    {
+      "rel": "sources\\interfaces\\IImmutableState.sol",
+      "len": 447
+    },
+    {
+      "rel": "sources\\interfaces\\IMulticallExtended.sol",
+      "len": 1527
+    },
+    {
+      "rel": "sources\\interfaces\\IOracleSlippage.sol",
+      "len": 1420
+    },
+    {
+      "rel": "sources\\interfaces\\IPeripheryPaymentsExtended.sol",
+      "len": 1598
+    },
+    {
+      "rel": "sources\\interfaces\\IPeripheryPaymentsWithFeeExtended.sol",
+      "len": 1282
+    },
+    {
+      "rel": "sources\\interfaces\\ISwapRouter02.sol",
+      "len": 446
+    },
+    {
+      "rel": "sources\\interfaces\\IV2SwapRouter.sol",
+      "len": 1575
+    },
+    {
+      "rel": "sources\\interfaces\\IV3SwapRouter.sol",
+      "len": 3103
+    },
+    {
+      "rel": "sources\\libraries\\Constants.sol",
+      "len": 611
+    },
+    {
+      "rel": "sources\\libraries\\UniswapV2Library.sol",
+      "len": 3659
+    },
+    {
+      "rel": "sources\\lib\\oz-v3.4-solc-0.7\\contracts\\drafts\\IERC20Permit.sol",
+      "len": 2115
+    },
+    {
+      "rel": "sources\\lib\\oz-v3.4-solc-0.7\\contracts\\introspection\\IERC165.sol",
+      "len": 786
+    },
+    {
+      "rel": "sources\\lib\\oz-v3.4-solc-0.7\\contracts\\token\\ERC20\\IERC20.sol",
+      "len": 2696
+    },
+    {
+      "rel": "sources\\lib\\oz-v3.4-solc-0.7\\contracts\\token\\ERC721\\IERC721.sol",
+      "len": 4584
+    },
+    {
+      "rel": "sources\\lib\\oz-v3.4-solc-0.7\\contracts\\token\\ERC721\\IERC721Enumerable.sol",
+      "len": 936
+    },
+    {
+      "rel": "sources\\lib\\oz-v3.4-solc-0.7\\contracts\\token\\ERC721\\IERC721Metadata.sol",
+      "len": 682
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\V2SwapRouter.sol",
+      "len": 3905
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\V3SwapRouter.sol",
+      "len": 9474
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\base\\ApproveAndCall.sol",
+      "len": 5092
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\base\\ImmutableState.sol",
+      "len": 573
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\base\\MulticallExtended.sol",
+      "len": 1003
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\base\\OracleSlippage.sol",
+      "len": 8251
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\base\\PeripheryPaymentsExtended.sol",
+      "len": 1117
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\base\\PeripheryPaymentsWithFeeExtended.sol",
+      "len": 1019
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\base\\PeripheryValidationExtended.sol",
+      "len": 377
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IApproveAndCall.sol",
+      "len": 2564
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IImmutableState.sol",
+      "len": 448
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IMulticallExtended.sol",
+      "len": 1528
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IOracleSlippage.sol",
+      "len": 1421
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IPeripheryPaymentsExtended.sol",
+      "len": 1599
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IPeripheryPaymentsWithFeeExtended.sol",
+      "len": 1283
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\ISwapRouter02.sol",
+      "len": 447
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IV2SwapRouter.sol",
+      "len": 1576
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\interfaces\\IV3SwapRouter.sol",
+      "len": 3104
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\libraries\\Constants.sol",
+      "len": 612
+    },
+    {
+      "rel": "sources\\src\\pkgs\\swap-router-contracts\\contracts\\libraries\\UniswapV2Library.sol",
+      "len": 3660
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v2-core\\contracts\\interfaces\\IUniswapV2Pair.sol",
+      "len": 2424
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\IUniswapV3Pool.sol",
+      "len": 809
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\callback\\IUniswapV3SwapCallback.sol",
+      "len": 1293
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolActions.sol",
+      "len": 6304
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolDerivedState.sol",
+      "len": 2602
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolEvents.sol",
+      "len": 5964
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolImmutables.sol",
+      "len": 1811
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolOwnerActions.sol",
+      "len": 1188
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\interfaces\\pool\\IUniswapV3PoolState.sol",
+      "len": 6510
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\libraries\\FullMath.sol",
+      "len": 5121
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\libraries\\LowGasSafeMath.sol",
+      "len": 1696
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\libraries\\SafeCast.sol",
+      "len": 1048
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-core\\contracts\\libraries\\TickMath.sol",
+      "len": 8645
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\base\\BlockTimestamp.sol",
+      "len": 428
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\base\\Multicall.sol",
+      "len": 964
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\base\\PeripheryImmutableState.sol",
+      "len": 574
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\base\\PeripheryPayments.sol",
+      "len": 2459
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\base\\PeripheryPaymentsWithFee.sol",
+      "len": 1984
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\base\\PeripheryValidation.sol",
+      "len": 297
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\base\\SelfPermit.sol",
+      "len": 2003
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\IERC721Permit.sol",
+      "len": 1459
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\IMulticall.sol",
+      "len": 705
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\INonfungiblePositionManager.sol",
+      "len": 8565
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\IPeripheryImmutableState.sol",
+      "len": 419
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\IPeripheryPayments.sol",
+      "len": 1424
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\IPeripheryPaymentsWithFee.sol",
+      "len": 1182
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\IPoolInitializer.sol",
+      "len": 1162
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\ISelfPermit.sol",
+      "len": 3882
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\external\\IERC20PermitAllowed.sol",
+      "len": 1203
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\interfaces\\external\\IWETH9.sol",
+      "len": 376
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\libraries\\BytesLib.sol",
+      "len": 4200
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\libraries\\CallbackValidation.sol",
+      "len": 1471
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\libraries\\OracleLibrary.sol",
+      "len": 9340
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\libraries\\Path.sol",
+      "len": 2787
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\libraries\\PoolAddress.sol",
+      "len": 1820
+    },
+    {
+      "rel": "sources\\src\\pkgs\\v3-periphery\\contracts\\libraries\\TransferHelper.sol",
+      "len": 2538
+    }
+  ]
+}

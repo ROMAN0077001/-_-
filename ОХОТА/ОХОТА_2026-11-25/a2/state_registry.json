@@ -1,0 +1,92 @@
+﻿{
+ "registry": "0xe10b6f6b275de231345c20d14ab812db62151b00",
+ "startedUtc": "2026-11-24T22:49:17Z",
+ "codeBytes": 2332,
+ "paused": false,
+ "owner()": "ERR execution reverted",
+ "getBeacon()": "ERR execution reverted",
+ "admin()": "ERR execution reverted",
+ "upgrader()": "ERR execution reverted",
+ "implementation()": "0xb35490d6f9163de4f80d88dc75c3516eb64c5ae2",
+ "roles": {
+  "DEFAULT_ADMIN_ROLE": {
+   "hash": "0x0000000000000000000000000000000000000000000000000000000000000000",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "MINTER_ROLE": {
+   "hash": "0x9f2df0fed2c77648de5860a4cc508cd0818c85b8b8a1ab4ceeef8d981c8956a6",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "BURNER_ROLE": {
+   "hash": "0x3c11d16cbaffd01df69ce1c404f6340ee057498f5f00246190ea54220576a848",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "PAUSER_ROLE": {
+   "hash": "0x65d7a28e3265b37a6474929f336521b332c1681b933f6cb9f3376673440d862a",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "TOKEN_DEPLOYER_ROLE": {
+   "hash": "0x5f077d4e72bed5b3b14877559c782788e60c3fbb27bf29d3586097d8fa36bbeb",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "BEACON_UPGRADER_ROLE": {
+   "hash": "0x5ab8bd28475e0dc8d5764e9ce50f85ffe2f14ec40c5b74e45f541485ad510c39",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "FACTORY_UPGRADER_ROLE": {
+   "hash": "0xb4e5de7340a2fee2ff9be79f5ec0e8feae4b633bc8cc663711520e08f24984f8",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "MULTIPLIER_UPDATER_ROLE": {
+   "hash": "0x7158cf42e4a4f01c5456c8d75cdbd375748d45e9db7e812f5bcd18844122b615",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "METADATA_UPDATER_ROLE": {
+   "hash": "0x7f5260842512b02356ff92de24be96e7e1aac2e234d9371b076ac2b4cddda61e",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "BLOCKER_ROLE": {
+   "hash": "0x8f2e0057cd5e35397007bcc8f5418f73dd64cc6e4073a0276563f247c3079037",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "ADMIN_BURNER_ROLE": {
+   "hash": "0x25e7ebc863fa4efd16243c82323b71f247c0cf439aca64c51b84a74afb738936",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "TOKEN_PAUSER_ROLE": {
+   "hash": "0xe95e22ec6dbf4c911d1fae59680a3e9cb71dd35b3a1c697d232e4b01a8ff30a2",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "ORACLE_PAUSER_ROLE": {
+   "hash": "0x155fc2c2b00b801014447f9d3a1522625740f8e592e4c0b0bb7c5867c150aa11",
+   "enumerable": false,
+   "members": null,
+   "adminRole": "0x0000000000000000000000000000000000000000000000000000000000000000"
+  }
+ },
+ "finishedUtc": "2026-11-24T22:49:51Z"
+}

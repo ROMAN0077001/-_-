@@ -1,0 +1,56 @@
+{
+  "status": "full",
+  "files": 10,
+  "compiler": {
+    "version": "0.8.33+commit.64118f21"
+  },
+  "contractName": [
+    "src/AccessControlsRegistry.sol:AccessControlsRegistry"
+  ],
+  "evmVersion": "cancun",
+  "optimization": "true/200",
+  "viaIR": null,
+  "sourcesInMetadata": 9,
+  "list": [
+    {
+      "rel": "metadata.json",
+      "len": 11531
+    },
+    {
+      "rel": "sources\\src\\AccessControlsRegistry.sol",
+      "len": 1767
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\access\\AccessControl.sol",
+      "len": 7028
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\access\\IAccessControl.sol",
+      "len": 3343
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\proxy\\beacon\\IBeacon.sol",
+      "len": 473
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\Context.sol",
+      "len": 963
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\introspection\\ERC165.sol",
+      "len": 879
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\introspection\\IERC165.sol",
+      "len": 871
+    },
+    {
+      "rel": "sources\\src\\Roles.sol",
+      "len": 930
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IAccessControlsRegistry.sol",
+      "len": 629
+    }
+  ]
+}

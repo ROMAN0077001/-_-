@@ -1,0 +1,15 @@
+======================================================================
+Captured: 2026-10-21T22:15:23.555Z (start) / 2026-10-21T22:15:24.771Z (end)
+Command:  curl -sS -D - https://api.steampowered.com/ISteamWebAPIUtil/GetServerInfo/v1/
+Exit:     0
+Duration: 1216 ms
+======================================================================
+HTTP/1.1 200 OK
+Server: nginx
+Content-Type: application/json; charset=UTF-8
+Expires: Wed, 21 Oct 2026 22:15:25 GMT
+Date: Wed, 21 Oct 2026 22:15:25 GMT
+Content-Length: 71
+Connection: keep-alive
+
+{"servertime":1792620925,"servertimestring":"Wed Oct 21 15:15:25 2026"}

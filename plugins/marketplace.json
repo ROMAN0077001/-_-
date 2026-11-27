@@ -1,0 +1,19 @@
+{
+  "name": "dev-valve-bounty-toolkit",
+  "plugins": [
+    {
+      "name": "valve-bounty-toolkit",
+      "source": "./valve-bounty-toolkit",
+      "version": "0.4.0",
+      "description": "Bug bounty + crypto exploit hunting workflow: Valve/Steam, DeFi lending airloan assessment, oracle path analysis, Kava-class interest-index inflation, hack-news verification, live scope checks, fuzzing methodology.",
+      "displayName": "Valve Bounty Toolkit",
+      "displayName_i18n": {
+        "zh-CN": "Valve 漏洞赏金工具包"
+      },
+      "description_i18n": {
+        "zh-CN": "Valve/Steam 漏洞赏金工作流：实时 HackerOne 范围检查、安全侦察工具、继承声明验证与报告规范。"
+      },
+      "category": "developer-tools"
+    }
+  ]
+}

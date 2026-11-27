@@ -1,0 +1,663 @@
+[
+  {
+    "sha": "65071f721083dd093bd1519249f8a4e5f0a7d651",
+    "node_id": "C_kwDOKPs1NNoAKDY1MDcxZjcyMTA4M2RkMDkzYmQxNTE5MjQ5ZjhhNGU1ZjBhN2Q2NTE",
+    "commit": {
+      "author": {
+        "name": "MathisGD",
+        "email": "74971347+MathisGD@users.noreply.github.com",
+        "date": "2026-11-23T18:08:29Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-11-23T18:08:29Z"
+      },
+      "message": "Merge pull request #135 from morpho-org/devin/1794908792-align-protocol-ci\n\nci: enforce protocol verification baseline",
+      "tree": {
+        "sha": "bc54f7556f57d822303c9859369a31191fad9363",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/bc54f7556f57d822303c9859369a31191fad9363"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/65071f721083dd093bd1519249f8a4e5f0a7d651",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJrBIEdCRC1aQ7uu5UhlAAAwNEQADq0+4TkpRB+ls9isQA3/svK\nHeQ+StEIAJbDPy8kyk1rZL0E77hpBuPsJ+s2fPYg3oUSALMcG6AMollHw2w/j7AD\nULNT+3xZdWN4CaUmmTcipCA+buDJ5APZXKFVVb+3gWiKkpX+sAblDB5KRjg9dymE\nHBctwztwgKZhux+w/ZIdJEIknLsGRl/2VaUN1o1lQ5/yYv4HW6WaINTgBnlW6aAi\nZBlkoZoeu0tYSAZoxwxqtXIssP5TvZeNKX4xFzfBy0I+j8Ja7f55SJJN4o3ga43f\nmrVMkHMmAMh86/YyoZ9FnZBbp/zTmdcTNohJ7PEvImYaf2UCJ8+tHfjVAqMLvXcO\nJGQBUF/CM+Mu4295pUfwFMxTt7ib1wWkuvZhFLnBF8Tc8kPDVn9E1TAOfyE/GgZj\nC4VuBIza2iMDSnBDxPQt3rZEoH3G4HY11sbRsBVTGlDV/YwhCmEZz4PWsv5E+Sh3\n74qyk+51i9eerJx6h6vnxRYTVDbbY/QJYIArdNM7Zv2ElzzppahbA+tVIyzzq9cx\nFn/4pODJe92c9PGAHT+sdFWUTPG5FRwXGpGa4PMJsraoHErmJPiV83HrK/XyE/XD\n94qptU0MVb7OHsryi8IP9qO1QGsEK27LUioEImNQ6mGzWw85/oXIbBbvAof/kfBx\nLIybIUR/S+0mzJZMmZMR\n=o+MZ\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree bc54f7556f57d822303c9859369a31191fad9363\nparent a6fff8bab1255baed052694935aa04998aafb50b\nparent 589aef654792a319b96e677531dc8b66ce2a5786\nauthor MathisGD <74971347+MathisGD@users.noreply.github.com> 1795457309 +0100\ncommitter GitHub <noreply@github.com> 1795457309 +0100\n\nMerge pull request #135 from morpho-org/devin/1794908792-align-protocol-ci\n\nci: enforce protocol verification baseline",
+        "verified_at": "2026-11-23T18:08:29Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/65071f721083dd093bd1519249f8a4e5f0a7d651",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/65071f721083dd093bd1519249f8a4e5f0a7d651",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/65071f721083dd093bd1519249f8a4e5f0a7d651/comments",
+    "author": {
+      "login": "MathisGD",
+      "id": 74971347,
+      "node_id": "MDQ6VXNlcjc0OTcxMzQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/74971347?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/MathisGD",
+      "html_url": "https://github.com/MathisGD",
+      "followers_url": "https://api.github.com/users/MathisGD/followers",
+      "following_url": "https://api.github.com/users/MathisGD/following{/other_user}",
+      "gists_url": "https://api.github.com/users/MathisGD/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/MathisGD/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/MathisGD/subscriptions",
+      "organizations_url": "https://api.github.com/users/MathisGD/orgs",
+      "repos_url": "https://api.github.com/users/MathisGD/repos",
+      "events_url": "https://api.github.com/users/MathisGD/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/MathisGD/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a6fff8bab1255baed052694935aa04998aafb50b",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/a6fff8bab1255baed052694935aa04998aafb50b",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/a6fff8bab1255baed052694935aa04998aafb50b"
+      },
+      {
+        "sha": "589aef654792a319b96e677531dc8b66ce2a5786",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/589aef654792a319b96e677531dc8b66ce2a5786",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/589aef654792a319b96e677531dc8b66ce2a5786"
+      }
+    ]
+  },
+  {
+    "sha": "589aef654792a319b96e677531dc8b66ce2a5786",
+    "node_id": "C_kwDOKPs1NNoAKDU4OWFlZjY1NDc5MmEzMTliOTZlNjc3NTMxZGM4YjY2Y2UyYTU3ODY",
+    "commit": {
+      "author": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:59:22Z"
+      },
+      "committer": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:59:22Z"
+      },
+      "message": "ci: harmonize 10k fuzz runs and update AGENTS.md",
+      "tree": {
+        "sha": "bc54f7556f57d822303c9859369a31191fad9363",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/bc54f7556f57d822303c9859369a31191fad9363"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/589aef654792a319b96e677531dc8b66ce2a5786",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgH3zfEIRD+/xWYbNjrrFZOUFiEK\nnMldQIXBT7FK6M/acAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQIBg24uTpjovGauEVS326u5ZASIJD9JPK2s6wqyg2Te5Grf08hiodcPswwgnI6DqZX\n7qeSAd8ELnz/SEsJjc3go=\n-----END SSH SIGNATURE-----",
+        "payload": "tree bc54f7556f57d822303c9859369a31191fad9363\nparent cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9\nauthor Adrien Husson <2977+adhusson@users.noreply.github.com> 1795453162 +0100\ncommitter Adrien Husson <2977+adhusson@users.noreply.github.com> 1795453162 +0100\n\nci: harmonize 10k fuzz runs and update AGENTS.md\n",
+        "verified_at": "2026-11-23T16:59:27Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/589aef654792a319b96e677531dc8b66ce2a5786",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/589aef654792a319b96e677531dc8b66ce2a5786",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/589aef654792a319b96e677531dc8b66ce2a5786/comments",
+    "author": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9"
+      }
+    ]
+  },
+  {
+    "sha": "cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9",
+    "node_id": "C_kwDOKPs1NNoAKGNlYzQxODQ0NWJlNWM5ZGE1ZjljMGEyNWIxZjZhOWZkMWJmMmI4Zjk",
+    "commit": {
+      "author": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:29:30Z"
+      },
+      "committer": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:29:30Z"
+      },
+      "message": "ci: combine forge build --sizes --locked into a single step",
+      "tree": {
+        "sha": "b1bf168519faa605e8716f39cdc1d82bb16fc848",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/b1bf168519faa605e8716f39cdc1d82bb16fc848"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgH3zfEIRD+/xWYbNjrrFZOUFiEK\nnMldQIXBT7FK6M/acAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQOB6RCNrvfx48DRWHTG2h1WO/6tvYsDp/mPLm+yGUWztedTTzDL7FQX7mJ/GjjSeR+\nyLnMdNeFXwIKwQ3ldYlw4=\n-----END SSH SIGNATURE-----",
+        "payload": "tree b1bf168519faa605e8716f39cdc1d82bb16fc848\nparent c57cf397c67e6c04086a210fcf9d23b853544105\nauthor Adrien Husson <2977+adhusson@users.noreply.github.com> 1795451370 +0100\ncommitter Adrien Husson <2977+adhusson@users.noreply.github.com> 1795451370 +0100\n\nci: combine forge build --sizes --locked into a single step\n",
+        "verified_at": "2026-11-23T16:29:34Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/cec418445be5c9da5f9c0a25b1f6a9fd1bf2b8f9/comments",
+    "author": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "c57cf397c67e6c04086a210fcf9d23b853544105",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/c57cf397c67e6c04086a210fcf9d23b853544105",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/c57cf397c67e6c04086a210fcf9d23b853544105"
+      }
+    ]
+  },
+  {
+    "sha": "c57cf397c67e6c04086a210fcf9d23b853544105",
+    "node_id": "C_kwDOKPs1NNoAKGM1N2NmMzk3YzY3ZTZjMDQwODZhMjEwZmNmOWQyM2I4NTM1NDQxMDU",
+    "commit": {
+      "author": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:24:08Z"
+      },
+      "committer": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:24:08Z"
+      },
+      "message": "ci: note Blue-only fuzz override in AGENTS.md and align forge.yml step names",
+      "tree": {
+        "sha": "570aab9d7f4feaf5912d60d1910bee4f78fab49a",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/570aab9d7f4feaf5912d60d1910bee4f78fab49a"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/c57cf397c67e6c04086a210fcf9d23b853544105",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgH3zfEIRD+/xWYbNjrrFZOUFiEK\nnMldQIXBT7FK6M/acAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQBYGHqTJc5BRgoB+zzDOE+MNVMDcToAtMEX2d5S6/4qY7tHWdcJr+3kVa0921hnszl\ncA6F1I/TPj+e4MBwK93Qo=\n-----END SSH SIGNATURE-----",
+        "payload": "tree 570aab9d7f4feaf5912d60d1910bee4f78fab49a\nparent 95ff8c87915947d9ff7dbe89c2cca39e00ff01b1\nauthor Adrien Husson <2977+adhusson@users.noreply.github.com> 1795451048 +0100\ncommitter Adrien Husson <2977+adhusson@users.noreply.github.com> 1795451048 +0100\n\nci: note Blue-only fuzz override in AGENTS.md and align forge.yml step names\n",
+        "verified_at": "2026-11-23T16:24:12Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/c57cf397c67e6c04086a210fcf9d23b853544105",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/c57cf397c67e6c04086a210fcf9d23b853544105",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/c57cf397c67e6c04086a210fcf9d23b853544105/comments",
+    "author": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "95ff8c87915947d9ff7dbe89c2cca39e00ff01b1",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/95ff8c87915947d9ff7dbe89c2cca39e00ff01b1",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/95ff8c87915947d9ff7dbe89c2cca39e00ff01b1"
+      }
+    ]
+  },
+  {
+    "sha": "95ff8c87915947d9ff7dbe89c2cca39e00ff01b1",
+    "node_id": "C_kwDOKPs1NNoAKDk1ZmY4Yzg3OTE1OTQ3ZDlmZjdkYmU4OWMyY2NhMzllMDBmZjAxYjE",
+    "commit": {
+      "author": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:18:50Z"
+      },
+      "committer": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-23T16:18:50Z"
+      },
+      "message": "ci: report legacy tests directly as forge-old",
+      "tree": {
+        "sha": "ec2745be5d2d7e6ea1c685e413bf737e4711eb47",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/ec2745be5d2d7e6ea1c685e413bf737e4711eb47"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/95ff8c87915947d9ff7dbe89c2cca39e00ff01b1",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgH3zfEIRD+/xWYbNjrrFZOUFiEK\nnMldQIXBT7FK6M/acAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQIvabVzBByjiWToqvUKxBwWPNWD1mkyC7OdwEFAwFxj6LGOOK7irfcmdO8OlwVilkm\nzzEBi+WKjPiNGGLWI/QQM=\n-----END SSH SIGNATURE-----",
+        "payload": "tree ec2745be5d2d7e6ea1c685e413bf737e4711eb47\nparent 9d34faa7df11e44c7e89446e2c1dc228725a291e\nauthor Adrien Husson <2977+adhusson@users.noreply.github.com> 1795450730 +0100\ncommitter Adrien Husson <2977+adhusson@users.noreply.github.com> 1795450730 +0100\n\nci: report legacy tests directly as forge-old\n",
+        "verified_at": "2026-11-23T16:18:54Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/95ff8c87915947d9ff7dbe89c2cca39e00ff01b1",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/95ff8c87915947d9ff7dbe89c2cca39e00ff01b1",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/95ff8c87915947d9ff7dbe89c2cca39e00ff01b1/comments",
+    "author": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "9d34faa7df11e44c7e89446e2c1dc228725a291e",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/9d34faa7df11e44c7e89446e2c1dc228725a291e",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/9d34faa7df11e44c7e89446e2c1dc228725a291e"
+      }
+    ]
+  },
+  {
+    "sha": "9d34faa7df11e44c7e89446e2c1dc228725a291e",
+    "node_id": "C_kwDOKPs1NNoAKDlkMzRmYWE3ZGYxMWU0NGM3ZTg5NDQ2ZTJjMWRjMjI4NzI1YTI5MWU",
+    "commit": {
+      "author": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-21T00:04:32Z"
+      },
+      "committer": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-21T00:04:32Z"
+      },
+      "message": "morpho rpc key",
+      "tree": {
+        "sha": "e8d231944ed7149341af81ca6b109b84e288122d",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/e8d231944ed7149341af81ca6b109b84e288122d"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/9d34faa7df11e44c7e89446e2c1dc228725a291e",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgH3zfEIRD+/xWYbNjrrFZOUFiEK\nnMldQIXBT7FK6M/acAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQCOyIN+xNDDYxcQpZlRH/a8ax72+khvXBoPoQ3fziYXmcnDFNlZykEbogyNjFhhBAt\naJS50gH4kZN48cAQIWXws=\n-----END SSH SIGNATURE-----",
+        "payload": "tree e8d231944ed7149341af81ca6b109b84e288122d\nparent 5d9c60f489ccecb697b400873b9a6300164cb80a\nauthor Adrien Husson <2977+adhusson@users.noreply.github.com> 1795219472 +0100\ncommitter Adrien Husson <2977+adhusson@users.noreply.github.com> 1795219472 +0100\n\nmorpho rpc key\n",
+        "verified_at": "2026-11-21T00:04:36Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/9d34faa7df11e44c7e89446e2c1dc228725a291e",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/9d34faa7df11e44c7e89446e2c1dc228725a291e",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/9d34faa7df11e44c7e89446e2c1dc228725a291e/comments",
+    "author": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "5d9c60f489ccecb697b400873b9a6300164cb80a",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/5d9c60f489ccecb697b400873b9a6300164cb80a",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/5d9c60f489ccecb697b400873b9a6300164cb80a"
+      }
+    ]
+  },
+  {
+    "sha": "5d9c60f489ccecb697b400873b9a6300164cb80a",
+    "node_id": "C_kwDOKPs1NNoAKDVkOWM2MGY0ODljY2VjYjY5N2I0MDA4NzNiOWE2MzAwMTY0Y2I4MGE",
+    "commit": {
+      "author": {
+        "name": "MorphoDevin",
+        "email": "devin@morpho.org",
+        "date": "2026-11-20T19:16:35Z"
+      },
+      "committer": {
+        "name": "MorphoDevin",
+        "email": "devin@morpho.org",
+        "date": "2026-11-20T19:16:35Z"
+      },
+      "message": "ci: align formatter checks with review feedback",
+      "tree": {
+        "sha": "06ecdcbc8e36cdbca592fdb87281fd1c92883722",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/06ecdcbc8e36cdbca592fdb87281fd1c92883722"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/5d9c60f489ccecb697b400873b9a6300164cb80a",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgputsKPk8SgTIMtVLpHxIK0SYCs\nHtcnBNwBICLaB++3gAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQMhfow35L42GXMv9hGOUSrt8QCeeVC7SbTwOdDJSFD8/pWAA0GflMQbp216ZtVH0fG\n51p3SwkDp2iYvp0jd4ggA=\n-----END SSH SIGNATURE-----",
+        "payload": "tree 06ecdcbc8e36cdbca592fdb87281fd1c92883722\nparent 84533bb9d811c019679c7712bc1c17e1f118ee4f\nauthor MorphoDevin <devin@morpho.org> 1795202195 +0000\ncommitter MorphoDevin <devin@morpho.org> 1795202195 +0000\n\nci: align formatter checks with review feedback\n",
+        "verified_at": "2026-11-20T19:16:37Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/5d9c60f489ccecb697b400873b9a6300164cb80a",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/5d9c60f489ccecb697b400873b9a6300164cb80a",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/5d9c60f489ccecb697b400873b9a6300164cb80a/comments",
+    "author": {
+      "login": "MorphoDevin",
+      "id": 321822223,
+      "node_id": "U_kgDOEy6eDw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/321822223?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/MorphoDevin",
+      "html_url": "https://github.com/MorphoDevin",
+      "followers_url": "https://api.github.com/users/MorphoDevin/followers",
+      "following_url": "https://api.github.com/users/MorphoDevin/following{/other_user}",
+      "gists_url": "https://api.github.com/users/MorphoDevin/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/MorphoDevin/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/MorphoDevin/subscriptions",
+      "organizations_url": "https://api.github.com/users/MorphoDevin/orgs",
+      "repos_url": "https://api.github.com/users/MorphoDevin/repos",
+      "events_url": "https://api.github.com/users/MorphoDevin/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/MorphoDevin/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "MorphoDevin",
+      "id": 321822223,
+      "node_id": "U_kgDOEy6eDw",
+      "avatar_url": "https://avatars.githubusercontent.com/u/321822223?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/MorphoDevin",
+      "html_url": "https://github.com/MorphoDevin",
+      "followers_url": "https://api.github.com/users/MorphoDevin/followers",
+      "following_url": "https://api.github.com/users/MorphoDevin/following{/other_user}",
+      "gists_url": "https://api.github.com/users/MorphoDevin/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/MorphoDevin/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/MorphoDevin/subscriptions",
+      "organizations_url": "https://api.github.com/users/MorphoDevin/orgs",
+      "repos_url": "https://api.github.com/users/MorphoDevin/repos",
+      "events_url": "https://api.github.com/users/MorphoDevin/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/MorphoDevin/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "84533bb9d811c019679c7712bc1c17e1f118ee4f",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/84533bb9d811c019679c7712bc1c17e1f118ee4f",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/84533bb9d811c019679c7712bc1c17e1f118ee4f"
+      }
+    ]
+  },
+  {
+    "sha": "84533bb9d811c019679c7712bc1c17e1f118ee4f",
+    "node_id": "C_kwDOKPs1NNoAKDg0NTMzYmI5ZDgxMWMwMTk2NzljNzcxMmJjMWMxN2UxZjExOGVlNGY",
+    "commit": {
+      "author": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-20T12:51:48Z"
+      },
+      "committer": {
+        "name": "Adrien Husson",
+        "email": "2977+adhusson@users.noreply.github.com",
+        "date": "2026-11-20T12:51:48Z"
+      },
+      "message": "note image trust",
+      "tree": {
+        "sha": "b2369e693d16045edfa2d2ebd9c5c02aa0c744f4",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/trees/b2369e693d16045edfa2d2ebd9c5c02aa0c744f4"
+      },
+      "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/git/commits/84533bb9d811c019679c7712bc1c17e1f118ee4f",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN SSH SIGNATURE-----\nU1NIU0lHAAAAAQAAADMAAAALc3NoLWVkMjU1MTkAAAAgH3zfEIRD+/xWYbNjrrFZOUFiEK\nnMldQIXBT7FK6M/acAAAADZ2l0AAAAAAAAAAZzaGE1MTIAAABTAAAAC3NzaC1lZDI1NTE5\nAAAAQIR9rh6XM2q3G9MZ88q4hLCCsOn3+asPKGzQwoxBWl8CjLZ1YpA0v+VW+QjX+JFZY8\n2SZ5hJtsB/8s1MT472yAQ=\n-----END SSH SIGNATURE-----",
+        "payload": "tree b2369e693d16045edfa2d2ebd9c5c02aa0c744f4\nparent dc2ed2d131c2378476823c34c16669d6ceb14080\nauthor Adrien Husson <2977+adhusson@users.noreply.github.com> 1795179108 +0100\ncommitter Adrien Husson <2977+adhusson@users.noreply.github.com> 1795179108 +0100\n\nnote image trust\n",
+        "verified_at": "2026-11-20T12:51:53Z"
+      }
+    },
+    "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/84533bb9d811c019679c7712bc1c17e1f118ee4f",
+    "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/84533bb9d811c019679c7712bc1c17e1f118ee4f",
+    "comments_url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/84533bb9d811c019679c7712bc1c17e1f118ee4f/comments",
+    "author": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "adhusson",
+      "id": 2977,
+      "node_id": "MDQ6VXNlcjI5Nzc=",
+      "avatar_url": "https://avatars.githubusercontent.com/u/2977?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/adhusson",
+      "html_url": "https://github.com/adhusson",
+      "followers_url": "https://api.github.com/users/adhusson/followers",
+      "following_url": "https://api.github.com/users/adhusson/following{/other_user}",
+      "gists_url": "https://api.github.com/users/adhusson/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/adhusson/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/adhusson/subscriptions",
+      "organizations_url": "https://api.github.com/users/adhusson/orgs",
+      "repos_url": "https://api.github.com/users/adhusson/repos",
+      "events_url": "https://api.github.com/users/adhusson/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/adhusson/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "dc2ed2d131c2378476823c34c16669d6ceb14080",
+        "url": "https://api.github.com/repos/morpho-org/morpho-blue-oracles/commits/dc2ed2d131c2378476823c34c16669d6ceb14080",
+        "html_url": "https://github.com/morpho-org/morpho-blue-oracles/commit/dc2ed2d131c2378476823c34c16669d6ceb14080"
+      }
+    ]
+  }
+]

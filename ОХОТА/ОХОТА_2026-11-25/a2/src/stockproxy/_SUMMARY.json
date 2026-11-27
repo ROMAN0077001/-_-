@@ -1,0 +1,56 @@
+{
+  "status": "partial",
+  "files": 10,
+  "compiler": {
+    "version": "0.8.33+commit.64118f21"
+  },
+  "contractName": [
+    "lib/openzeppelin-contracts-upgradeable/lib/openzeppelin-contracts/contracts/proxy/beacon/BeaconProxy.sol:BeaconProxy"
+  ],
+  "evmVersion": "prague",
+  "optimization": "true/200",
+  "viaIR": null,
+  "sourcesInMetadata": 9,
+  "list": [
+    {
+      "rel": "metadata.json",
+      "len": 7065
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\proxy\\beacon\\BeaconProxy.sol",
+      "len": 2311
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC1967.sol",
+      "len": 637
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\proxy\\ERC1967\\ERC1967Utils.sol",
+      "len": 6238
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\proxy\\Proxy.sol",
+      "len": 2697
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\proxy\\beacon\\IBeacon.sol",
+      "len": 473
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\Address.sol",
+      "len": 6803
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\Errors.sol",
+      "len": 896
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\LowLevelCall.sol",
+      "len": 5505
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\StorageSlot.sol",
+      "len": 4182
+    }
+  ]
+}

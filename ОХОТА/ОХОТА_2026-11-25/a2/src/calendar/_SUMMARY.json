@@ -1,0 +1,36 @@
+{
+  "status": "full",
+  "files": 5,
+  "compiler": {
+    "version": "0.8.26+commit.8a97fa7a"
+  },
+  "contractName": [
+    "src/TradingCalendar.sol:TradingCalendar"
+  ],
+  "evmVersion": "cancun",
+  "optimization": "true/200",
+  "viaIR": null,
+  "sourcesInMetadata": 4,
+  "list": [
+    {
+      "rel": "metadata.json",
+      "len": 11480
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\access\\Ownable.sol",
+      "len": 3102
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\access\\Ownable2Step.sol",
+      "len": 2476
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\utils\\Context.sol",
+      "len": 963
+    },
+    {
+      "rel": "sources\\src\\TradingCalendar.sol",
+      "len": 9000
+    }
+  ]
+}

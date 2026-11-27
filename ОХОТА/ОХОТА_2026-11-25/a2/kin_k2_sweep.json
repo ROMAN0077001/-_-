@@ -1,0 +1,1402 @@
+{
+ "needle": "46a08c702cf2bb8830b13c4a20c137f0624cc224",
+ "scanned": [
+  {
+   "file": "hyperevm_oracle_scan_20261125.json",
+   "topKeys": [
+    "fetchedAtUTC",
+    "source",
+    "lenderCount",
+    "pages",
+    "failures",
+    "marketCount",
+    "targetAdapter",
+    "targetMatches",
+    "feeds"
+   ],
+   "eqlHits": 0
+  },
+  {
+   "file": "hyperevm_oracle_scan_final_20261125.json",
+   "topKeys": [
+    "fetchedAtUTC",
+    "source",
+    "loadedFiles",
+    "retryResults",
+    "unresolvedLenders",
+    "marketCount",
+    "lenderCount",
+    "targetAdapter",
+    "targetMatches",
+    "feeds"
+   ],
+   "eqlHits": 0
+  },
+  {
+   "file": "hyperevm_flagged_oracles_20261125.json",
+   "topKeys": [
+    "fetchedAtUTC",
+    "totalMarkets",
+    "flaggedCount",
+    "flagged"
+   ],
+   "eqlHits": 0
+  },
+  {
+   "file": "hyperevm_oracle_risk_20261125.json",
+   "topKeys": [
+    "fetchedAtUTC",
+    "totalMarkets",
+    "markets"
+   ],
+   "eqlHits": 0
+  }
+ ],
+ "rawHits": [
+  {
+   "file": "morpho_full_map.json",
+   "context": "bdc3f9bdeb\",\r\n   \"quote_feed_1\": \"0x0000000000000000000000000000000000000000\",\r\n   \"markets\": [\r\n    \"0xae019cf2bf3d650ab4037986405c80ebb83fec18fb120c71bf8889d327caef0f\"\r\n   ]\r\n  },\r\n  \"0x10e8707f41fd04622eb42b6bce857690313f5d78\": {\r\n   \"price_raw\": 63106624815004867098037907,\r\n   \"base_feed_1\": \"0x46a08c702cf2bb8830b13c4a20c137f0624cc224\",\r\n   \"quote_feed_1\": \"0x5e21f6530f656a38cae4f55500944753f662d184\",\r\n   \"markets\": [\r\n    \"0xb39e45107152f02502c001a46e2d3513f429d2363323cdaffbc55a951a69b998\"\r"
+  },
+  {
+   "file": "morpho_stale_sweep.json",
+   "context": "234f5ccd2c\",\n     \"lltv\": 0.86,\n     \"collat\": \"0xea84ca9849d9e76a78b91f221f84e9ca065fc9f5\"\n    },\n    {\n     \"id\": \"0xa405d10deb61400d6caecf06f07f395759ad813b83e33c262c9eb48645526f5d\",\n     \"lltv\": 0.625,\n     \"collat\": \"0xea84ca9849d9e76a78b91f221f84e9ca065fc9f5\"\n    }\n   ]\n  },\n  {\n   \"feed\": \"0x46a08c702cf2bb8830b13c4a20c137f0624cc224\",\n   \"updatedAt\": \"0\",\n   \"ageH\": \"STATIC(upd=0)\",\n   \"answer\": \"1037778916625494821\",\n   \"markets\": [\n    {\n     \"id\": \"0xb39e45107152f02502c001a46e2d3513f429"
+  }
+ ],
+ "risk": {
+  "fetchedAtUTC": "2026-11-24T22:26:16.268Z",
+  "totalMarkets": 88,
+  "marketsWithDebt": 49,
+  "lst": [
+   {
+    "lender": "Felix kHYPE",
+    "name": "Collateral kHYPE",
+    "symbol": "kHYPE",
+    "asset": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "depositsUsd": 519737.1812468699,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 5,
+     "label": "high",
+     "description": "Liquity branch PriceFeed (USD)",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x0a04e685f12e47b22b03c3763add63f1dd73265c",
+      "provider": "composite",
+      "description": "kHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "HyperLend",
+    "name": "Hyperlend WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 101819616.71496566,
+    "debtUsd": 75629527.24175452,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "RedStone Price Feed for HYPE",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0xb60224122830fd6cf5119f548477a190310d2c94",
+      "provider": "redstone",
+      "description": "HYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USDC 77",
+    "name": "Loan USDC",
+    "symbol": "USDC",
+    "asset": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+    "depositsUsd": 9560307.251574703,
+    "debtUsd": 7995878.898722458,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x3939328b1ca39683ef2c5efbbed14798f58c5283",
+      "provider": "chainlink",
+      "description": "kHYPE / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USDC 63",
+    "name": "Loan USDC",
+    "symbol": "USDC",
+    "asset": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+    "depositsUsd": 6298563.129319713,
+    "debtUsd": 5294258.875025688,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0xe876bfabad8d78e5efdb4ab4bed3a40f1aca8469",
+      "provider": "chainlink",
+      "description": "kHYPE / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-WHYPE 86",
+    "name": "Loan WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 3843617.544829465,
+    "debtUsd": 3370908.0890693925,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x3cd172d59a71d0e4ad41c76dab1fa2bf8dee97cb",
+      "provider": "chainlink",
+      "description": "kHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USD₮0 63",
+    "name": "Loan USDT0",
+    "symbol": "USDT0",
+    "asset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+    "depositsUsd": 3111196.727238412,
+    "debtUsd": 2420468.6363638095,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x5f5272ecaf3c9ef83697c7a0f560a8b8286108c7",
+      "provider": "chainlink",
+      "description": "kHYPE / USDT"
+     }
+    ]
+   },
+   {
+    "lender": "HyperLend",
+    "name": "Hyperlend WSTHYPE",
+    "symbol": "WSTHYPE",
+    "asset": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+    "depositsUsd": 30810647.578942742,
+    "debtUsd": 845731.8486041544,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "wstHYPE-prim:redstone/fundam-sec:chainlink/fundam-emerg:redstone/market",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "wstHYPE",
+      "oracle": "0xd2b2bbce4ec87b31277eda5af7aa585b2f7e4649",
+      "provider": "redstone",
+      "description": "wstHYPE-prim:redstone / fundam-sec:chainlink"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho lstHYPE-WHYPE 92",
+    "name": "Loan WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 880462.5064054193,
+    "debtUsd": 789113.3316161091,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "lstHYPE",
+      "oracle": "0x88c0acb09175a4a7ea661b0b58f6c8563ac33263",
+      "provider": "chainlink",
+      "description": "lstHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Felix kHYPE",
+    "name": "FEUSD",
+    "symbol": "FEUSD",
+    "asset": "0x02c6a2fa58cc01a18b8d9e00ea48d65e4df26c70",
+    "depositsUsd": 0,
+    "debtUsd": 502110.7557858418,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Liquity stablecoin (par)",
+     "staticBase": true,
+     "baseAsset": "0x02c6a2fa58cc01a18b8d9e00ea48d65e4df26c70"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x0a04e685f12e47b22b03c3763add63f1dd73265c",
+      "provider": "composite",
+      "description": "kHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USD₮0 77",
+    "name": "Loan USDT0",
+    "symbol": "USDT0",
+    "asset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+    "depositsUsd": 436972.0960871734,
+    "debtUsd": 342913.0389574469,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x559afce660127bfa34f7abc899b4e2163befe3ec",
+      "provider": "chainlink",
+      "description": "kHYPE / USDT"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho wstHYPE-USDC 77",
+    "name": "Loan USDC",
+    "symbol": "USDC",
+    "asset": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+    "depositsUsd": 200549.0773514645,
+    "debtUsd": 167847.8019954621,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "WSTHYPE",
+      "oracle": "0xf2cb09edf4d07b2e867919d2cf5cac0486f6eb61",
+      "provider": "chainlink",
+      "description": "stHYPE / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Prime Fi",
+    "name": "Prime FI WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 114595.9564300074,
+    "debtUsd": 114595.9149191482,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Chainlink Middleware for Data Streams (secure)",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0xd966dc2a65707739a7081551a376e6a1685ec082",
+      "provider": "unknown",
+      "description": "UNKNOWN"
+     }
+    ]
+   },
+   {
+    "lender": "HyperLend",
+    "name": "Hyperlend kHYPE",
+    "symbol": "kHYPE",
+    "asset": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "depositsUsd": 157685088.2733249,
+    "debtUsd": 104103.5813531072,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "kHYPE-prim:redstone/fundam-sec:chainlink/fundam-emerg:redstone/market",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x18b82bb96544ce87bb6dab46b9fe06a73cf43ca9",
+      "provider": "redstone",
+      "description": "kHYPE-prim:redstone / fundam-sec:chainlink"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho wstHYPE-USD₮0 63",
+    "name": "Loan USDT0",
+    "symbol": "USDT0",
+    "asset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+    "depositsUsd": 49629.7949301964,
+    "debtUsd": 33177.8490525669,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "WSTHYPE",
+      "oracle": "0x10e8707f41fd04622eb42b6bce857690313f5d78",
+      "provider": "chainlink",
+      "description": "wstHYPE / USD₮0"
+     }
+    ]
+   },
+   {
+    "lender": "HyperYield",
+    "name": "Hyperyield WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 37399.0196692595,
+    "debtUsd": 26241.298669993,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "A port of a chainlink aggregator powered by pyth network feeds",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0x1d0e4ea616a749c1620118f7d97c111e8ec36e8b",
+      "provider": "pyth",
+      "description": "HYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho wstHYPE-WHYPE 86",
+    "name": "Loan WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 23846.5301571793,
+    "debtUsd": 20628.2718806325,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "WSTHYPE",
+      "oracle": "0x9bee49391a613add96dc0dc21446c1540a7fffcc",
+      "provider": "chainlink",
+      "description": "wstHype / stHype"
+     }
+    ]
+   },
+   {
+    "lender": "Felix wstHYPE",
+    "name": "FEUSD",
+    "symbol": "FEUSD",
+    "asset": "0x02c6a2fa58cc01a18b8d9e00ea48d65e4df26c70",
+    "depositsUsd": 0,
+    "debtUsd": 16193.0639504457,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Liquity stablecoin (par)",
+     "staticBase": true,
+     "baseAsset": "0x02c6a2fa58cc01a18b8d9e00ea48d65e4df26c70"
+    },
+    "feeds": [
+     {
+      "asset": "wstHYPE",
+      "oracle": "0x067e69ad6bdb8ee95cac31b34626f48eb6f169a2",
+      "provider": "exchange-rate",
+      "description": "wstHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho PT-kHYPE-24SEP2026-USDC 77",
+    "name": "Loan USDC",
+    "symbol": "USDC",
+    "asset": "0xb88339cb7199b77e23db6e890353e22632ba630f",
+    "depositsUsd": 15043.5679826534,
+    "debtUsd": 12024.0387197973,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-24SEP2026",
+      "oracle": "0x50c93c4caf5a143caf7dd7ce73b43af8ad855ac9",
+      "provider": "chainlink",
+      "description": "PT-kHYPE-24SEP2026 / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "HyperYield",
+    "name": "Hyperyield WSTHYPE",
+    "symbol": "WSTHYPE",
+    "asset": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+    "depositsUsd": 2368.6948603517,
+    "debtUsd": 207.4459492207,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "wstHYPE/USD Oracle",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "wstHYPE",
+      "oracle": "0x5777a35eed45cfd605dad5d3d7b531ac2f409cd1",
+      "provider": "chainlink",
+      "description": "wstHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho PT-kHYPE-24SEP2026-WHYPE 86",
+    "name": "Loan WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 1620.1786760839,
+    "debtUsd": 132.5681589576,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-24SEP2026",
+      "oracle": "0xcba7315f31827b202f10228dd2249b91c33d376f",
+      "provider": "chainlink",
+      "description": "PT-kHYPE-24SEP2026 / WHYPE"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USD₮0 63",
+    "name": "Collateral kHYPE",
+    "symbol": "kHYPE",
+    "asset": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "depositsUsd": 13678169.142465588,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x5f5272ecaf3c9ef83697c7a0f560a8b8286108c7",
+      "provider": "chainlink",
+      "description": "kHYPE / USDT"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USDC 77",
+    "name": "Collateral kHYPE",
+    "symbol": "kHYPE",
+    "asset": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "depositsUsd": 18497421.563366465,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x3939328b1ca39683ef2c5efbbed14798f58c5283",
+      "provider": "chainlink",
+      "description": "kHYPE / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho WHYPE-USD₮0 63",
+    "name": "Collateral WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 8291862.542759703,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0x8f36df5a5a9fc1238d03401b96aa411d6ebca973",
+      "provider": "chainlink",
+      "description": "HYPE / USDT"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho WHYPE-USDC 77",
+    "name": "Collateral WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 16020272.50204117,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0x194fff37872bac3531a41fa5c426090ff84f4f31",
+      "provider": "chainlink",
+      "description": "HYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USDC 63",
+    "name": "Collateral kHYPE",
+    "symbol": "kHYPE",
+    "asset": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "depositsUsd": 21098848.331800517,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0xe876bfabad8d78e5efdb4ab4bed3a40f1aca8469",
+      "provider": "chainlink",
+      "description": "kHYPE / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho lstHYPE-WHYPE 92",
+    "name": "Collateral lstHYPE",
+    "symbol": "lstHYPE",
+    "asset": "0x81e064d0eb539de7c3170edf38c1a42cbd752a76",
+    "depositsUsd": 1243036.5666392378,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "lstHYPE",
+      "oracle": "0x88c0acb09175a4a7ea661b0b58f6c8563ac33263",
+      "provider": "chainlink",
+      "description": "lstHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-USD₮0 77",
+    "name": "Collateral kHYPE",
+    "symbol": "kHYPE",
+    "asset": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "depositsUsd": 794620.1116062735,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x559afce660127bfa34f7abc899b4e2163befe3ec",
+      "provider": "chainlink",
+      "description": "kHYPE / USDT"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho wstHYPE-USD₮0 63",
+    "name": "Collateral WSTHYPE",
+    "symbol": "WSTHYPE",
+    "asset": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+    "depositsUsd": 74384.7810871935,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "WSTHYPE",
+      "oracle": "0x10e8707f41fd04622eb42b6bce857690313f5d78",
+      "provider": "chainlink",
+      "description": "wstHYPE / USD₮0"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho WHYPE-USD₮0 77",
+    "name": "Collateral WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 113651.063862224,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0xb294a499ae25d3829cffc84a7aa66308695789ed",
+      "provider": "chainlink",
+      "description": "WHYPE / USD₮0"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho WHYPE-USDC 86",
+    "name": "Collateral WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 283439.1873398789,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0xa6ecdf8cb132bfa50916a421d06be41a57179dd9",
+      "provider": "chainlink",
+      "description": "HYPE / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Felix wstHYPE",
+    "name": "Collateral WSTHYPE",
+    "symbol": "WSTHYPE",
+    "asset": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+    "depositsUsd": 45945.8834585454,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Liquity branch PriceFeed (USD)",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "wstHYPE",
+      "oracle": "0x067e69ad6bdb8ee95cac31b34626f48eb6f169a2",
+      "provider": "exchange-rate",
+      "description": "wstHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "HyperLend",
+    "name": "Hyperlend PT-kHYPE-13NOV2025",
+    "symbol": "PT-kHYPE-13NOV2025",
+    "asset": "0x311db0fde558689550c68355783c95efdfe25329",
+    "depositsUsd": 87577.6287087941,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "RedStone Price Feed for HYPE",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-13NOV2025",
+      "oracle": "0xa8a94da411425634e3ed6c331a32ab4fd774aa43",
+      "provider": "redstone",
+      "description": "HYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "HyperLend",
+    "name": "Hyperlend PT-kHYPE-24SEP2026",
+    "symbol": "PT-kHYPE-24SEP2026",
+    "asset": "0x50fc4edc6346f36993bb30fe60e932504ed17391",
+    "depositsUsd": 66.4898654799,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "PT Capped kHYPE/USD linear discount 24SEP2026",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-24SEP2026",
+      "oracle": "0x19f83c380f600f162514ccfec9bfebbab1ea6795",
+      "provider": "pendle-pt",
+      "description": "kHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "HyperLend",
+    "name": "Hyperlend PT-kHYPE-19MAR2026",
+    "symbol": "PT-kHYPE-19MAR2026",
+    "asset": "0xea84ca9849d9e76a78b91f221f84e9ca065fc9f5",
+    "depositsUsd": 2291.7922366677,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "PT Capped kHYPE/USD linear discount 19MAR2026",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-19MAR2026",
+      "oracle": "0xb805b04117f9cde6110b9e5bd1ca79062754770d",
+      "provider": "pendle-pt",
+      "description": "kHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho wstHYPE-WHYPE 86",
+    "name": "Collateral WSTHYPE",
+    "symbol": "WSTHYPE",
+    "asset": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+    "depositsUsd": 35108.0875864887,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "WSTHYPE",
+      "oracle": "0x9bee49391a613add96dc0dc21446c1540a7fffcc",
+      "provider": "chainlink",
+      "description": "wstHype / stHype"
+     }
+    ]
+   },
+   {
+    "lender": "Felix WHYPE",
+    "name": "Collateral WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 13364538.651756741,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Liquity branch PriceFeed (USD)",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0x12a1868b89789900e413a6241ca9032dd1873a51",
+      "provider": "redstone",
+      "description": "HYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho PT-kHYPE-24SEP2026-USD₮0 77",
+    "name": "Collateral PT-kHYPE-24SEP2026",
+    "symbol": "PT-kHYPE-24SEP2026",
+    "asset": "0x50fc4edc6346f36993bb30fe60e932504ed17391",
+    "depositsUsd": 0,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-24SEP2026",
+      "oracle": "0x713ea7dd0d2b8ee75851641d6e86d956b051b790",
+      "provider": "chainlink",
+      "description": "PT-kHYPE-24SEP2026 / USD₮0"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho PT-kHYPE-24SEP2026-USD₮0 77",
+    "name": "Loan USDT0",
+    "symbol": "USDT0",
+    "asset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb",
+    "depositsUsd": 2013.6514995441,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "Morpho loan asset",
+     "staticBase": true,
+     "baseAsset": "0xb8ce59fc3717ada4c02eadf9682a9e934f625ebb"
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-24SEP2026",
+      "oracle": "0x713ea7dd0d2b8ee75851641d6e86d956b051b790",
+      "provider": "chainlink",
+      "description": "PT-kHYPE-24SEP2026 / USD₮0"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho WHYPE-USDe 63",
+    "name": "Collateral WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 304991.8140922482,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34"
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0x754d069baccb22f80ed46e5b4afec08c3b891a69",
+      "provider": "chainlink",
+      "description": "HYPE / USDe"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho kHYPE-WHYPE 86",
+    "name": "Collateral kHYPE",
+    "symbol": "kHYPE",
+    "asset": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "depositsUsd": 4799194.697182581,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "kHYPE",
+      "oracle": "0x3cd172d59a71d0e4ad41c76dab1fa2bf8dee97cb",
+      "provider": "chainlink",
+      "description": "kHYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho PT-kHYPE-24SEP2026-WHYPE 86",
+    "name": "Collateral PT-kHYPE-24SEP2026",
+    "symbol": "PT-kHYPE-24SEP2026",
+    "asset": "0x50fc4edc6346f36993bb30fe60e932504ed17391",
+    "depositsUsd": 0,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0x5555555555555555555555555555555555555555"
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-24SEP2026",
+      "oracle": "0xcba7315f31827b202f10228dd2249b91c33d376f",
+      "provider": "chainlink",
+      "description": "PT-kHYPE-24SEP2026 / WHYPE"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho PT-kHYPE-24SEP2026-USDC 77",
+    "name": "Collateral PT-kHYPE-24SEP2026",
+    "symbol": "PT-kHYPE-24SEP2026",
+    "asset": "0x50fc4edc6346f36993bb30fe60e932504ed17391",
+    "depositsUsd": 0,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "PT-kHYPE-24SEP2026",
+      "oracle": "0x50c93c4caf5a143caf7dd7ce73b43af8ad855ac9",
+      "provider": "chainlink",
+      "description": "PT-kHYPE-24SEP2026 / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho wstHYPE-USDC 77",
+    "name": "Collateral WSTHYPE",
+    "symbol": "WSTHYPE",
+    "asset": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+    "depositsUsd": 391448.8254938115,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "WSTHYPE",
+      "oracle": "0xf2cb09edf4d07b2e867919d2cf5cac0486f6eb61",
+      "provider": "chainlink",
+      "description": "stHYPE / USDC"
+     }
+    ]
+   },
+   {
+    "lender": "Morpho WHYPE-USDC 63",
+    "name": "Collateral WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 1699012.285496222,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": null,
+     "staticBase": false,
+     "baseAsset": "0xb88339cb7199b77e23db6e890353e22632ba630f"
+    },
+    "feeds": [
+     {
+      "asset": "WHYPE",
+      "oracle": "0x194fff37872bac3531a41fa5c426090ff84f4f31",
+      "provider": "chainlink",
+      "description": "HYPE / USD"
+     }
+    ]
+   },
+   {
+    "lender": "TermMax WHYPE / USDC — 2026-08-21",
+    "name": "Loan WHYPE",
+    "symbol": "WHYPE",
+    "asset": "0x5555555555555555555555555555555555555555",
+    "depositsUsd": 0,
+    "debtUsd": 0,
+    "oracleRisk": {
+     "category": "oracle",
+     "score": 1,
+     "label": "low",
+     "description": "TermMax oracle (debt asset)",
+     "staticBase": false,
+     "baseAsset": null
+    },
+    "feeds": []
+   }
+  ],
+  "feedOracleSet": {
+   "chainlink | USDHL | Pyth-USDHL / USD": {
+    "oracle": "0xa19b7fe6ffd492dd84adf38d37b974cb52f40267",
+    "markets": 1,
+    "debtSum": 1491.9214386476
+   },
+   "constant | feUSD | feUSD / USD": {
+    "oracle": "0xe52085b9bbc0bef8294ecd0546f8cb5158bb2eaa",
+    "markets": 1,
+    "debtSum": 297.8425085338
+   },
+   "constant | USDXL | USDXL / USD": {
+    "oracle": "0xe52085b9bbc0bef8294ecd0546f8cb5158bb2eaa",
+    "markets": 1,
+    "debtSum": 1.3134123796
+   },
+   "unknown | PRFI | UNKNOWN": {
+    "oracle": "0x97d76a00eae8c8a8edc31a746f647dff12849011",
+    "markets": 1,
+    "debtSum": 0.0005149281
+   },
+   "redstone | feUBTC | BTC / USD": {
+    "oracle": "0xf59f338424062dd1d44a9b4dd2721128a45358ab",
+    "markets": 2,
+    "debtSum": 355691.277907992
+   },
+   "pendle-pt | PT-sUSDE-25SEP2025 | sUSDe / USD": {
+    "oracle": "0x8514d528275025ad9be6019e6e189dfef1db6c5e",
+    "markets": 1,
+    "debtSum": 0
+   },
+   "composite | kHYPE | kHYPE / USD": {
+    "oracle": "0x0a04e685f12e47b22b03c3763add63f1dd73265c",
+    "markets": 2,
+    "debtSum": 502110.7557858418
+   },
+   "redstone | WHYPE | HYPE / USD": {
+    "oracle": "0xb60224122830fd6cf5119f548477a190310d2c94",
+    "markets": 3,
+    "debtSum": 82493745.9066014
+   },
+   "redstone | USDC | USDC / USD": {
+    "oracle": "0xedc6287d3d41b322af600317628d7e226dd3add4",
+    "markets": 1,
+    "debtSum": 42766278.34830962
+   },
+   "chainlink | kHYPE | kHYPE / USDC": {
+    "oracle": "0x3939328b1ca39683ef2c5efbbed14798f58c5283",
+    "markets": 4,
+    "debtSum": 13290137.773748145
+   },
+   "chainlink | WHYPE | HYPE / USD": {
+    "oracle": "0x194fff37872bac3531a41fa5c426090ff84f4f31",
+    "markets": 4,
+    "debtSum": 8207284.364163377
+   },
+   "redstone | UETH | ETH / USD": {
+    "oracle": "0x4bad96dd1c7d541270a0c92e1d4e5f12eeea7a57",
+    "markets": 1,
+    "debtSum": 4555990.493750977
+   },
+   "chainlink | WHYPE | HYPE / USDT": {
+    "oracle": "0x8f36df5a5a9fc1238d03401b96aa411d6ebca973",
+    "markets": 2,
+    "debtSum": 3994008.353967847
+   },
+   "chainlink | kHYPE | kHYPE / USD": {
+    "oracle": "0x3cd172d59a71d0e4ad41c76dab1fa2bf8dee97cb",
+    "markets": 2,
+    "debtSum": 3370908.0890693925
+   },
+   "redstone | UBTC | BTC / USD": {
+    "oracle": "0x89621c11aad52c1535e36eb9dbf43e638e9a3e9a",
+    "markets": 1,
+    "debtSum": 2986577.3247927916
+   },
+   "redstone | USD₮0 | USDT / USD": {
+    "oracle": "0x61376924babe5a0fa982fff2c8be8013be3d6bb6",
+    "markets": 1,
+    "debtSum": 2669147.3853386664
+   },
+   "chainlink | kHYPE | kHYPE / USDT": {
+    "oracle": "0x5f5272ecaf3c9ef83697c7a0f560a8b8286108c7",
+    "markets": 4,
+    "debtSum": 2763381.6753212563
+   },
+   "redstone | wstHYPE | wstHYPE-prim:redstone / fundam-sec:chainlink": {
+    "oracle": "0xd2b2bbce4ec87b31277eda5af7aa585b2f7e4649",
+    "markets": 1,
+    "debtSum": 845731.8486041544
+   },
+   "chainlink | lstHYPE | lstHYPE / USD": {
+    "oracle": "0x88c0acb09175a4a7ea661b0b58f6c8563ac33263",
+    "markets": 2,
+    "debtSum": 789113.3316161091
+   },
+   "chainlink | uBTC | UBTC / USDT": {
+    "oracle": "0xce5b111739b8b6a10fd7e9dd6a1c7df9b653317f",
+    "markets": 4,
+    "debtSum": 753258.8276300073
+   },
+   "chainlink | uBTC | UBTC / USDC": {
+    "oracle": "0x6df6a121e2bf25f0bcbb08117594a0e87bed1c29",
+    "markets": 2,
+    "debtSum": 493782.2338303872
+   },
+   "redstone | USOL | SOL / USD": {
+    "oracle": "0xe5c1a89887c572c3c345efe2bbbe797ac5b22461",
+    "markets": 1,
+    "debtSum": 356983.6627195908
+   },
+   "chainlink | uBTC | UBTC / USDe": {
+    "oracle": "0x6254e080263ced51a82d6471cd49996765f84bb8",
+    "markets": 2,
+    "debtSum": 229779.7141528062
+   },
+   "redstone | USDe | USDe / USD": {
+    "oracle": "0x18c9b9500d8006574329ff95deb47f9576011a9f",
+    "markets": 1,
+    "debtSum": 214387.148421863
+   },
+   "chainlink | WSTHYPE | stHYPE / USDC": {
+    "oracle": "0xf2cb09edf4d07b2e867919d2cf5cac0486f6eb61",
+    "markets": 2,
+    "debtSum": 167847.8019954621
+   },
+   "chainlink | WHYPE | HYPE / USDC": {
+    "oracle": "0xa6ecdf8cb132bfa50916a421d06be41a57179dd9",
+    "markets": 2,
+    "debtSum": 146718.4873325203
+   },
+   "unknown | WHYPE | UNKNOWN": {
+    "oracle": "0xd966dc2a65707739a7081551a376e6a1685ec082",
+    "markets": 1,
+    "debtSum": 114595.9149191482
+   },
+   "redstone | kHYPE | kHYPE-prim:redstone / fundam-sec:chainlink": {
+    "oracle": "0x18b82bb96544ce87bb6dab46b9fe06a73cf43ca9",
+    "markets": 1,
+    "debtSum": 104103.5813531072
+   },
+   "chainlink | WHYPE | HYPE / USDe": {
+    "oracle": "0x754d069baccb22f80ed46e5b4afec08c3b891a69",
+    "markets": 2,
+    "debtSum": 77391.8895260783
+   },
+   "redstone | beHYPE | RedStone(HYPE / USD)*RedStone(beHYPE": {
+    "oracle": "0x890fc5ef93889f833f5030eac6fdb78496ed9c7a",
+    "markets": 1,
+    "debtSum": 67134.9388249632
+   },
+   "chainlink | WHYPE | WHYPE / USD₮0": {
+    "oracle": "0xb294a499ae25d3829cffc84a7aa66308695789ed",
+    "markets": 2,
+    "debtSum": 52603.352219987
+   },
+   "chainlink | WSTHYPE | wstHYPE / USD₮0": {
+    "oracle": "0x10e8707f41fd04622eb42b6bce857690313f5d78",
+    "markets": 2,
+    "debtSum": 33177.8490525669
+   },
+   "pyth | WHYPE | HYPE / USD": {
+    "oracle": "0x1d0e4ea616a749c1620118f7d97c111e8ec36e8b",
+    "markets": 1,
+    "debtSum": 26241.298669993
+   },
+   "chainlink | UETH | ETH / USDT": {
+    "oracle": "0x6bfa2792efa52c2ffe61ed6d5d56ffa35cc4dd67",
+    "markets": 2,
+    "debtSum": 24856.1988658824
+   },
+   "chainlink | WSTHYPE | wstHype / stHype": {
+    "oracle": "0x9bee49391a613add96dc0dc21446c1540a7fffcc",
+    "markets": 2,
+    "debtSum": 20628.2718806325
+   },
+   "exchange-rate | wstHYPE | wstHYPE / USD": {
+    "oracle": "0x067e69ad6bdb8ee95cac31b34626f48eb6f169a2",
+    "markets": 2,
+    "debtSum": 16193.0639504457
+   },
+   "chainlink | PT-kHYPE-24SEP2026 | PT-kHYPE-24SEP2026 / USDC": {
+    "oracle": "0x50c93c4caf5a143caf7dd7ce73b43af8ad855ac9",
+    "markets": 2,
+    "debtSum": 12024.0387197973
+   },
+   "unknown | USDC | UNKNOWN": {
+    "oracle": "0x56f1931e933f886fc343dc0c2d50b94d8df05c90",
+    "markets": 1,
+    "debtSum": 8196.0493083687
+   },
+   "redstone | USDH | USDH / USD": {
+    "oracle": "0xe18aad6733d1db21e19cb83b697082d3d4ee5170",
+    "markets": 1,
+    "debtSum": 4457.5690859319
+   },
+   "unknown | USD₮0 | UNKNOWN": {
+    "oracle": "0x223f82efcd5c5916ed348d0e204dc09e3bd0a624",
+    "markets": 1,
+    "debtSum": 1265.3214767039
+   },
+   "unknown | UETH | UNKNOWN": {
+    "oracle": "0xead2899405234573a6d3858dfb4892a48764ec67",
+    "markets": 1,
+    "debtSum": 281.824013632
+   },
+   "chainlink | wstHYPE | wstHYPE / USD": {
+    "oracle": "0x5777a35eed45cfd605dad5d3d7b531ac2f409cd1",
+    "markets": 1,
+    "debtSum": 207.4459492207
+   },
+   "unknown | UBTC | UNKNOWN": {
+    "oracle": "0xe1076fd52bf1ca8eca89d043cc815f2356d55131",
+    "markets": 1,
+    "debtSum": 141.9622753598
+   },
+   "chainlink | PT-kHYPE-24SEP2026 | PT-kHYPE-24SEP2026 / WHYPE": {
+    "oracle": "0xcba7315f31827b202f10228dd2249b91c33d376f",
+    "markets": 2,
+    "debtSum": 132.5681589576
+   },
+   "redstone | sUSDe | sUSDe / USD": {
+    "oracle": "0x573bb572049ff50156e94823bb99920d406e96f8",
+    "markets": 1,
+    "debtSum": 0
+   },
+   "redstone | PT-kHYPE-13NOV2025 | HYPE / USD": {
+    "oracle": "0xa8a94da411425634e3ed6c331a32ab4fd774aa43",
+    "markets": 1,
+    "debtSum": 0
+   },
+   "pendle-pt | PT-kHYPE-24SEP2026 | kHYPE / USD": {
+    "oracle": "0x19f83c380f600f162514ccfec9bfebbab1ea6795",
+    "markets": 1,
+    "debtSum": 0
+   },
+   "pendle-pt | PT-kHYPE-19MAR2026 | kHYPE / USD": {
+    "oracle": "0xb805b04117f9cde6110b9e5bd1ca79062754770d",
+    "markets": 1,
+    "debtSum": 0
+   },
+   "pyth | UETH | ETH / USD": {
+    "oracle": "0x06744eef3dc6a42cf388791f78a65c33da5fab91",
+    "markets": 1,
+    "debtSum": 0
+   },
+   "chainlink | PT-kHYPE-24SEP2026 | PT-kHYPE-24SEP2026 / USD₮0": {
+    "oracle": "0x713ea7dd0d2b8ee75851641d6e86d956b051b790",
+    "markets": 2,
+    "debtSum": 0
+   },
+   "pyth | PURR | PURR / USD": {
+    "oracle": "0x99f2838c2465bb9c26aa5c5d00185977830af31b",
+    "markets": 1,
+    "debtSum": 0
+   }
+  }
+ }
+}

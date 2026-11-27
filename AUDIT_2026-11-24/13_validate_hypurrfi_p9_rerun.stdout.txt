@@ -1,0 +1,17 @@
+﻿BLOCK {"number":52144325,"timestamp":1795546515,"iso":"2026-11-24T18:55:15.000Z"}
+ADAPTER_LRD {"roundId":"1795459160","answer8":"6525633756","priceUSD":65.25633756,"updatedAt":1795459160,"iso":"2026-11-23T18:39:20.000Z","ageSec":87355,"ageH":"24.27"}
+PYTH_UNSAFE_ERR RPC error: {"code":3,"message":"execution reverted","data":"0x14aebe68"}
+PYTH_SAFE300 {"label":"pyth.getPriceNoOlderThan300","ok":false,"error":"RPC error: {\"code\":3,\"message\":\"execution reverted\",\"data\":\"0x14aebe68\"}"}
+ORACLE_PRICE {"raw":"6525633756","usd8":65.25633756}
+SOURCE 0x1d0e4ea616a749c1620118f7d97c111e8ec36e8b
+FALLBACK 0x0000000000000000000000000000000000000000
+RESERVE_CONFIG {"raw10":["18","6800","8000","11200","2000","1","1","0","1","0"],"decimals":18,"ltvBps":6800,"ltBps":8000,"lbBps":11200,"rfBps":2000,"usageAsCollateral":true,"borrowingEnabled":true,"stableBorrow":false,"isActive":true,"isFrozen":false}
+POOL_RESERVE {"bitmap":"0x113880003d090000000000107d085122bc01f401a90","ltv":6800,"lt":8000,"active":true,"frozen":false,"borrowing":true,"paused":false,"lastUpdateTs":1795533222,"aToken":"0x7c97cd7b57b736c6ad74fae97c0e21e856251dcf","varDebt":"0x37e44f3070b5455f1f5d7aaad9fc8590229cc5cb"}
+ATOKEN_SUPPLY {"raw":"37994443074909752038366","human18":37994.44307490975}
+VARDEBT_SUPPLY {"raw":"26864414210891811254051","human18":26864.41421089181}
+POOL.GETRESERVEPAUSE {"label":"pool.getReservePause","ok":false,"error":"RPC error: {\"code\":3,\"message\":\"execution reverted\"}"}
+POOL.PAUSED {"label":"pool.paused","ok":false,"error":"RPC error: {\"code\":3,\"message\":\"execution reverted\"}"}
+ADAPTER_CODE {"size":2490,"getPriceUnsafe_96834ad3":true,"getPriceNoOlderThan_a4ae35e0":false,"getEmaPriceNoOlderThan":false,"latestRoundData_feaf968c":true}
+ORACLE_CODE {"size":3405,"getPriceUnsafe_96834ad3":false,"getPriceNoOlderThan_a4ae35e0":false,"getEmaPriceNoOlderThan":false,"latestRoundData_feaf968c":false}
+DEFILLAMA {"coins":{"hyperevm:0x5555555555555555555555555555555555555555":{"decimals":18,"symbol":"WHYPE","price":60.96451331625779,"timestamp":1795545707,"confidence":0.99}}}
+DONE

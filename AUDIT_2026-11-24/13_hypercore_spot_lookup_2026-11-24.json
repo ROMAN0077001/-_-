@@ -1,0 +1,213 @@
+{
+ "at": "2026-11-24T19:27:08.001Z",
+ "status": 200,
+ "universeLen": 356,
+ "ctxsLen": 1195,
+ "tokens150": {
+  "name": "HYPE",
+  "szDecimals": 2,
+  "weiDecimals": 8,
+  "index": 150,
+  "tokenId": "0x0d01dc56dcaaca66ad901c959b4011ec",
+  "isCanonical": false,
+  "evmContract": null,
+  "fullName": "Hyperliquid",
+  "deployerTradingFeeShare": "0.0"
+ },
+ "token0": {
+  "name": "USDC",
+  "szDecimals": 8,
+  "weiDecimals": 8,
+  "index": 0,
+  "tokenId": "0x6d1e7cde53ba9467b783cb7c530ce054",
+  "isCanonical": true,
+  "evmContract": {
+   "address": "0x6b9e773128f453f5c2c60935ee2de2cbc5390a24",
+   "evm_extra_wei_decimals": -2
+  },
+  "fullName": null,
+  "deployerTradingFeeShare": "0.0"
+ },
+ "hypeTokens": [
+  {
+   "name": "STHYPE",
+   "szDecimals": 2,
+   "weiDecimals": 8,
+   "index": 119,
+   "tokenId": "0x244d19a8576a492f44ee19622f4104e4",
+   "isCanonical": false,
+   "evmContract": {
+    "address": "0x94e8396e0869c9f2200760af0621afd240e1cf38",
+    "evm_extra_wei_decimals": 10
+   },
+   "fullName": "Staked HYPE",
+   "deployerTradingFeeShare": "0.0",
+   "pos": 119
+  },
+  {
+   "name": "KHYPE",
+   "szDecimals": 2,
+   "weiDecimals": 8,
+   "index": 121,
+   "tokenId": "0xbc8a22f25703a03101630ce6b09f4baa",
+   "isCanonical": false,
+   "evmContract": {
+    "address": "0xfd739d4e423301ce9385c1fb8850539d657c296d",
+    "evm_extra_wei_decimals": 10
+   },
+   "fullName": "Kinetiq Staked HYPE",
+   "deployerTradingFeeShare": "0.0",
+   "pos": 121
+  },
+  {
+   "name": "HYPE",
+   "szDecimals": 2,
+   "weiDecimals": 8,
+   "index": 150,
+   "tokenId": "0x0d01dc56dcaaca66ad901c959b4011ec",
+   "isCanonical": false,
+   "evmContract": null,
+   "fullName": "Hyperliquid",
+   "deployerTradingFeeShare": "0.0",
+   "pos": 150
+  },
+  {
+   "name": "DHYPE",
+   "szDecimals": 2,
+   "weiDecimals": 8,
+   "index": 230,
+   "tokenId": "0xd526b265e85aa057b7a8c45383e0fb75",
+   "isCanonical": false,
+   "evmContract": null,
+   "fullName": "Hyperdrive Staked HYPE",
+   "deployerTradingFeeShare": "1.0",
+   "pos": 230
+  },
+  {
+   "name": "HWHYPE",
+   "szDecimals": 2,
+   "weiDecimals": 8,
+   "index": 310,
+   "tokenId": "0xbbb85f3bb755eda63ccb5a4e6e254357",
+   "isCanonical": false,
+   "evmContract": null,
+   "fullName": "Hyperwave HYPE",
+   "deployerTradingFeeShare": "1.0",
+   "pos": 310
+  },
+  {
+   "name": "MHYPE",
+   "szDecimals": 2,
+   "weiDecimals": 8,
+   "index": 369,
+   "tokenId": "0xbc536c5210073afb8dac4b7a5faed86b",
+   "isCanonical": false,
+   "evmContract": null,
+   "fullName": "Max Hype",
+   "deployerTradingFeeShare": "1.0",
+   "pos": 369
+  }
+ ],
+ "hypePairs": [
+  {
+   "tokens": [
+    150,
+    0
+   ],
+   "name": "@107",
+   "index": 107,
+   "isCanonical": false,
+   "pos": 105,
+   "ctx": {
+    "prevDayPx": "0.066869",
+    "dayNtlVlm": "0.0",
+    "markPx": "0.067494",
+    "midPx": "0.067595",
+    "circulatingSupply": "722188.13415521",
+    "coin": "@105",
+    "totalSupply": "1198176.6241552101",
+    "dayBaseVlm": "0.0"
+   }
+  },
+  {
+   "tokens": [
+    150,
+    268
+   ],
+   "name": "@207",
+   "index": 207,
+   "isCanonical": false,
+   "pos": 197,
+   "ctx": {
+    "prevDayPx": "0.0",
+    "dayNtlVlm": "0.0",
+    "markPx": "1.0",
+    "midPx": null,
+    "circulatingSupply": "0.0",
+    "coin": "@197",
+    "totalSupply": "0.0",
+    "dayBaseVlm": "0.0"
+   }
+  },
+  {
+   "tokens": [
+    150,
+    360
+   ],
+   "name": "@232",
+   "index": 232,
+   "isCanonical": false,
+   "pos": 218,
+   "ctx": {
+    "prevDayPx": "0.04385",
+    "dayNtlVlm": "0.0",
+    "markPx": "0.04385",
+    "midPx": null,
+    "circulatingSupply": "3000000000.0",
+    "coin": "@218",
+    "totalSupply": "3000000000.0",
+    "dayBaseVlm": "0.0"
+   }
+  },
+  {
+   "tokens": [
+    150,
+    235
+   ],
+   "name": "@255",
+   "index": 255,
+   "isCanonical": false,
+   "pos": 240,
+   "ctx": {
+    "prevDayPx": "0.001634",
+    "dayNtlVlm": "1264.74046386",
+    "markPx": "0.001529",
+    "midPx": "0.001531",
+    "circulatingSupply": "1037999998.355075717",
+    "coin": "@240",
+    "totalSupply": "1037999998.355075717",
+    "dayBaseVlm": "795671.39"
+   }
+  }
+ ],
+ "entryAtIndex107": {
+  "tokens": [
+   150,
+   0
+  ],
+  "name": "@107",
+  "index": 107,
+  "isCanonical": false,
+  "pos": 105,
+  "ctx": {
+   "prevDayPx": "0.066869",
+   "dayNtlVlm": "0.0",
+   "markPx": "0.067494",
+   "midPx": "0.067595",
+   "circulatingSupply": "722188.13415521",
+   "coin": "@105",
+   "totalSupply": "1198176.6241552101",
+   "dayBaseVlm": "0.0"
+  }
+ }
+}

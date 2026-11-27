@@ -1,0 +1,61 @@
+
+=== C:/Program Files (x86)/Common Files/Steam/SteamService.exe
+exports (2): CreateInterface, g_dwDllEntryThreadId
+surface strings (19):
+  InstallScriptParser
+  InstallScriptThread
+  Pipe
+  SteamService
+  SteamService.dll
+  SteamService.exe
+  SteamServiceHost
+  SteamServiceHost.cpp
+  SteamServiceTmp.exe
+  SteamServiceUpdateMutex
+  SteamService_RunMainLoop
+  SteamService_Stop
+  SteamService_exe.pdb
+  legacycompat
+  pipe
+  pipeline
+  pipepeering
+  runprocess
+  servicecall_
+
+=== C:/Program Files (x86)/Common Files/Steam/SteamService.dll
+exports (6): CreateInterface, SteamService_RunMainLoop, SteamService_Shutdown, SteamService_StartThread, SteamService_Stop, g_dwDllEntryThreadId
+surface strings (34):
+  AddInstallScriptToWhiteList
+  IClientInstallUtils
+  IClientModuleManager
+  IClientProcessMonitor
+  IClientSecureDesktop
+  IClientWindowsHWMonitor
+  InstallScript
+  InstallScriptExitCode
+  InstallScriptParser
+  InstallScriptThread
+  InstallScriptToWhiteList
+  Pipe
+  Pipe-
+  PipeCurrent
+  PipeWaiter
+  RunInstallScript
+  SharedMem
+  SharedMemFile
+  SharedMemLock
+  SharedMemory
+  SteamService
+  SteamService.dll
+  SteamServiceClient
+  SteamService_RunMainLoop
+  SteamService_Shutdown
+  SteamService_StartThread
+  SteamService_Stop
+  pipe
+  pipeAAPL
+  pipe_any
+  pipeline
+  pipepeering
+  pipes
+  runprocess

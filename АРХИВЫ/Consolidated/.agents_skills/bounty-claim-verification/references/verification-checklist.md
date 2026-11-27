@@ -1,0 +1,23 @@
+# Verification checklist
+
+- [ ] Package inventoried: claims / evidence / artifacts / metadata.
+- [ ] Producer identified (human, AI, tool) and date recorded.
+- [ ] Minimal testable claim written as one request/response.
+- [ ] Claim reproduced with **my own** command, not the package's script.
+- [ ] Full status/headers/body captured; redirect presence checked.
+- [ ] Control request captured (normal/expected behavior).
+- [ ] Live scope queried (not a CSV/screenshot).
+- [ ] Exact asset listed; subdomain rule checked.
+- [ ] `eligible_for_submission` and `eligible_for_bounty` checked.
+- [ ] Program-specific per-asset instruction read.
+- [ ] Program Exclusions read.
+- [ ] HackerOne Core Ineligible Findings checked.
+- [ ] Finding mapped to an accepted class or a Core Ineligible category.
+- [ ] Hacktivity duplicate search done (disclosed titles + keywords).
+- [ ] Public prior art searched (vendor docs, GitHub, search engines).
+- [ ] Impact claims audited line by line: demonstrated vs inferred vs speculative.
+- [ ] Evidence sanity-checked: timestamps, command/output consistency, image metadata.
+- [ ] Expected payout estimated from the program's own table, with probability.
+- [ ] Recommendation written: submit / hold / do not submit.
+- [ ] No submission, contact, or disclosure without explicit user approval.
+- [ ] If the user will submit: minimal evidence selected, no whole-archive attachment.

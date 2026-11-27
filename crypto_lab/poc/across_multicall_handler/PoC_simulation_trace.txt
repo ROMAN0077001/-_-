@@ -1,0 +1,16 @@
+PDA cbBTC balance (atoms): 49
+attacker delegate: 7pJeVxQxXtE5n6ziyVBBwN4fHmsFVhBiW5upgwE1Kge9
+
+=== SIMULATION RESULT ===
+err: null
+  Program HaQe51FWtnmaEcuYEfPA7MRCXKrtqptat4oJdJ8zV5Be invoke [1]
+  Program log: Instruction: HandleV3AcrossMessage
+  Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]
+  Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA consumed 123 of 194692 compute units
+  Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA success
+  Program HaQe51FWtnmaEcuYEfPA7MRCXKrtqptat4oJdJ8zV5Be consumed 5613 of 200000 compute units
+  Program HaQe51FWtnmaEcuYEfPA7MRCXKrtqptat4oJdJ8zV5Be success
+
+УСПЕХ: неаутентифицированный CPI с подписью handler_signer исполнился.
+PDA назначил атакующего делегата на свой cbBTC-аккаунт → полный дренаж возможен.
+Баг подтверждён на ЖИВОМ mainnet-коде (read-only симуляция, без отправки).

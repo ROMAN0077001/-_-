@@ -1,0 +1,76 @@
+{
+  "status": "full",
+  "files": 15,
+  "compiler": {
+    "version": "0.8.29+commit.ab55807c"
+  },
+  "contractName": [
+    "@openzeppelin/contracts/proxy/ERC1967/ERC1967Proxy.sol:ERC1967Proxy"
+  ],
+  "evmVersion": "paris",
+  "optimization": "true/200",
+  "viaIR": null,
+  "sourcesInMetadata": 8,
+  "list": [
+    {
+      "rel": "metadata.json",
+      "len": 4781
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\interfaces\\IERC1967.sol",
+      "len": 636
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\ERC1967\\ERC1967Proxy.sol",
+      "len": 1718
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\ERC1967\\ERC1967Utils.sol",
+      "len": 6238
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\Proxy.sol",
+      "len": 2670
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\beacon\\IBeacon.sol",
+      "len": 472
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\utils\\Address.sol",
+      "len": 6049
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\utils\\Errors.sol",
+      "len": 896
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\utils\\StorageSlot.sol",
+      "len": 4182
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\transparent\\TransparentUpgradeableProxy.sol",
+      "len": 6546
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\utils\\Context.sol",
+      "len": 963
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\access\\Ownable.sol",
+      "len": 3102
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\beacon\\BeaconProxy.sol",
+      "len": 2311
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\beacon\\UpgradeableBeacon.sol",
+      "len": 2219
+    },
+    {
+      "rel": "sources\\@openzeppelin\\contracts\\proxy\\transparent\\ProxyAdmin.sol",
+      "len": 1965
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "url": "https://api.github.com/repos/stargate-protocol/stargate-v2/issues/595",
+  "repository_url": "https://api.github.com/repos/stargate-protocol/stargate-v2",
+  "labels_url": "https://api.github.com/repos/stargate-protocol/stargate-v2/issues/595/labels{/name}",
+  "comments_url": "https://api.github.com/repos/stargate-protocol/stargate-v2/issues/595/comments",
+  "events_url": "https://api.github.com/repos/stargate-protocol/stargate-v2/issues/595/events",
+  "html_url": "https://github.com/stargate-protocol/stargate-v2/issues/595",
+  "id": 5433954097,
+  "node_id": "I_kwDOLl_-Bs8AAAABQ-OPMQ",
+  "number": 595,
+  "title": "Bind intent fees in Permit2 witness for send/redeem intents",
+  "user": {
+    "login": "chenshj73",
+    "id": 88446331,
+    "node_id": "MDQ6VXNlcjg4NDQ2MzMx",
+    "avatar_url": "https://avatars.githubusercontent.com/u/88446331?v=4",
+    "gravatar_id": "",
+    "url": "https://api.github.com/users/chenshj73",
+    "html_url": "https://github.com/chenshj73",
+    "followers_url": "https://api.github.com/users/chenshj73/followers",
+    "following_url": "https://api.github.com/users/chenshj73/following{/other_user}",
+    "gists_url": "https://api.github.com/users/chenshj73/gists{/gist_id}",
+    "starred_url": "https://api.github.com/users/chenshj73/starred{/owner}{/repo}",
+    "subscriptions_url": "https://api.github.com/users/chenshj73/subscriptions",
+    "organizations_url": "https://api.github.com/users/chenshj73/orgs",
+    "repos_url": "https://api.github.com/users/chenshj73/repos",
+    "events_url": "https://api.github.com/users/chenshj73/events{/privacy}",
+    "received_events_url": "https://api.github.com/users/chenshj73/received_events",
+    "type": "User",
+    "user_view_type": "public",
+    "site_admin": false
+  },
+  "labels": [
+    {
+      "id": 13071279192,
+      "node_id": "LA_kwDOLl_-Bs8AAAADCxvkWA",
+      "url": "https://api.github.com/repos/stargate-protocol/stargate-v2/labels/Security%20and%20incident%20follow-up",
+      "name": "Security and incident follow-up",
+      "color": "4EA7FC",
+      "default": false,
+      "description": null,
+      "archived_at": null,
+      "archived_by": null
+    }
+  ],
+  "state": "open",
+  "locked": false,
+  "assignees": [
+
+  ],
+  "milestone": null,
+  "comments": 0,
+  "created_at": "2026-09-12T14:39:37Z",
+  "updated_at": "2026-11-13T18:42:34Z",
+  "closed_at": null,
+  "assignee": null,
+  "author_association": "NONE",
+  "issue_field_values": [
+
+  ],
+  "type": null,
+  "status": null,
+  "active_lock_reason": null,
+  "sub_issues_summary": {
+    "total": 0,
+    "completed": 0,
+    "percent_completed": 0
+  },
+  "issue_dependencies_summary": {
+    "blocked_by": 0,
+    "total_blocked_by": 0,
+    "blocking": 0,
+    "total_blocking": 0
+  },
+  "body": "## Summary\n\n`IntentBase.send()` and `IntentPool.redeem()` accept an `_intentFee` at execution time, but the fee is not part of the Permit2 witness that the user signs. The signed witness binds `amountLD`, `minAmountLD`, destination, nonce, and deadline, while the executor can choose any `_intentFee` that still leaves at least `minAmountLD`.\n\nFor intent-style execution this makes the user-signed intent under-specified: the quote can show one solver/planner fee, but the submitted transaction can use a different fee without invalidating the user's signature. The contracts only protect the minimum output, so all surplus between `amountLD` and `minAmountLD` can be redirected as an unsigned intent fee.\n\n## Relevant code\n\nCommit reviewed: `50679756e705`\n\n`packages/stg-evm-v2/src/intent/IntentBase.sol`\n\n```solidity\n55    /// @dev get signature w/ the permit2 sdk https://github.com/Uniswap/permit2-sdk/blob/main/src/signatureTransfer.ts\n56    function send(\n57        IntentSend calldata _intentSend,\n58        bytes calldata _oftCmd,\n59        bytes calldata _signature,\n60        uint256 _intentFee,\n61        address _refundAddress\n62    ) external payable onlyOwner {\n63        _permitWitnessTransferFrom(_intentSend, _signature);\n64        _send(_intentSend, _oftCmd, _intentFee, _refundAddress);\n65        emit IntentSent(_intentSend.sender, _intentSend.dstEid, _intentSend.to, _intentSend.amountLD);\n66    }\n```\n\n`_intentFee` is then subtracted before sending:\n\n```solidity\n68    function _send(\n69        IntentSend calldata _intentSend,\n70        bytes calldata _oftCmd,\n71        uint256 _intentFee,\n72        address _refundAddress\n73    ) internal virtual {\n74        uint256 nativeFee = msg.value;\n75        uint256 amountIn = _intentSend.amountLD - _intentFee; // after paying intent fee\n76        uint256 msgValue = _getMsgValue(nativeFee, amountIn);\n77        IStargate(stargate).send{ value: msgValue }(\n78            SendParam({\n79                dstEid: _intentSend.dstEid,\n80                to: _intentSend.to,\n81                amountLD: amountIn,\n82                minAmountLD: _intentSend.minAmountLD,\n83                extraOptions: \"\",\n84                composeMsg: \"\", // not allowed to compose\n85                oftCmd: _oftCmd\n86            }),\n87            MessagingFee(nativeFee, 0),\n88            _refundAddress\n89        );\n90    }\n```\n\nBut the signed witness does not include `_intentFee`:\n\n```solidity\n12    bytes private constant INTENT_SEND_TYPE =\n13        abi.encodePacked(\n14            \"IntentSend(\",\n15            \"address sender,\",\n16            \"uint32 dstEid,\",\n17            \"bytes32 to,\",\n18            \"uint256 amountLD,\",\n19            \"uint256 minAmountLD,\",\n20            \"uint256 nonce,\",\n21            \"uint256 deadline)\"\n22        );\n```\n\n```solidity\n113    function _hashIntentSend(IntentSend calldata _intentSend) internal pure returns (bytes32) {\n114        return\n115            keccak256(\n116                abi.encode(\n117                    INTENT_SEND_TYPE_HASH,\n118                    _intentSend.sender,\n119                    _intentSend.dstEid,\n120                    _intentSend.to,\n121                    _intentSend.amountLD,\n122                    _intentSend.minAmountLD,\n123                    _intentSend.nonce,\n124                    _intentSend.deadline\n125                )\n126            );\n127    }\n```\n\nThe same pattern exists for redemptions in `packages/stg-evm-v2/src/intent/IntentPool.sol`:\n\n```solidity\n45    function redeem(\n46        IntentRedeem calldata _intentRedeem,\n47        bytes calldata _signature,\n48        uint256 _intentFee\n49    ) external onlyOwner {\n50        _permitWitnessTransferFrom(_intentRedeem, _signature);\n51\n52        uint256 amountLD = IStargatePool(stargate).redeem(_intentRedeem.amountLD, address(this));\n53        if (amountLD != _intentRedeem.amountLD) revert Intent_RedeemNotFull();\n54\n55        // pay intent fee\n56        amountLD -= _intentFee;\n57        if (amountLD < _intentRedeem.minAmountLD) revert Intent_SlippageTooHigh();\n58\n59        //        _transfer(token, _intentRedeem.receiver, amountLD);\n60        Transfer.transferToken(token, _intentRedeem.receiver, amountLD);\n61        emit IntentRedeemed(_intentRedeem.owner, _intentRedeem.receiver, amountLD);\n62    }\n```\n\n```solidity\n10    bytes private constant INTENT_REDEEM_TYPE =\n11        abi.encodePacked(\n12            \"IntentRedeem(\",\n13            \"address owner,\",\n14            \"address receiver,\",\n15            \"uint256 amountLD,\",\n16            \"uint256 minAmountLD,\",\n17            \"uint256 nonce,\",\n18            \"uint256 deadline)\"\n19        );\n```\n\n```solidity\n85    function _hashIntentRedeem(IntentRedeem calldata _intentRedeem) internal pure returns (bytes32) {\n86        return\n87            keccak256(\n88                abi.encode(\n89                    INTENT_REDEEM_TYPE_HASH,\n90                    _intentRedeem.owner,\n91                    _intentRedeem.receiver,\n92                    _intentRedeem.amountLD,\n93                    _intentRedeem.minAmountLD,\n94                    _intentRedeem.nonce,\n95                    _intentRedeem.deadline\n96                )\n97            );\n98    }\n```\n\n## Why this matters\n\nExample for `send()`:\n\n1. A user signs an intent for `amountLD = 1000`, `minAmountLD = 990`, after seeing a quote that implies a 2-token solver/planner fee.\n2. The signed witness covers `amountLD`, `minAmountLD`, destination, nonce, and deadline.\n3. The executor submits the same signed intent with `_intentFee = 10`.\n4. The contract sends only `990` into Stargate. The transaction is valid because `minAmountLD` is still satisfied, but the user never signed the 10-token fee.\n\nThis is a lifecycle bug rather than a raw Permit2 bug: the signature authorizes a broad execution envelope, while a quote/intent system usually needs the fee commitment to be part of the signed execution semantics.\n\n## Suggested fix\n\nBind the fee to the signed witness, for both send and redeem intents. For example:\n\n- add `uint256 intentFee` to `IntentSend` and `IntentRedeem`;\n- include it in `INTENT_SEND_TYPE`, `INTENT_REDEEM_TYPE`, `_hashIntentSend`, and `_hashIntentRedeem`;\n- remove the separate unsigned `_intentFee` parameter, or require it to equal the signed value;\n- add tests that the same signature cannot be reused with a different fee while keeping the same `amountLD`, `minAmountLD`, nonce, and deadline.\n\nIf the intended design is for the owner/planner to choose any fee within the user's `minAmountLD` envelope, it would be safer to document that explicitly because integrators may otherwise treat the off-chain quoted fee as committed by the signed intent.\n",
+  "closed_by": null,
+  "reactions": {
+    "url": "https://api.github.com/repos/stargate-protocol/stargate-v2/issues/595/reactions",
+    "total_count": 0,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  },
+  "timeline_url": "https://api.github.com/repos/stargate-protocol/stargate-v2/issues/595/timeline",
+  "performed_via_github_app": null,
+  "state_reason": null,
+  "pinned_comment": null
+}

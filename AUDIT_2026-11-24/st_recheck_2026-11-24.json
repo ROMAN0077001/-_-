@@ -1,0 +1,1110 @@
+{
+ "started": "2026-11-24T19:01:54.483Z",
+ "errors": [
+  {
+   "ts": "2026-11-24T19:02:03.261Z",
+   "method": "eth_call",
+   "url": "https://noderpc.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:04.488Z",
+   "method": "eth_call",
+   "url": "https://app.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:04.489Z",
+   "to": "0x0000000000000000000000000000000000001002",
+   "data": "0xcc0e97c9",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:06.936Z",
+   "method": "eth_call",
+   "url": "https://noderpc.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:08.122Z",
+   "method": "eth_call",
+   "url": "https://app.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:08.122Z",
+   "to": "0x0000000000000000000000000000000000001005",
+   "data": "0xcc0e97c9",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:10.503Z",
+   "method": "eth_call",
+   "url": "https://noderpc.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:11.714Z",
+   "method": "eth_call",
+   "url": "https://app.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:11.715Z",
+   "to": "0x0000000000000000000000000000000000001011",
+   "data": "0xcc0e97c9",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:14.102Z",
+   "method": "eth_call",
+   "url": "https://noderpc.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:15.342Z",
+   "method": "eth_call",
+   "url": "https://app.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:15.343Z",
+   "to": "0x0000000000000000000000000000000000001012",
+   "data": "0xcc0e97c9",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0xcc0e97c9\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:26.192Z",
+   "method": "eth_call",
+   "url": "https://noderpc.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0x7dc0d1d0\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:27.622Z",
+   "method": "eth_call",
+   "url": "https://app.strato.nexus/rpc",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0x7dc0d1d0\"}"
+  },
+  {
+   "ts": "2026-11-24T19:02:27.622Z",
+   "to": "0x0000000000000000000000000000000000001012",
+   "data": "0x7dc0d1d0",
+   "err": "eth_call -> {\"code\":3,\"message\":\"execution reverted: no function for selector 0x7dc0d1d0\"}"
+  }
+ ],
+ "rpcUsed": {
+  "https://app.strato.nexus/rpc": 91,
+  "https://noderpc.strato.nexus/rpc": 25
+ },
+ "selectors": {
+  "totalDebtAll": "0xc906f134",
+  "collateralAssetCount": "0x057ba71a",
+  "collateralParams": "0x80d4ab9b",
+  "collateralAssetAt": "0xaaa4b85a",
+  "totalDebt": "0x1ff517ff",
+  "globalPaused": "0x61a552dc",
+  "owner": "0x8da5cb5b",
+  "registry": "0x045c9dd1",
+  "priceOracle": "0x7dc0d1d0",
+  "getPriceTs": "0xdeb2e600",
+  "getPrice": "0xb3596f07",
+  "isPriceFresh": "0x57b90957",
+  "prices": "0xcfed246b",
+  "lastUpdated": "0x0a6f93e6",
+  "symbol": "0x95d89b41",
+  "logicContract": "0xcc0e97c9"
+ },
+ "block": {
+  "https://app.strato.nexus/rpc": {
+   "hex": "0xfaa82",
+   "num": 1026690,
+   "wall": "2026-11-24T19:01:54.909Z"
+  },
+  "https://noderpc.strato.nexus/rpc": {
+   "hex": "0xfaa82",
+   "num": 1026690,
+   "wall": "2026-11-24T19:01:56.090Z"
+  }
+ },
+ "latest": {
+  "number": 1026690,
+  "timestamp": 1795546863,
+  "iso": "2026-11-24T19:01:03.000Z",
+  "hash": "0x326147dbb6a2e8f717220b9909b736ef95fea19e36cde3322d614422fa609ad4",
+  "wall": "2026-11-24T19:01:57.114Z"
+ },
+ "chainId": {
+  "hex": "0x7030addddcf2",
+  "num": 123354377739506
+ },
+ "code": {
+  "engine1011": {
+   "hexChars": 666634,
+   "bytes": 333317,
+   "chars": 320947,
+   "lines": 7558,
+   "keccak256": "0x620c3fb5168f282ff7873e5949a4b9df1c73d4a6ee9fbe1eb23db98e6f0d6af4",
+   "sha256": "483c64bd782d0ccea98e209b529d8b59bff62dd7a7a418206b301e20af6d9cd3",
+   "keccak256_utf8": "0x620c3fb5168f282ff7873e5949a4b9df1c73d4a6ee9fbe1eb23db98e6f0d6af4",
+   "sha256_utf8": "483c64bd782d0ccea98e209b529d8b59bff62dd7a7a418206b301e20af6d9cd3",
+   "fetchedAt": "2026-11-24T19:01:58.317Z",
+   "block": 1026690,
+   "snapshots": [
+    {
+     "snap": "AUDIT_2026-11-24/st_artifacts/st_cdp_code_latest.json",
+     "status": "identical",
+     "identical": true,
+     "snapChars": 666634,
+     "mtime": "2026-11-23T23:03:47.769Z"
+    },
+    {
+     "snap": "AUDIT_2026-11-24/st_artifacts/st_cdp_code_block976488.json",
+     "status": "identical",
+     "identical": true,
+     "snapChars": 666634,
+     "mtime": "2026-11-23T23:03:48.370Z"
+    },
+    {
+     "snap": "crypto_lab/tmp/validation_cdp_code_now.json",
+     "status": "identical",
+     "identical": true,
+     "snapChars": 666634,
+     "mtime": "2026-11-23T02:14:28.219Z"
+    },
+    {
+     "snap": "crypto_lab/tmp/strato_cdp_code.json",
+     "status": "identical",
+     "identical": true,
+     "snapChars": 666634,
+     "mtime": "2026-11-11T19:46:02.755Z"
+    },
+    {
+     "snap": "AUDIT_2026-11-24/st_artifacts/st_cdp_code_latest.sol",
+     "identical": true,
+     "snapChars": 320947,
+     "mtime": "2026-11-23T23:03:47.773Z"
+    },
+    {
+     "snap": "crypto_lab/tmp/validation_cdp_deployed_now.sol",
+     "identical": true,
+     "snapChars": 320947,
+     "mtime": "2026-11-23T02:14:28.274Z"
+    },
+    {
+     "snap": "crypto_lab/tmp/strato_cdpengine_deployed.sol",
+     "identical": true,
+     "snapChars": 320947,
+     "mtime": "2026-11-11T19:46:02.887Z"
+    }
+   ],
+   "guardHits": [
+    {
+     "n": 2185,
+     "commented": true,
+     "text": "// uint public priceMaxAge = 1200;"
+    },
+    {
+     "n": 2287,
+     "commented": true,
+     "text": "// priceMaxAge = 1200;"
+    },
+    {
+     "n": 2312,
+     "commented": true,
+     "text": "//     uint old = priceMaxAge;"
+    },
+    {
+     "n": 2313,
+     "commented": true,
+     "text": "//     priceMaxAge = newMaxAge;"
+    },
+    {
+     "n": 2389,
+     "commented": true,
+     "text": "// require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");"
+    },
+    {
+     "n": 2427,
+     "commented": true,
+     "text": "// require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");"
+    },
+    {
+     "n": 2466,
+     "commented": true,
+     "text": "// require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");"
+    },
+    {
+     "n": 2605,
+     "commented": true,
+     "text": "// require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");"
+    },
+    {
+     "n": 2862,
+     "commented": true,
+     "text": "// require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");"
+    }
+   ],
+   "reportLines": [
+    {
+     "n": 2185,
+     "text": "    // uint public priceMaxAge = 1200;",
+     "commented": true
+    },
+    {
+     "n": 2287,
+     "text": "        // priceMaxAge = 1200;",
+     "commented": true
+    },
+    {
+     "n": 2311,
+     "text": "    // function setPriceMaxAge(uint newMaxAge) external onlyOwner {",
+     "commented": true
+    },
+    {
+     "n": 2312,
+     "text": "    //     uint old = priceMaxAge;",
+     "commented": true
+    },
+    {
+     "n": 2313,
+     "text": "    //     priceMaxAge = newMaxAge;",
+     "commented": true
+    },
+    {
+     "n": 2314,
+     "text": "    //     emit PriceMaxAgeSet(old, newMaxAge);",
+     "commented": true
+    },
+    {
+     "n": 2315,
+     "text": "    // }",
+     "commented": true
+    },
+    {
+     "n": 2389,
+     "text": "            // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "commented": true
+    },
+    {
+     "n": 2427,
+     "text": "        // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "commented": true
+    },
+    {
+     "n": 2466,
+     "text": "        // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "commented": true
+    },
+    {
+     "n": 2605,
+     "text": "        // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "commented": true
+    },
+    {
+     "n": 2862,
+     "text": "        // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "commented": true
+    }
+   ],
+   "readSiteContext": {
+    "2389": "L2377: function withdrawMax(address asset) external onlyKnownAsset(asset) whenNotPaused(asset) returns (uint maxAmount) {",
+    "2427": "L2414: function mint(address asset, uint amountUSD) external whenNotPaused(asset) onlyActiveAsset(asset) {",
+    "2466": "L2455: function mintMax(address asset) external whenNotPaused(asset) onlyActiveAsset(asset) returns (uint amountMinted) {",
+    "2605": "L2584: function liquidate(",
+    "2862": "L2855: function collateralizationRatio(address user, address asset) public view returns (uint crWad) {"
+   }
+  },
+  "logicEngine": {
+   "hexChars": 169440,
+   "bytes": 84720,
+   "chars": 84720,
+   "lines": 2657,
+   "keccak256": "0xfbfbe8512922eca00acc324ce7d16119d2895184993bbd0946755ee22067cf17",
+   "sha256": "a6e6717cd986ae3f36996acddd7f83f472db68f4bbf1a2b8936994b43ff6b56c",
+   "keccak256_utf8": "0xfbfbe8512922eca00acc324ce7d16119d2895184993bbd0946755ee22067cf17",
+   "sha256_utf8": "a6e6717cd986ae3f36996acddd7f83f472db68f4bbf1a2b8936994b43ff6b56c",
+   "fetchedAt": "2026-11-24T19:02:00.244Z",
+   "block": 1026690,
+   "snapshots": [
+    {
+     "snap": "AUDIT_2026-11-24/st_artifacts/st_logic_code_latest.json",
+     "status": "identical",
+     "identical": true,
+     "snapChars": 169440,
+     "mtime": "2026-11-23T23:05:05.536Z"
+    },
+    {
+     "snap": "AUDIT_2026-11-24/st_artifacts/st_logic_code_latest.sol",
+     "identical": true,
+     "snapChars": 84720,
+     "mtime": "2026-11-23T23:05:05.536Z"
+    }
+   ],
+   "guardHits": [],
+   "priceReadSites": [
+    {
+     "n": 332,
+     "fn": "function getAssetPriceWithTimestamp(address asset) external view returns (uint256 price, u",
+     "text": "function getAssetPriceWithTimestamp(address asset) external view returns (uint256 price, uint256 timestamp) {",
+     "next": "require(asset != address(0), \"Invalid asset address\");"
+    },
+    {
+     "n": 1865,
+     "fn": "function withdrawMax(address asset) external onlyKnownAsset(asset) whenNotPaused(asset) re",
+     "text": "(uint price, uint timestamp) = _cdpPriceOracle().getAssetPriceWithTimestamp(asset);",
+     "next": "require(price > 0, \"invalid price\");"
+    },
+    {
+     "n": 1899,
+     "fn": "function mint(address asset, uint amountUSD) external whenNotPaused(asset) onlyActiveAsset",
+     "text": "(uint price, uint timestamp) = _cdpPriceOracle().getAssetPriceWithTimestamp(asset);",
+     "next": "require(price > 0, \"invalid price\");"
+    },
+    {
+     "n": 1935,
+     "fn": "function mintMax(address asset) external whenNotPaused(asset) onlyActiveAsset(asset) retur",
+     "text": "(uint price, uint timestamp) = _cdpPriceOracle().getAssetPriceWithTimestamp(asset);",
+     "next": "require(price > 0, \"invalid price\");"
+    },
+    {
+     "n": 2047,
+     "fn": "function liquidate(",
+     "text": "(uint priceCollWei, uint timestamp) = _cdpPriceOracle().getAssetPriceWithTimestamp(collateralAsset);",
+     "next": "require(priceCollWei > 0, \"CDPEngine: invalid collateral price\");"
+    },
+    {
+     "n": 2313,
+     "fn": "function collateralizationRatio(address user, address asset) public view returns (uint crW",
+     "text": "(uint price, uint timestamp) = _cdpPriceOracle().getAssetPriceWithTimestamp(asset);",
+     "next": "require(price > 0, \"invalid price\");"
+    }
+   ],
+   "isPriceFreshRefs": [
+    {
+     "n": 358,
+     "text": "function isPriceFresh(address asset, uint256 maxAge) external view returns (bool) {"
+    }
+   ],
+   "lastUpdatedWrites": [
+    {
+     "n": 263,
+     "text": "function _setAssetPrice(address asset, uint256 price) internal {"
+    },
+    {
+     "n": 269,
+     "text": "lastUpdated[asset] = block.timestamp;"
+    },
+    {
+     "n": 279,
+     "text": "function setAssetPrice(address asset, uint256 price) external onlyOwner {"
+    },
+    {
+     "n": 285,
+     "text": "function setAssetPrices(address[] calldata assets, uint256[] calldata priceValues) external onlyOwner {"
+    },
+    {
+     "n": 332,
+     "text": "function getAssetPriceWithTimestamp(address asset) external view returns (uint256 price, uint256 timestamp) {"
+    }
+   ],
+   "headers": [
+    "L108: contract record PriceOracle is Ownable {",
+    "L618: contract record AdminRegistry is Ownable {",
+    "L988: contract TokenMetadata {",
+    "L1032: contract record Proxy is Ownable {",
+    "L1057: contract record TokenFactory is Ownable {",
+    "L1194: contract record Token is ERC20, Ownable, TokenMetadata, Pausable {",
+    "L1324: contract record FeeCollector is Ownable {",
+    "L1348: contract record CDPReserve is Ownable {",
+    "L1395: contract record CDPRegistry is Ownable {",
+    "L1520: contract record CDPVault is Ownable {",
+    "L1631: contract record CDPEngine is Ownable {"
+   ]
+  },
+  "oracle1002": {
+   "hexChars": 666634,
+   "bytes": 333317,
+   "chars": 320947,
+   "lines": 7558,
+   "keccak256": "0x620c3fb5168f282ff7873e5949a4b9df1c73d4a6ee9fbe1eb23db98e6f0d6af4",
+   "sha256": "483c64bd782d0ccea98e209b529d8b59bff62dd7a7a418206b301e20af6d9cd3",
+   "keccak256_utf8": "0x620c3fb5168f282ff7873e5949a4b9df1c73d4a6ee9fbe1eb23db98e6f0d6af4",
+   "sha256_utf8": "483c64bd782d0ccea98e209b529d8b59bff62dd7a7a418206b301e20af6d9cd3",
+   "fetchedAt": "2026-11-24T19:02:15.344Z",
+   "block": 1026690,
+   "headers": [
+    "L789: contract record AdminRegistry is Ownable {",
+    "L1012: contract record FeeCollector is Ownable {",
+    "L1083: contract record Mercata is Authorizable {",
+    "L1284: contract record MercataBridge is Ownable {",
+    "L2144: contract record CDPEngine is Ownable {",
+    "L3136: contract record CDPRegistry is Ownable {",
+    "L3265: contract record CDPVault is Ownable {",
+    "L3381: contract record CDPReserve is Ownable {",
+    "L3414: contract RestStatus {",
+    "L3440: contract record CollateralVault is Ownable {",
+    "L3537: contract record LendingPool is Ownable, Pausable {",
+    "L4770: contract record LendingRegistry is Ownable {",
+    "L4904: contract record LiquidityPool is Ownable  {",
+    "L5066: contract record PoolConfigurator is Ownable {",
+    "L5338: contract record PriceOracle is Ownable {",
+    "L5420: contract record RateStrategy {",
+    "L5447: contract record SafetyModule is Ownable {",
+    "L5799: contract record Pool is Ownable {",
+    "L6326: contract record PoolFactory is Ownable {",
+    "L6622: contract record Proxy is Ownable {",
+    "L6786: contract record RewardsChef is Ownable {",
+    "L7226: contract record Token is ERC20, Ownable, TokenMetadata, Pausable {",
+    "L7354: contract record TokenFactory is Ownable {",
+    "L7479: contract TokenMetadata {",
+    "L7522: contract record Voucher is ERC20, Ownable {"
+   ],
+   "keyLines": [
+    "L5335: * @dev Asset prices are set manually for now; can be upgraded to use external oracles.",
+    "L5352: function _setAssetPrice(address asset, uint256 price) internal {",
+    "L5357: lastUpdated[asset] = block.timestamp;",
+    "L5363: function setAssetPrice(address asset, uint256 price) external onlyOwner {",
+    "L5371: function setAssetPrices(address[] calldata assets, uint256[] calldata priceValues) external onlyOwner {",
+    "L5395: function getAssetPriceWithTimestamp(address asset) external view returns (uint256 price, uint256 timestamp) {",
+    "L5406: function isPriceFresh(address asset, uint256 maxAge) external view returns (bool) {"
+   ],
+   "identicalToEngineBundle": true
+  },
+  "extraLogic": {
+   "0xa55d848ce8da4a955912931444ac995243826478": {
+    "for": "PriceOracle_1002",
+    "stats": {
+     "hexChars": 689182,
+     "bytes": 344591,
+     "chars": 344591,
+     "lines": 11070,
+     "keccak256": "0x824ec4abaf04f456216effd40bab69a7efd789dcf3df0ec5dd4c22aba9b0b231",
+     "sha256": "a9f0bea38e4e07ebdf8068c7c09a62649e56f23c826fe5f099a91ba3e1dfc9ee",
+     "keccak256_utf8": "0x824ec4abaf04f456216effd40bab69a7efd789dcf3df0ec5dd4c22aba9b0b231",
+     "sha256_utf8": "a9f0bea38e4e07ebdf8068c7c09a62649e56f23c826fe5f099a91ba3e1dfc9ee",
+     "fetchedAt": "2026-11-24T19:02:16.576Z",
+     "block": 1026690
+    },
+    "hits": [
+     "L263: contract record AdminRegistry is Ownable {",
+     "L635: contract TokenMetadata {",
+     "L679: contract record Proxy is Ownable {",
+     "L704: contract record TokenFactory is Ownable {",
+     "L841: contract record Token is ERC20, Ownable, TokenMetadata, Pausable {",
+     "L960: contract record PriceOracle is Ownable {",
+     "L1121: lastUpdated[asset] = block.timestamp;",
+     "L1184: function getAssetPriceWithTimestamp(address asset) external view returns (uint256 price, uint256 timestamp) {",
+     "L1210: function isPriceFresh(address asset, uint256 maxAge) external view returns (bool) {",
+     "L1226: contract record FeeCollector is Ownable {",
+     "L1254: contract record StablePool is Ownable {",
+     "L2613: contract record PoolFactory is Ownable {",
+     "L3292: contract record Pool is Ownable {",
+     "L3828: contract record MetalForge is Ownable {",
+     "L4072: contract record Rewards is Ownable {",
+     "L4900: contract record LiquidityPool is Ownable  {",
+     "L5053: contract record SafetyModule is Ownable {",
+     "L5411: contract record LendingPool is Ownable, Pausable {",
+     "L6536: contract record RateStrategy {",
+     "L6559: contract record LendingRegistry is Ownable {",
+     "L6677: contract record CollateralVault is Ownable {",
+     "L6743: contract record PoolConfigurator is Ownable {",
+     "L6969: contract record SaveUSDSTVault is ERC20, Ownable, Pausable {",
+     "L7444: contract record MercataBridge is Ownable {",
+     "L8290: contract record CDPVault is Ownable {",
+     "L8387: contract record CDPReserve is Ownable {",
+     "L8440: contract record CDPEngine is Ownable {",
+     "L9359: contract record CDPRegistry is Ownable {",
+     "L9481: contract Escrow is Ownable {",
+     "L9657: contract record VaultFactory is Ownable {",
+     "L9937: contract record Vault is Ownable, Pausable {",
+     "L10671: contract record YieldVault is ERC4626, Ownable, Pausable {",
+     "L10910: contract record Mercata is Authorizable {"
+    ]
+   },
+   "0x3c45c3e39600e2be8bf7ead49debc51bff83f397": {
+    "for": "LendingPool_1005",
+    "stats": {
+     "hexChars": 203244,
+     "bytes": 101622,
+     "chars": 101622,
+     "lines": 3270,
+     "keccak256": "0x6f85222a27497e5beeed57d4a6e6c40f2889047d9e2dc0d1fe9057d70751413d",
+     "sha256": "537cd9bd2631c3c9c828fd9170ed7d4272ff8e2b7b7241973315d4c72e034d98",
+     "keccak256_utf8": "0x6f85222a27497e5beeed57d4a6e6c40f2889047d9e2dc0d1fe9057d70751413d",
+     "sha256_utf8": "537cd9bd2631c3c9c828fd9170ed7d4272ff8e2b7b7241973315d4c72e034d98",
+     "fetchedAt": "2026-11-24T19:02:17.776Z",
+     "block": 1026690
+    },
+    "hits": [
+     "L354: contract record AdminRegistry is Ownable {",
+     "L724: contract TokenMetadata {",
+     "L768: contract record Proxy is Ownable {",
+     "L793: contract record TokenFactory is Ownable {",
+     "L930: contract record Token is ERC20, Ownable, TokenMetadata, Pausable {",
+     "L1063: contract record LiquidityPool is Ownable  {",
+     "L1208: contract record CollateralVault is Ownable {",
+     "L1270: contract record RateStrategy {",
+     "L1287: contract record PriceOracle is Ownable {",
+     "L1448: lastUpdated[asset] = block.timestamp;",
+     "L1511: function getAssetPriceWithTimestamp(address asset) external view returns (uint256 price, uint256 timestamp) {",
+     "L1537: function isPriceFresh(address asset, uint256 maxAge) external view returns (bool) {",
+     "L1557: contract record LendingRegistry is Ownable {",
+     "L1684: contract record SafetyModule is Ownable {",
+     "L2047: contract record FeeCollector is Ownable {",
+     "L2078: contract record LendingPool is Ownable, Pausable {"
+    ]
+   },
+   "0x0000000000000000000000000000000000001112": {
+    "for": "CDPRegistry_1012",
+    "stats": {
+     "hexChars": 666634,
+     "bytes": 333317,
+     "chars": 320947,
+     "lines": 7558,
+     "keccak256": "0x620c3fb5168f282ff7873e5949a4b9df1c73d4a6ee9fbe1eb23db98e6f0d6af4",
+     "sha256": "483c64bd782d0ccea98e209b529d8b59bff62dd7a7a418206b301e20af6d9cd3",
+     "keccak256_utf8": "0x620c3fb5168f282ff7873e5949a4b9df1c73d4a6ee9fbe1eb23db98e6f0d6af4",
+     "sha256_utf8": "483c64bd782d0ccea98e209b529d8b59bff62dd7a7a418206b301e20af6d9cd3",
+     "fetchedAt": "2026-11-24T19:02:18.866Z",
+     "block": 1026690
+    },
+    "hits": [
+     "L789: contract record AdminRegistry is Ownable {",
+     "L1012: contract record FeeCollector is Ownable {",
+     "L1083: contract record Mercata is Authorizable {",
+     "L1284: contract record MercataBridge is Ownable {",
+     "L2144: contract record CDPEngine is Ownable {",
+     "L2185: // uint public priceMaxAge = 1200;",
+     "L2287: // priceMaxAge = 1200;",
+     "L2312: //     uint old = priceMaxAge;",
+     "L2313: //     priceMaxAge = newMaxAge;",
+     "L2389: // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "L2427: // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "L2466: // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "L2605: // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "L2862: // require(block.timestamp - timestamp <= priceMaxAge, \"CDPEngine: stale price\");",
+     "L3136: contract record CDPRegistry is Ownable {",
+     "L3265: contract record CDPVault is Ownable {",
+     "L3381: contract record CDPReserve is Ownable {",
+     "L3414: contract RestStatus {",
+     "L3440: contract record CollateralVault is Ownable {",
+     "L3537: contract record LendingPool is Ownable, Pausable {",
+     "L4770: contract record LendingRegistry is Ownable {",
+     "L4904: contract record LiquidityPool is Ownable  {",
+     "L5066: contract record PoolConfigurator is Ownable {",
+     "L5338: contract record PriceOracle is Ownable {",
+     "L5357: lastUpdated[asset] = block.timestamp;",
+     "L5395: function getAssetPriceWithTimestamp(address asset) external view returns (uint256 price, uint256 timestamp) {",
+     "L5406: function isPriceFresh(address asset, uint256 maxAge) external view returns (bool) {",
+     "L5420: contract record RateStrategy {",
+     "L5447: contract record SafetyModule is Ownable {",
+     "L5799: contract record Pool is Ownable {",
+     "L6326: contract record PoolFactory is Ownable {",
+     "L6622: contract record Proxy is Ownable {",
+     "L6786: contract record RewardsChef is Ownable {",
+     "L7226: contract record Token is ERC20, Ownable, TokenMetadata, Pausable {",
+     "L7354: contract record TokenFactory is Ownable {",
+     "L7479: contract TokenMetadata {",
+     "L7522: contract record Voucher is ERC20, Ownable {"
+    ]
+   }
+  }
+ },
+ "proxy": {
+  "PriceOracle_1002": {
+   "address": "0x0000000000000000000000000000000000001002",
+   "cirrusStatus": 200,
+   "cirrusBody": "[{\"address\":\"0000000000000000000000000000000000001002\",\"block_hash\":\"326147dbb6a2e8f717220b9909b736ef95fea19e36cde3322d614422fa609ad4\",\"block_timestamp\":\"2026-11-24 19:01:03 UTC\",\"block_number\":\"1026690\",\"creator\":\"BlockApps\",\"contract_name\":\"Proxy\",\"_owner\":\"000000000000000000000000000000000000100c\",\"logicContract\":\"a55d848ce8da4a955912931444ac995243826478\"}]",
+   "logicContract": "0xa55d848ce8da4a955912931444ac995243826478",
+   "contractName": "Proxy",
+   "cirrusBlockNumber": "1026690",
+   "cirrusBlockTimestamp": "2026-11-24 19:01:03 UTC",
+   "logicContractCall": null
+  },
+  "LendingPool_1005": {
+   "address": "0x0000000000000000000000000000000000001005",
+   "cirrusStatus": 200,
+   "cirrusBody": "[{\"address\":\"0000000000000000000000000000000000001005\",\"block_hash\":\"a6998486247c436a52bb6d54aff9c8ebda15b3f706fb587eb51430aae767703c\",\"block_timestamp\":\"2026-11-23 18:41:32 UTC\",\"block_number\":\"1022221\",\"creator\":\"BlockApps\",\"contract_name\":\"Proxy\",\"_owner\":\"000000000000000000000000000000000000100c\",\"logicContract\":\"3c45c3e39600e2be8bf7ead49debc51bff83f397\"}]",
+   "logicContract": "0x3c45c3e39600e2be8bf7ead49debc51bff83f397",
+   "contractName": "Proxy",
+   "cirrusBlockNumber": "1022221",
+   "cirrusBlockTimestamp": "2026-11-23 18:41:32 UTC",
+   "logicContractCall": null
+  },
+  "CDPEngine_1011": {
+   "address": "0x0000000000000000000000000000000000001011",
+   "cirrusStatus": 200,
+   "cirrusBody": "[{\"address\":\"0000000000000000000000000000000000001011\",\"block_hash\":\"b0a4c20479d92576e3c298c086399d5bd459f9d3f2497ac2c2717f620e153808\",\"block_timestamp\":\"2026-11-23 19:01:06 UTC\",\"block_number\":\"1022343\",\"creator\":\"BlockApps\",\"contract_name\":\"Proxy\",\"_owner\":\"000000000000000000000000000000000000100c\",\"logicContract\":\"fe41370d1ab28d7ce9d2d0f8944e1dffc29e21b4\"}]",
+   "logicContract": "0xfe41370d1ab28d7ce9d2d0f8944e1dffc29e21b4",
+   "contractName": "Proxy",
+   "cirrusBlockNumber": "1022343",
+   "cirrusBlockTimestamp": "2026-11-23 19:01:06 UTC",
+   "logicContractCall": null
+  },
+  "CDPRegistry_1012": {
+   "address": "0x0000000000000000000000000000000000001012",
+   "cirrusStatus": 200,
+   "cirrusBody": "[{\"address\":\"0000000000000000000000000000000000001012\",\"block_hash\":\"9f91960d2a441a789b9681da874addbc5a90898f224ec0e965974d0fb5dabb63\",\"block_timestamp\":\"1970-01-01 00:00:00 UTC\",\"block_number\":\"0\",\"creator\":\"BlockApps\",\"contract_name\":\"Proxy\",\"_owner\":\"000000000000000000000000000000000000100c\",\"logicContract\":\"0000000000000000000000000000000000001112\"}]",
+   "logicContract": "0x0000000000000000000000000000000000001112",
+   "contractName": "Proxy",
+   "cirrusBlockNumber": "0",
+   "cirrusBlockTimestamp": "1970-01-01 00:00:00 UTC",
+   "logicContractCall": null
+  }
+ },
+ "live": {
+  "block": {
+   "number": 1026690,
+   "timestamp": 1795546863,
+   "iso": "2026-11-24T19:01:03.000Z",
+   "hash": "0x326147dbb6a2e8f717220b9909b736ef95fea19e36cde3322d614422fa609ad4",
+   "wall": "2026-11-24T19:01:57.114Z"
+  },
+  "totalDebtAllRaw": "0x00000000000000000000000000000000000000000003dd43f7569f5d381f99ef",
+  "totalDebtAll": "4671674206018815743990255",
+  "totalDebtAllUSDST": 4671674.206018816,
+  "collateralAssetCountRaw": "0x0000000000000000000000000000000000000000000000000000000000000016",
+  "collateralAssetCount": 22,
+  "globalPaused": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "owner": "0x000000000000000000000000000000000000000000000000000000000000100c",
+  "registryAddress": "0x0000000000000000000000000000000000001012",
+  "registryPriceOracle": null,
+  "collateralParams": {
+   "NVDA": {
+    "liquidationRatio": "1500000000000000000",
+    "minCR": "1550000000000000000",
+    "stabilityFeeRate": "1000000001090862085746321864",
+    "debtFloor": "1000000000000000000",
+    "debtCeiling": "10000000000000000000000000",
+    "paused": false,
+    "LR_pct": 150,
+    "minCR_pct": 155,
+    "debtFloorUSD": 1,
+    "debtCeilingUSD": 10000000,
+    "stabilityFeePerSec": 1.000000001090862,
+    "wall": "2026-11-24T19:02:28.614Z"
+   },
+   "SPY": {
+    "liquidationRatio": "1500000000000000000",
+    "minCR": "1550000000000000000",
+    "stabilityFeeRate": "1000000001090862085746321864",
+    "debtFloor": "1000000000000000000",
+    "debtCeiling": "10000000000000000000000000",
+    "paused": false,
+    "LR_pct": 150,
+    "minCR_pct": 155,
+    "debtFloorUSD": 1,
+    "debtCeilingUSD": 10000000,
+    "stabilityFeePerSec": 1.000000001090862,
+    "wall": "2026-11-24T19:02:29.734Z"
+   },
+   "WTSLAX": {
+    "liquidationRatio": "1500000000000000000",
+    "minCR": "1550000000000000000",
+    "stabilityFeeRate": "1000000000627937192491029868",
+    "debtFloor": "1000000000000000000",
+    "debtCeiling": "10000000000000000000000000",
+    "paused": false,
+    "LR_pct": 150,
+    "minCR_pct": 155,
+    "debtFloorUSD": 1,
+    "debtCeilingUSD": 10000000,
+    "stabilityFeePerSec": 1.000000000627937,
+    "wall": "2026-11-24T19:02:31.054Z"
+   }
+  },
+  "oracle": {
+   "NVDA": {
+    "raw": "0x00000000000000000000000000000000000000000000000851171c423b4333c0000000000000000000000000000000000000000000000000000000006b05df2c",
+    "price": "153417122702000600000",
+    "priceUSD": 153.4171227020006,
+    "lastUpdated": 1795546924,
+    "lastUpdatedIso": "2026-11-24T19:02:04.000Z",
+    "ageSecVsBlock": -61,
+    "ageMinVsBlock": -1.0166666666666666,
+    "wall": "2026-11-24T19:02:31.055Z"
+   },
+   "SPY": {
+    "raw": "0x000000000000000000000000000000000000000000000026e61376bb0d6b8000000000000000000000000000000000000000000000000000000000006b05df2c",
+    "price": "717555000000000000000",
+    "priceUSD": 717.5550000000001,
+    "lastUpdated": 1795546924,
+    "lastUpdatedIso": "2026-11-24T19:02:04.000Z",
+    "ageSecVsBlock": -61,
+    "ageMinVsBlock": -1.0166666666666666,
+    "wall": "2026-11-24T19:02:32.188Z"
+   },
+   "WTSLAX": {
+    "raw": "0x000000000000000000000000000000000000000000000014c2c6c1f01f590000000000000000000000000000000000000000000000000000000000006b05df2c",
+    "price": "382970000000000000000",
+    "priceUSD": 382.97,
+    "lastUpdated": 1795546924,
+    "lastUpdatedIso": "2026-11-24T19:02:04.000Z",
+    "ageSecVsBlock": -61,
+    "ageMinVsBlock": -1.0166666666666666,
+    "wall": "2026-11-24T19:02:33.393Z"
+   }
+  },
+  "oracleUsed": "0x0000000000000000000000000000000000001002",
+  "isPriceFresh(NVDA,1200)": "0x0000000000000000000000000000000000000000000000000000000000000001",
+  "isPriceFresh(NVDA,300)": "0x0000000000000000000000000000000000000000000000000000000000000001",
+  "isPriceFresh(SPY,1200)": "0x0000000000000000000000000000000000000000000000000000000000000001",
+  "lastUpdated(NVDA)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "prices(NVDA)": "0x0000000000000000000000000000000000000000000000000000000000000000",
+  "getAssetPrice(NVDA)": "0x00000000000000000000000000000000000000000000000851171c423b4333c0",
+  "crossRpc": {
+   "url": "https://app.strato.nexus/rpc",
+   "totalDebtAll": "0x00000000000000000000000000000000000000000003dd43f7569f5d381f99ef",
+   "sameDebt": true,
+   "collateralAssetCount": 22
+  }
+ },
+ "sweep": [
+  {
+   "i": 0,
+   "address": "0x19a7ebee83ed53cb5917aad3f2b1c2cd37da771d",
+   "symbol": "SPY",
+   "totalDebt": "5000000000000000000",
+   "totalDebtUSD": 5,
+   "wall": "2026-11-24T19:02:49.055Z",
+   "price": "717555000000000000000",
+   "priceUSD": 717.5550000000001,
+   "lastUpdated": 1795546924,
+   "lastUpdatedIso": "2026-11-24T19:02:04.000Z",
+   "ageSec": -61
+  },
+  {
+   "i": 1,
+   "address": "0x1ac696799624c75050b10b7ee3e6fcf6f1f39aa1",
+   "symbol": "wSPYx",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:02:53.993Z",
+   "price": "722499995192067500000",
+   "priceUSD": 722.4999951920674,
+   "lastUpdated": 1795546924,
+   "lastUpdatedIso": "2026-11-24T19:02:04.000Z",
+   "ageSec": -61
+  },
+  {
+   "i": 2,
+   "address": "0x2c33aa5f8bbfe3c15e356a5e87464310db12376e",
+   "symbol": "awstETH",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:02:58.719Z",
+   "price": "2104537649980173500000",
+   "priceUSD": 2104.5376499801732,
+   "lastUpdated": 1795546924,
+   "lastUpdatedIso": "2026-11-24T19:02:04.000Z",
+   "ageSec": -61
+  },
+  {
+   "i": 3,
+   "address": "0x2c59ef92d08efde71fe1a1cb5b45f4f6d48fcc94",
+   "symbol": "SILVST",
+   "totalDebt": "37687556055351143389677",
+   "totalDebtUSD": 37687.55605535114,
+   "wall": "2026-11-24T19:03:03.562Z",
+   "price": "40834170000000000000",
+   "priceUSD": 40.83417,
+   "lastUpdated": 1795546924,
+   "lastUpdatedIso": "2026-11-24T19:02:04.000Z",
+   "ageSec": -61
+  },
+  {
+   "i": 4,
+   "address": "0x2e4789eb7db143576da25990a3c0298917a8a87d",
+   "symbol": "rETH",
+   "totalDebt": "2907087988551282369615",
+   "totalDebtUSD": 2907.0879885512823,
+   "wall": "2026-11-24T19:03:08.397Z",
+   "price": "1969049177770540100000",
+   "priceUSD": 1969.0491777705402,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 5,
+   "address": "0x465c7e3061bc239df88c37d315be52f5487959ec",
+   "symbol": "aUSDC",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:03:13.209Z",
+   "price": "1194979996835917000",
+   "priceUSD": 1.1949799968359172,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 6,
+   "address": "0x47de839c03a3b014c0cc4f3b9352979a5038f910",
+   "symbol": "XAUt",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:03:18.153Z",
+   "price": "3545597780399999700000",
+   "priceUSD": 3545.5977803999995,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 7,
+   "address": "0x491cdfe98470bfe69b662ab368826dca0fc2f24d",
+   "symbol": "PAXG",
+   "totalDebt": "308978380967119307987",
+   "totalDebtUSD": 308.9783809671193,
+   "wall": "2026-11-24T19:03:22.897Z",
+   "price": "3546720000000000000000",
+   "priceUSD": 3546.72,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 8,
+   "address": "0x5f46258f73c405a58331c1a19e54add394637b06",
+   "symbol": "aWBTC",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:03:27.730Z",
+   "price": "60155483957176440000000",
+   "priceUSD": 60155.483957176446,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 9,
+   "address": "0x6d40952f0895d21d2bf20cd088f0eb9a1574583f",
+   "symbol": "aWETH",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:03:32.646Z",
+   "price": "1800315110580073000000",
+   "priceUSD": 1800.315110580073,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 10,
+   "address": "0x6e2d93d323edf1b3cc4672a909681b6a430cae64",
+   "symbol": "sUSDS",
+   "totalDebt": "1654063460659638961715",
+   "totalDebtUSD": 1654.063460659639,
+   "wall": "2026-11-24T19:03:37.485Z",
+   "price": "1118714557745439000",
+   "priceUSD": 1.118714557745439,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 11,
+   "address": "0x6f247ad55cb444e3e8db0fe225aea2cf1ed62fe1",
+   "symbol": "aweETH",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:03:42.312Z",
+   "price": "1865181450887418600000",
+   "priceUSD": 1865.1814508874186,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 12,
+   "address": "0x7a99b5ba11ac280cdd5caf52c12fe89fb1b8d2f9",
+   "symbol": "WBTC",
+   "totalDebt": "14395130472107071224553",
+   "totalDebtUSD": 14395.130472107072,
+   "wall": "2026-11-24T19:03:47.147Z",
+   "price": "59949000000000000000000",
+   "priceUSD": 59949,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 13,
+   "address": "0x7d2a2b963e1fa273b60f9b7891392903de5e66b8",
+   "symbol": "aUSDT",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:03:51.959Z",
+   "price": "1182788348821616600",
+   "priceUSD": 1.1827883488216167,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 14,
+   "address": "0x937efa7e3a77e20bbdbd7c0d32b6514f368c1010",
+   "symbol": "USDST",
+   "totalDebt": "680165232582303203",
+   "totalDebtUSD": 0.6801652325823032,
+   "wall": "2026-11-24T19:03:56.809Z",
+   "price": "1000000000000000000",
+   "priceUSD": 1,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 15,
+   "address": "0x93fb7295859b2d70199e0a4883b7c320cf874e6c",
+   "symbol": "ETH",
+   "totalDebt": "6566778649988323673355",
+   "totalDebtUSD": 6566.778649988324,
+   "wall": "2026-11-24T19:04:01.630Z",
+   "price": "1676829999999999800000",
+   "priceUSD": 1676.8299999999997,
+   "lastUpdated": 1795546985,
+   "lastUpdatedIso": "2026-11-24T19:03:05.000Z",
+   "ageSec": -122
+  },
+  {
+   "i": 16,
+   "address": "0xb8fa2db41236b1421eb8aea8a52826ba32096fbf",
+   "symbol": "NVDA",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:04:06.477Z",
+   "price": "153158204842959270000",
+   "priceUSD": 153.15820484295926,
+   "lastUpdated": 1795547044,
+   "lastUpdatedIso": "2026-11-24T19:04:04.000Z",
+   "ageSec": -181
+  },
+  {
+   "i": 17,
+   "address": "0xc6c3e9881665d53ae8c222e24ca7a8d069aa56ca",
+   "symbol": "syrupUSDC",
+   "totalDebt": "6442660172752981535390",
+   "totalDebtUSD": 6442.660172752981,
+   "wall": "2026-11-24T19:04:11.322Z",
+   "price": "1193397162659121200",
+   "priceUSD": 1.193397162659121,
+   "lastUpdated": 1795547044,
+   "lastUpdatedIso": "2026-11-24T19:04:04.000Z",
+   "ageSec": -181
+  },
+  {
+   "i": 18,
+   "address": "0xcdc93d30182125e05eec985b631c7c61b3f63ff0",
+   "symbol": "GOLDST",
+   "totalDebt": "4590106341748768832415207",
+   "totalDebtUSD": 4590106.341748769,
+   "wall": "2026-11-24T19:04:16.036Z",
+   "price": "3556086060000000000000",
+   "priceUSD": 3556.08606,
+   "lastUpdated": 1795547044,
+   "lastUpdatedIso": "2026-11-24T19:04:04.000Z",
+   "ageSec": -181
+  },
+  {
+   "i": 19,
+   "address": "0xf147e193fd1a629aa75aedd4758444ec0c969ca8",
+   "symbol": "wTSLAx",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:04:20.865Z",
+   "price": "383163381775637300000",
+   "priceUSD": 383.1633817756373,
+   "lastUpdated": 1795547044,
+   "lastUpdatedIso": "2026-11-24T19:04:04.000Z",
+   "ageSec": -181
+  },
+  {
+   "i": 20,
+   "address": "0xf2aa370405030a434ae07e7826178325c675e925",
+   "symbol": "wstETH",
+   "totalDebt": "11599928924436768809553",
+   "totalDebtUSD": 11599.928924436768,
+   "wall": "2026-11-24T19:04:25.798Z",
+   "price": "2101449232099958000000",
+   "priceUSD": 2101.449232099958,
+   "lastUpdated": 1795547044,
+   "lastUpdatedIso": "2026-11-24T19:04:04.000Z",
+   "ageSec": -181
+  },
+  {
+   "i": 21,
+   "address": "0x27920067dc1f55fcc0d2ee73f07d15d1aafe9d2a",
+   "symbol": "cbDOGE",
+   "totalDebt": "0",
+   "totalDebtUSD": 0,
+   "wall": "2026-11-24T19:04:30.641Z",
+   "price": "55301149685706980",
+   "priceUSD": 0.05530114968570698,
+   "lastUpdated": 1795547044,
+   "lastUpdatedIso": "2026-11-24T19:04:04.000Z",
+   "ageSec": -181
+  }
+ ],
+ "sweepSummary": {
+  "assets": 22,
+  "priced": 22,
+  "staleOver1200s": 0,
+  "staleOver3600s": 0,
+  "minAgeSec": -181,
+  "maxAgeSec": -61,
+  "distinctLastUpdated": [
+   1795546924,
+   1795546985,
+   1795547044
+  ],
+  "sumPerAssetDebt": 4671674.206018816,
+  "wall": "2026-11-24T19:04:30.642Z"
+ },
+ "defillama": {
+  "protocol_strato-cdp": {
+   "status": 200,
+   "name": "STRATO CDP",
+   "url": "https://app.strato.nexus/",
+   "category": "CDP",
+   "currentChainTvls": {
+    "Strato": 11521246.43776,
+    "Strato-staking": 0,
+    "staking": 0
+   },
+   "chainTvlsKeys": [
+    "Strato",
+    "Strato-staking",
+    "staking"
+   ],
+   "lastTvlPoint": {
+    "date": 1795542467,
+    "totalLiquidityUSD": 11521246
+   },
+   "listedAt": 1778867007,
+   "wall": "2026-11-24T19:04:31.797Z",
+   "rawLen": 215060,
+   "truncated": false
+  },
+  "histProtocol_strato-cdp": {
+   "status": 500,
+   "body": "Internal Error"
+  },
+  "chain_strato": {
+   "status": 200,
+   "points": 194,
+   "last": {
+    "date": 1795478400,
+    "tvl": 12115659
+   },
+   "max": {
+    "date": 1787616000,
+    "tvl": 17702626
+   },
+   "wall": "2026-11-24T19:04:34.051Z"
+  }
+ },
+ "finished": "2026-11-24T19:04:34.051Z",
+ "requests": 133
+}

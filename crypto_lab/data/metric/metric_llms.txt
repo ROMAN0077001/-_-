@@ -1,0 +1,52 @@
+# Metric
+
+## Docs v2
+
+- [Introduction](https://docs.metric.xyz/start-here/readme.md)
+- [How Metric works](https://docs.metric.xyz/start-here/how-metric-works.md)
+- [Contact us](https://docs.metric.xyz/start-here/contact-us.md): Metric is happy to talk to anyone who trades, makes markets or builds onchain.
+- [Liquidity and bins](https://docs.metric.xyz/how-pools-work/liquidity-and-bins.md)
+- [Price Providers](https://docs.metric.xyz/how-pools-work/price-providers.md)
+- [Oracles](https://docs.metric.xyz/how-pools-work/oracles.md)
+- [Extensions](https://docs.metric.xyz/how-pools-work/extensions-and-permissions.md)
+- [Anchored standard](https://docs.metric.xyz/how-pools-work/anchored-pricing.md)
+- [Freshness and ordering](https://docs.metric.xyz/how-pools-work/freshness-and-ordering.md): How a trade meets the maker's latest price update on each chain.
+- [Trade](https://docs.metric.xyz/use-metric/trade.md)
+- [Fees](https://docs.metric.xyz/use-metric/fees.md)
+- [Pool tiers](https://docs.metric.xyz/use-metric/pool-tiers.md)
+- [Risks and safeguards](https://docs.metric.xyz/use-metric/risks-and-safeguards.md)
+- [Provide and manage liquidity](https://docs.metric.xyz/use-metric/provide-and-manage-liquidity.md)
+- [Understanding your returns](https://docs.metric.xyz/use-metric/provide-and-manage-liquidity/understanding-your-returns.md)
+- [Curators](https://docs.metric.xyz/use-metric/provide-and-manage-liquidity/public-pools-and-curation.md)
+- [Referrals](https://docs.metric.xyz/use-metric/referrals.md)
+- [Getting started](https://docs.metric.xyz/run-a-pool/getting-started.md)
+- [Build a Price Provider](https://docs.metric.xyz/run-a-pool/build-a-price-provider.md)
+- [Build an extension](https://docs.metric.xyz/run-a-pool/build-an-extension.md)
+- [Configure a pool](https://docs.metric.xyz/run-a-pool/create-and-configure-a-pool.md)
+- [Routing quality](https://docs.metric.xyz/run-a-pool/routing-quality.md)
+- [Operate a pool](https://docs.metric.xyz/run-a-pool/price-updates-and-monitoring.md)
+- [Best practices](https://docs.metric.xyz/run-a-pool/chain-specific-guides.md)
+- [Ethereum](https://docs.metric.xyz/run-a-pool/chain-specific-guides/ethereum.md)
+- [BSC](https://docs.metric.xyz/run-a-pool/chain-specific-guides/bsc.md)
+- [Robinhood](https://docs.metric.xyz/run-a-pool/chain-specific-guides/robinhood.md)
+- [Open source kit](https://docs.metric.xyz/run-a-pool/examples.md)
+- [Integrate Metric liquidity](https://docs.metric.xyz/integrate/integrate-metric-liquidity.md): For aggregators and solvers
+- [Via API](https://docs.metric.xyz/integrate/integrate-metric-liquidity/via-api.md)
+- [Via smart contracts](https://docs.metric.xyz/integrate/integrate-metric-liquidity/via-smart-contracts.md)
+- [Estimate a fill from depth](https://docs.metric.xyz/integrate/integrate-metric-liquidity/estimate-a-fill-from-depth.md): Price an order from bid/ask depth, including the bin it ends in
+- [API](https://docs.metric.xyz/reference/api.md)
+- [Metadata](https://docs.metric.xyz/reference/api/metadata.md)
+- [Retrieve pool bid and ask](https://docs.metric.xyz/reference/api/retrieve-current-bid-and-ask.md)
+- [Retrieve pool batch bid and ask](https://docs.metric.xyz/reference/api/retrieve-batch-bid-and-ask.md)
+- [Find best route](https://docs.metric.xyz/reference/api/find-best-route.md)
+- [PropAMM quote](https://docs.metric.xyz/reference/api/pamm-quote.md)
+- [Smart contracts](https://docs.metric.xyz/reference/smart-contracts.md)
+- [Get quote](https://docs.metric.xyz/reference/smart-contracts/get-quote.md): Simulate a swap offchain to get exact token deltas, without executing it or changing state.
+- [Get liquidity depth](https://docs.metric.xyz/reference/smart-contracts/get-liquidity-depth.md)
+- [Swapping via router](https://docs.metric.xyz/reference/smart-contracts/swapping-via-router.md): Execute swaps through MetricOmmSimpleRouter without implementing a callback.
+- [Swapping directly via pool](https://docs.metric.xyz/reference/smart-contracts/swapping-directly-via-pool.md): Call swap on the pool and settle via the IMetricOmmSwapCallback callback.
+- [SDK](https://docs.metric.xyz/reference/sdk.md): TypeScript SDK for quoting, swapping and managing liquidity on Metric.
+- [Contract addresses](https://docs.metric.xyz/reference/supported-chains-and-deployments.md): Current Metric contract addresses (factory, router, oracles, price providers, extensions) and supported chains.
+- [Glossary](https://docs.metric.xyz/reference/glossary.md): Definitions of the terms used across these docs, from pools and fees to contract details.
+- [LLM Context](https://docs.metric.xyz/reference/llm-context.md)
+- [Security and audits](https://docs.metric.xyz/reference/security-and-audits.md)

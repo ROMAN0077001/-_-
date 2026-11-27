@@ -1,0 +1,8 @@
+profiles:
+  default:
+    network: Custom
+    private_key: ed25519-priv-0x9114fac2b778b56fa22e8e2fce9a186356cb65a0d9780466cf9aac2c63c67596
+    public_key: ed25519-pub-0x969a1341296f3d46e84c8deb282d4c788e087e73c0da8e06d328458485811f02
+    account: 3c7421c4342c15355b3e1ab2bba9730c497e75ce1c7d8704c91cadb221f38c90
+    rest_url: "https://testnet.movementnetwork.xyz/v1"
+    faucet_url: "https://faucet.testnet.movementnetwork.xyz"

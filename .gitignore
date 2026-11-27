@@ -1,0 +1,30 @@
+# временные и тяжёлые
+_TEMP/
+extracted/
+_AUDIT_TMP/
+crypto_lab/tmp/
+crypto_lab/node_modules/
+crypto_lab/medusa_test/
+crypto_lab/hypurrfi_fuzz/
+crypto_lab/monad_map/**/node_modules/
+crypto_lab/**/cache/
+crypto_lab/**/out/
+**/node_modules/
+**/.forge/
+**/cache/
+*.log
+*.tmp
+.env
+*.mnemonic
+*.keystore
+АУДИТ_2026-11-24/hf_aave_src_*/
+АУДИТ_2026-11-24/_web_cache/
+# junctions и внешние архивы (не трогать)
+_ARCHIVE_QODER_C/
+_ARCHIVE_ZCODE_C/
+АРХИВ_С_ДИСКА_C/
+.sharrowkin/
+.zwork/
+.mlai/
+# vendor-клоны контестов (восстанавливаются git clone)
+crypto_lab/contests/

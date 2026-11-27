@@ -1,0 +1,8 @@
+[
+  {
+    "name": "EXAMPLE (edit me): bridged USDC.e on chain B vs Circle lockbox on Ethereum",
+    "wrapped": { "chain": "avalanche", "token": "0x<WRAPPED_TOKEN_ON_B>", "decimals": 6 },
+    "locked":  { "chain": "ethereum", "token": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48", "holder": "0x<LOCKER_CONTRACT_ON_A>", "decimals": 6 },
+    "tolerancePct": 0.5
+  }
+]

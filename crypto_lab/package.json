@@ -1,0 +1,17 @@
+{
+  "name": "crypto_lab",
+  "version": "1.0.0",
+  "description": "Read-only детекторы для мостов и эмиссии. Часть лаборатории из `../_extract_crypto/crypto_exploits_research/09_СРЕДА_ПРОВЕРКИ_ГИПОТЕЗ.md`.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.99.0",
+    "ethers": "^6.17.0"
+  }
+}

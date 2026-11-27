@@ -1,0 +1,152 @@
+{
+  "status": "full",
+  "files": 34,
+  "compiler": {
+    "version": "0.8.33+commit.64118f21"
+  },
+  "contractName": [
+    "src/Stock.sol:Stock"
+  ],
+  "evmVersion": "cancun",
+  "optimization": "true/200",
+  "viaIR": null,
+  "sourcesInMetadata": 33,
+  "list": [
+    {
+      "rel": "metadata.json",
+      "len": 29657
+    },
+    {
+      "rel": "sources\\src\\Stock.sol",
+      "len": 5647
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\cryptography\\ECDSA.sol",
+      "len": 12162
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\token\\ERC20\\extensions\\IERC20Metadata.sol",
+      "len": 684
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\contracts\\utils\\cryptography\\EIP712Upgradeable.sol",
+      "len": 8580
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\cryptography\\MessageHashUtils.sol",
+      "len": 4251
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\token\\ERC20\\IERC20.sol",
+      "len": 2781
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\contracts\\token\\ERC20\\ERC20Upgradeable.sol",
+      "len": 12148
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\contracts\\token\\ERC20\\extensions\\ERC20PermitUpgradeable.sol",
+      "len": 3162
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IStock.sol",
+      "len": 507
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IScaledUIAmountBalances.sol",
+      "len": 330
+    },
+    {
+      "rel": "sources\\src\\Roles.sol",
+      "len": 930
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\interfaces\\draft-IERC6093.sol",
+      "len": 6534
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\proxy\\utils\\Initializable.sol",
+      "len": 9279
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\math\\Math.sol",
+      "len": 32132
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IScaledUIAmountNewUIMultiplier.sol",
+      "len": 450
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IAccessControlsRegistry.sol",
+      "len": 629
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\contracts\\utils\\ContextUpgradeable.sol",
+      "len": 1215
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\token\\ERC20\\extensions\\IERC20Permit.sol",
+      "len": 3808
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\Strings.sol",
+      "len": 19883
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\math\\SignedMath.sol",
+      "len": 2613
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\access\\IAccessControl.sol",
+      "len": 3343
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\Panic.sol",
+      "len": 1973
+    },
+    {
+      "rel": "sources\\src\\OraclePausable.sol",
+      "len": 1149
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\math\\SafeCast.sol",
+      "len": 34943
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\introspection\\IERC165.sol",
+      "len": 871
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IScaledUIAmount.sol",
+      "len": 516
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\utils\\Bytes.sol",
+      "len": 11344
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\contracts\\utils\\introspection\\ERC165Upgradeable.sol",
+      "len": 1169
+    },
+    {
+      "rel": "sources\\src\\ERC20ScaledUIUpgradeable.sol",
+      "len": 4057
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IOraclePausable.sol",
+      "len": 201
+    },
+    {
+      "rel": "sources\\src\\AccessControlled.sol",
+      "len": 1315
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\contracts\\utils\\NoncesUpgradeable.sol",
+      "len": 2346
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts-upgradeable\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC5267.sol",
+      "len": 740
+    }
+  ]
+}

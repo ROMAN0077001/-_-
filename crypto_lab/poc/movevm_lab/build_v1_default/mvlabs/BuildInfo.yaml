@@ -1,0 +1,51 @@
+---
+compiled_package_info:
+  package_name: mvlabs
+  address_alias_instantiation:
+    mvlabs: 3c7421c4342c15355b3e1ab2bba9730c497e75ce1c7d8704c91cadb221f38c90
+  source_digest: 1B3BB35C829252141B6EFD06FD9F1ED703164A4004FC958BE1C6EC48AA6B88DF
+  build_flags:
+    dev_mode: false
+    test_mode: false
+    verify_mode: false
+    override_std: ~
+    generate_docs: false
+    generate_abis: false
+    generate_move_model: true
+    full_model_generation: true
+    install_dir: ~
+    force_recompilation: false
+    additional_named_addresses: {}
+    forced_named_addresses: {}
+    fetch_deps_only: false
+    skip_fetch_latest_git_deps: false
+    compiler_config:
+      bytecode_version: 10
+      known_attributes:
+        - bytecode_instruction
+        - deprecated
+        - event
+        - expected_failure
+        - "fmt::skip"
+        - legacy_entry_fun
+        - "lint::allow_unsafe_randomness"
+        - "lint::skip"
+        - module_lock
+        - "mutation::skip"
+        - native_interface
+        - persistent
+        - randomness
+        - resource_group
+        - resource_group_member
+        - test
+        - test_only
+        - verify_only
+        - view
+      skip_attribute_checks: false
+      compiler_version: V2_0
+      language_version: "2.4"
+      experiments:
+        - optimize=on
+      print_errors: true
+dependencies: []
+bytecode_deps: []

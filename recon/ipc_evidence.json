@@ -1,0 +1,22 @@
+﻿{
+    "CapturedUtc":  "2026-10-21T22:02:05Z",
+    "RunAsAdmin":  false,
+    "Section":  {
+                    "Name":  "Global\\SteamClientService_SharedMemFile",
+                    "OpenRead":  true,
+                    "OpenWrite":  true,
+                    "LastErrorRead":  null,
+                    "LastErrorWrite":  null,
+                    "Sddl":  "\u003cGetSecurityInfo error 5\u003e",
+                    "StateDword":  0,
+                    "First32Hex":  "00 00 00 00 00 00 00 00 68 65 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00",
+                    "SizeBytesObserved":  null
+                },
+    "Event":  {
+                  "Name":  "Global\\SteamClientService_SharedMemLock",
+                  "OpenWait":  true,
+                  "OpenSignal":  true,
+                  "Sddl":  "\u003cGetSecurityInfo error 5\u003e"
+              },
+    "Verdict":  "SURFACE PRESENT (writable section + signalable gate by standard user)"
+}

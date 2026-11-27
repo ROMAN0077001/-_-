@@ -1,0 +1,1079 @@
+﻿{
+    "CapturedUtc":  "2026-10-21T22:01:53Z",
+    "Windows":  {
+                    "Caption":  "Майкрософт Windows 10 Pro",
+                    "Build":  "19045"
+                },
+    "RunAsAdmin":  false,
+    "Service":  {
+                    "CimClass":  {
+                                     "CimSuperClassName":  "Win32_BaseService",
+                                     "CimSuperClass":  {
+                                                           "CimSuperClassName":  "CIM_Service",
+                                                           "CimSuperClass":  {
+                                                                                 "CimSuperClassName":  "CIM_LogicalElement",
+                                                                                 "CimSuperClass":  {
+                                                                                                       "CimSuperClassName":  "CIM_ManagedSystemElement",
+                                                                                                       "CimSuperClass":  "ROOT/cimv2:CIM_ManagedSystemElement",
+                                                                                                       "CimClassProperties":  "Caption Description InstallDate Name Status",
+                                                                                                       "CimClassQualifiers":  "Locale = 1033 UUID = \"{8502C518-5FBB-11D2-AAC1-006008C78BC7}\" Abstract = True",
+                                                                                                       "CimClassMethods":  "",
+                                                                                                       "CimSystemProperties":  "Microsoft.Management.Infrastructure.CimSystemProperties"
+                                                                                                   },
+                                                                                 "CimClassProperties":  [
+                                                                                                            "Caption",
+                                                                                                            "Description",
+                                                                                                            "InstallDate",
+                                                                                                            "Name",
+                                                                                                            "Status",
+                                                                                                            "CreationClassName",
+                                                                                                            "Started",
+                                                                                                            "StartMode",
+                                                                                                            "SystemCreationClassName",
+                                                                                                            "SystemName"
+                                                                                                        ],
+                                                                                 "CimClassQualifiers":  [
+                                                                                                            "Locale = 1033",
+                                                                                                            "UUID = \"{8502C527-5FBB-11D2-AAC1-006008C78BC7}\"",
+                                                                                                            "Abstract = True"
+                                                                                                        ],
+                                                                                 "CimClassMethods":  [
+                                                                                                         "StartService",
+                                                                                                         "StopService"
+                                                                                                     ],
+                                                                                 "CimSystemProperties":  {
+                                                                                                             "Namespace":  "ROOT/cimv2",
+                                                                                                             "ServerName":  "DESKTOP-6CHH5IA",
+                                                                                                             "ClassName":  "CIM_Service",
+                                                                                                             "Path":  null
+                                                                                                         }
+                                                                             },
+                                                           "CimClassProperties":  [
+                                                                                      {
+                                                                                          "Name":  "Caption",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MaxLen = 64 read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "Description",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "InstallDate",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  13,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "Name",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, Key, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "read = True key = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "Status",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MaxLen = 10 read = True ValueMap = ...",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "CreationClassName",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "CIM_Key = True read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "Started",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  1,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "StartMode",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "read = True ValueMap = ... Override = \"StartMode\"",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "SystemCreationClassName",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "CIM_Key = True Propagated = \"CIM_System.CreationClassName\" read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "SystemName",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "CIM_Key = True Propagated = \"CIM_System.Name\" read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "AcceptPause",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  1,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "AcceptStop",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  1,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "DesktopInteract",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  1,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "DisplayName",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "ErrorControl",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True ValueMap = ...",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "ExitCode",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  6,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "PathName",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "ServiceSpecificExitCode",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  6,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "ServiceType",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True ValueMap = ...",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "StartName",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "State",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "Property, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True ValueMap = ... write = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "TagId",
+                                                                                          "Value":  null,
+                                                                                          "CimType":  6,
+                                                                                          "Flags":  "Property, ReadOnly, NullValue",
+                                                                                          "Qualifiers":  "MappingStrings = ... read = True",
+                                                                                          "ReferenceClassName":  null
+                                                                                      }
+                                                                                  ],
+                                                           "CimClassQualifiers":  [
+                                                                                      {
+                                                                                          "Name":  "Locale",
+                                                                                          "Value":  1033,
+                                                                                          "CimType":  7,
+                                                                                          "Flags":  "EnableOverride, ToSubclass"
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "UUID",
+                                                                                          "Value":  "{8502C4C4-5FBB-11D2-AAC1-006008C78BC7}",
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "EnableOverride, ToSubclass"
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "Abstract",
+                                                                                          "Value":  true,
+                                                                                          "CimType":  1,
+                                                                                          "Flags":  "EnableOverride, Restricted"
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "CreateBy",
+                                                                                          "Value":  "Create",
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "EnableOverride, Restricted"
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "DeleteBy",
+                                                                                          "Value":  "DeleteInstance",
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "EnableOverride, Restricted"
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "provider",
+                                                                                          "Value":  "CIMWin32",
+                                                                                          "CimType":  14,
+                                                                                          "Flags":  "EnableOverride, ToSubclass"
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "SupportsCreate",
+                                                                                          "Value":  true,
+                                                                                          "CimType":  1,
+                                                                                          "Flags":  "EnableOverride, Restricted"
+                                                                                      },
+                                                                                      {
+                                                                                          "Name":  "SupportsDelete",
+                                                                                          "Value":  true,
+                                                                                          "CimType":  1,
+                                                                                          "Flags":  "EnableOverride, Restricted"
+                                                                                      }
+                                                                                  ],
+                                                           "CimClassMethods":  [
+                                                                                   {
+                                                                                       "Name":  "StartService",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... Override = \"StartService\" ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "StopService",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... Override = \"StopService\" ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "PauseService",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "ResumeService",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "InterrogateService",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "UserControlService",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "Create",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                       "Qualifiers":  "Constructor = True Implemented = True MappingStrings = ... Static = True ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "Change",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "ChangeStartMode",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                       "Qualifiers":  "Implemented = True MappingStrings = ... ValueMap = ..."
+                                                                                   },
+                                                                                   {
+                                                                                       "Name":  "Delete",
+                                                                                       "ReturnType":  6,
+                                                                                       "Parameters":  "",
+                                                                                       "Qualifiers":  "Destructor = True Implemented = True MappingStrings = ... ValueMap = ..."
+                                                                                   }
+                                                                               ],
+                                                           "CimSystemProperties":  {
+                                                                                       "Namespace":  "ROOT/cimv2",
+                                                                                       "ServerName":  "DESKTOP-6CHH5IA",
+                                                                                       "ClassName":  "Win32_BaseService",
+                                                                                       "Path":  null
+                                                                                   }
+                                                       },
+                                     "CimClassProperties":  [
+                                                                {
+                                                                    "Name":  "Caption",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MaxLen = 64",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "Description",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "InstallDate",
+                                                                    "Value":  null,
+                                                                    "CimType":  13,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "Name",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, Key, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "read = True",
+                                                                                       "key = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "Status",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MaxLen = 10",
+                                                                                       "read = True",
+                                                                                       "ValueMap = ..."
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "CreationClassName",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "CIM_Key = True",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "Started",
+                                                                    "Value":  null,
+                                                                    "CimType":  1,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "StartMode",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "read = True",
+                                                                                       "ValueMap = ..."
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "SystemCreationClassName",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "CIM_Key = True",
+                                                                                       "Propagated = \"CIM_System.CreationClassName\"",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "SystemName",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "CIM_Key = True",
+                                                                                       "Propagated = \"CIM_System.Name\"",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "AcceptPause",
+                                                                    "Value":  null,
+                                                                    "CimType":  1,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "AcceptStop",
+                                                                    "Value":  null,
+                                                                    "CimType":  1,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "DesktopInteract",
+                                                                    "Value":  null,
+                                                                    "CimType":  1,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "DisplayName",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "ErrorControl",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True",
+                                                                                       "ValueMap = ..."
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "ExitCode",
+                                                                    "Value":  null,
+                                                                    "CimType":  6,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "PathName",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "ServiceSpecificExitCode",
+                                                                    "Value":  null,
+                                                                    "CimType":  6,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "ServiceType",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True",
+                                                                                       "ValueMap = ..."
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "StartName",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "State",
+                                                                    "Value":  null,
+                                                                    "CimType":  14,
+                                                                    "Flags":  "Property, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True",
+                                                                                       "ValueMap = ...",
+                                                                                       "write = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "TagId",
+                                                                    "Value":  null,
+                                                                    "CimType":  6,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "CheckPoint",
+                                                                    "Value":  null,
+                                                                    "CimType":  6,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "DelayedAutoStart",
+                                                                    "Value":  null,
+                                                                    "CimType":  1,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "ProcessId",
+                                                                    "Value":  null,
+                                                                    "CimType":  6,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                },
+                                                                {
+                                                                    "Name":  "WaitHint",
+                                                                    "Value":  null,
+                                                                    "CimType":  6,
+                                                                    "Flags":  "Property, ReadOnly, NullValue",
+                                                                    "Qualifiers":  [
+                                                                                       "MappingStrings = ...",
+                                                                                       "read = True"
+                                                                                   ],
+                                                                    "ReferenceClassName":  null
+                                                                }
+                                                            ],
+                                     "CimClassQualifiers":  [
+                                                                {
+                                                                    "Name":  "Locale",
+                                                                    "Value":  1033,
+                                                                    "CimType":  7,
+                                                                    "Flags":  "EnableOverride, ToSubclass"
+                                                                },
+                                                                {
+                                                                    "Name":  "UUID",
+                                                                    "Value":  "{8502C4D9-5FBB-11D2-AAC1-006008C78BC7}",
+                                                                    "CimType":  14,
+                                                                    "Flags":  "EnableOverride, ToSubclass"
+                                                                },
+                                                                {
+                                                                    "Name":  "provider",
+                                                                    "Value":  "CIMWin32",
+                                                                    "CimType":  14,
+                                                                    "Flags":  "EnableOverride, ToSubclass"
+                                                                },
+                                                                {
+                                                                    "Name":  "dynamic",
+                                                                    "Value":  true,
+                                                                    "CimType":  1,
+                                                                    "Flags":  "EnableOverride, ToSubclass"
+                                                                },
+                                                                {
+                                                                    "Name":  "SupportsUpdate",
+                                                                    "Value":  true,
+                                                                    "CimType":  1,
+                                                                    "Flags":  "EnableOverride, Restricted"
+                                                                }
+                                                            ],
+                                     "CimClassMethods":  [
+                                                             {
+                                                                 "Name":  "StartService",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "StopService",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "PauseService",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "ResumeService",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "InterrogateService",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "UserControlService",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod"
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "Create",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod"
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "Static = True",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "Change",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod",
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod"
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "ChangeStartMode",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod"
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "Delete",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "MappingStrings = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "GetSecurityDescriptor",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod"
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "implemented = True",
+                                                                                    "Privileges = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             },
+                                                             {
+                                                                 "Name":  "SetSecurityDescriptor",
+                                                                 "ReturnType":  6,
+                                                                 "Parameters":  [
+                                                                                    "Microsoft.Management.Infrastructure.Internal.Data.CimMethodParameterDeclarationOfMethod"
+                                                                                ],
+                                                                 "Qualifiers":  [
+                                                                                    "implemented = True",
+                                                                                    "Privileges = ...",
+                                                                                    "ValueMap = ..."
+                                                                                ]
+                                                             }
+                                                         ],
+                                     "CimSystemProperties":  {
+                                                                 "Namespace":  "root/cimv2",
+                                                                 "ServerName":  "DESKTOP-6CHH5IA",
+                                                                 "ClassName":  "Win32_Service",
+                                                                 "Path":  null
+                                                             }
+                                 },
+                    "CimInstanceProperties":  [
+                                                  {
+                                                      "Name":  "Caption",
+                                                      "Value":  "Steam Client Service",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "Description",
+                                                      "Value":  "Steam Client Service monitors and updates Steam content",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "InstallDate",
+                                                      "Value":  null,
+                                                      "CimType":  13,
+                                                      "Flags":  "Property, ReadOnly, NotModified, NullValue",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "Name",
+                                                      "Value":  "Steam Client Service",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, Key, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "Status",
+                                                      "Value":  "OK",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "CreationClassName",
+                                                      "Value":  "Win32_Service",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "Started",
+                                                      "Value":  true,
+                                                      "CimType":  1,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "StartMode",
+                                                      "Value":  "Manual",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "SystemCreationClassName",
+                                                      "Value":  "Win32_ComputerSystem",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "SystemName",
+                                                      "Value":  "DESKTOP-6CHH5IA",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "AcceptPause",
+                                                      "Value":  false,
+                                                      "CimType":  1,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "AcceptStop",
+                                                      "Value":  true,
+                                                      "CimType":  1,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "DesktopInteract",
+                                                      "Value":  false,
+                                                      "CimType":  1,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "DisplayName",
+                                                      "Value":  "Steam Client Service",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "ErrorControl",
+                                                      "Value":  "Normal",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "ExitCode",
+                                                      "Value":  0,
+                                                      "CimType":  6,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "PathName",
+                                                      "Value":  "\"C:\\Program Files (x86)\\Common Files\\Steam\\SteamService.exe\" /RunAsService",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "ServiceSpecificExitCode",
+                                                      "Value":  0,
+                                                      "CimType":  6,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "ServiceType",
+                                                      "Value":  "Own Process",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "StartName",
+                                                      "Value":  "LocalSystem",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "State",
+                                                      "Value":  "Running",
+                                                      "CimType":  14,
+                                                      "Flags":  "Property, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "TagId",
+                                                      "Value":  0,
+                                                      "CimType":  6,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "CheckPoint",
+                                                      "Value":  0,
+                                                      "CimType":  6,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "DelayedAutoStart",
+                                                      "Value":  false,
+                                                      "CimType":  1,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "ProcessId",
+                                                      "Value":  25960,
+                                                      "CimType":  6,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  },
+                                                  {
+                                                      "Name":  "WaitHint",
+                                                      "Value":  0,
+                                                      "CimType":  6,
+                                                      "Flags":  "Property, ReadOnly, NotModified",
+                                                      "IsValueModified":  false
+                                                  }
+                                              ],
+                    "CimSystemProperties":  {
+                                                "Namespace":  "root/cimv2",
+                                                "ServerName":  "DESKTOP-6CHH5IA",
+                                                "ClassName":  "Win32_Service",
+                                                "Path":  null
+                                            },
+                    "Caption":  "Steam Client Service",
+                    "Description":  "Steam Client Service monitors and updates Steam content",
+                    "InstallDate":  null,
+                    "Name":  "Steam Client Service",
+                    "Status":  "OK",
+                    "CreationClassName":  "Win32_Service",
+                    "Started":  true,
+                    "StartMode":  "Manual",
+                    "SystemCreationClassName":  "Win32_ComputerSystem",
+                    "SystemName":  "DESKTOP-6CHH5IA",
+                    "AcceptPause":  false,
+                    "AcceptStop":  true,
+                    "DesktopInteract":  false,
+                    "DisplayName":  "Steam Client Service",
+                    "ErrorControl":  "Normal",
+                    "ExitCode":  0,
+                    "PathName":  "\"C:\\Program Files (x86)\\Common Files\\Steam\\SteamService.exe\" /RunAsService",
+                    "ServiceSpecificExitCode":  0,
+                    "ServiceType":  "Own Process",
+                    "StartName":  "LocalSystem",
+                    "State":  "Running",
+                    "TagId":  0,
+                    "CheckPoint":  0,
+                    "DelayedAutoStart":  false,
+                    "ProcessId":  25960,
+                    "WaitHint":  0,
+                    "PSComputerName":  null
+                },
+    "Binaries":  {
+                     "steamservice_exe":  {
+                                              "Path":  "C:\\Program Files (x86)\\Common Files\\Steam\\SteamService.exe",
+                                              "Exists":  true,
+                                              "FileVersion":  "11.12.30.07",
+                                              "Product":  "01.00.00.01",
+                                              "SizeBytes":  2965144,
+                                              "ModifiedUtc":  "2026-10-13 19:50:18",
+                                              "SHA256":  "BDC034C6FDE8E73370B401F2965BEA9131AC0F5B0E4F4A75308EBC758FCD04FF"
+                                          },
+                     "steam_exe":  {
+                                       "Path":  "C:\\Program Files (x86)\\Common Files\\steam.exe",
+                                       "Exists":  false
+                                   },
+                     "steam_dll":  {
+                                       "Path":  "C:\\Program Files (x86)\\Common Files\\Steam.dll",
+                                       "Exists":  false
+                                   },
+                     "steamclient_dll":  {
+                                             "Path":  "C:\\Program Files (x86)\\Common Files\\steamclient.dll",
+                                             "Exists":  false
+                                         }
+                 }
+}

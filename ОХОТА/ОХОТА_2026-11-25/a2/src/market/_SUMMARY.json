@@ -1,0 +1,108 @@
+{
+  "status": "partial",
+  "files": 23,
+  "compiler": {
+    "version": "0.8.26+commit.8a97fa7a"
+  },
+  "contractName": [
+    "src/StockLend.sol:StockLend"
+  ],
+  "evmVersion": "cancun",
+  "optimization": "true/200",
+  "viaIR": true,
+  "sourcesInMetadata": 22,
+  "list": [
+    {
+      "rel": "metadata.json",
+      "len": 47884
+    },
+    {
+      "rel": "sources\\src\\StockLend.sol",
+      "len": 48620
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\token\\ERC20\\IERC20.sol",
+      "len": 2781
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\token\\ERC20\\utils\\SafeERC20.sol",
+      "len": 13961
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\utils\\ReentrancyGuard.sol",
+      "len": 4766
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\access\\Ownable2Step.sol",
+      "len": 2476
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\utils\\Pausable.sol",
+      "len": 2706
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC3156FlashLender.sol",
+      "len": 1451
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC3156FlashBorrower.sol",
+      "len": 900
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\token\\ERC20\\extensions\\IERC20Metadata.sol",
+      "len": 684
+    },
+    {
+      "rel": "sources\\lib\\v3-core\\contracts\\libraries\\FullMath.sol",
+      "len": 5514
+    },
+    {
+      "rel": "sources\\src\\interfaces\\IUniswap.sol",
+      "len": 4736
+    },
+    {
+      "rel": "sources\\src\\TwoPriceOracle.sol",
+      "len": 10486
+    },
+    {
+      "rel": "sources\\src\\TradingCalendar.sol",
+      "len": 9000
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC1363.sol",
+      "len": 4454
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC20Metadata.sol",
+      "len": 216
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\utils\\StorageSlot.sol",
+      "len": 4182
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\access\\Ownable.sol",
+      "len": 3102
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\utils\\Context.sol",
+      "len": 963
+    },
+    {
+      "rel": "sources\\lib\\v3-core\\contracts\\libraries\\TickMath.sol",
+      "len": 9418
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC20.sol",
+      "len": 182
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\interfaces\\IERC165.sol",
+      "len": 193
+    },
+    {
+      "rel": "sources\\lib\\openzeppelin-contracts\\contracts\\utils\\introspection\\IERC165.sol",
+      "len": 871
+    }
+  ]
+}

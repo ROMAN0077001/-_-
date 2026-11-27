@@ -1,0 +1,1034 @@
+{
+  "disclosed": [
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "308610",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": 500,
+      "cwe": "Insecure Direct Object Reference (IDOR)",
+      "report": {
+        "title": "Read Access to all comments on unauthorized forums' discussions! IDOR! "
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "315256",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Information Disclosure",
+      "report": {
+        "title": "ImageMagick GIF coder vulnerability leading to memory disclosure"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "397545",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Malformed .BMP file in Counter-Strike 1.6 may cause shellcode injection"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "411329",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": 750,
+      "cwe": "Code Injection",
+      "report": {
+        "title": "code injection, steam chat client"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "763403",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": 450,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "[GoldSrc] RCE via malformed BSP file"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "769014",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": 350,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "[GoldSrc] RCE via 'spk' Console Command"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "807772",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 7500,
+      "cwe": "Out-of-bounds Read",
+      "report": {
+        "title": "OOB reads in network message handlers leads to RCE"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "1070835",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 7500,
+      "cwe": "Out-of-bounds Read",
+      "report": {
+        "title": "CS:GO Server -> Client RCE through OOB access in CSVCMsg_SplitScreen + Info leak in HTTP download"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "972243",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Improper Access Control - Generic",
+      "report": {
+        "title": "Add apps to packages 0, 61, 62 with /store/ajaxpackagemerge"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "876719",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 7500,
+      "cwe": "Array Index Underflow",
+      "report": {
+        "title": "Signedness issue in ClassInfo message handler leads to RCE on CS:GO client"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "350119",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Buffer overflows in demo parsing"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "351016",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Malformed Skybox .TGA in Half-Life (GoldSRC) leads to Access Violation"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "832750",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Stack Overflow",
+      "report": {
+        "title": "Buffer overflow In hl.exe's launch -game argument allows an attacker to execute arbitrary code locally or from browser"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "690349",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "SQL Injection",
+      "report": {
+        "title": "SQL injection in /errors/viewbuild/"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "577584",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Improper Access Control - Generic",
+      "report": {
+        "title": "ISteamAssets gives partners control over unrelated community market transactions"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "463286",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 7500,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Specially Crafted Closed Captions File can lead to Remote Code Execution in CS:GO and other Source Games"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "458842",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": 1500,
+      "cwe": "Malware",
+      "report": {
+        "title": "Malformed save files (.sav) allow to write files with arbitrary extensions and content in GoldSrc-based games."
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "458929",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Malformed BSP in GoldSrc Engine may cause shellcode injection"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "440758",
+      "disclosed": true,
+      "severity_rating": "Low",
+      "total_awarded_amount": null,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Potential buffer overflow in demoplayer module of GoldSource Engine"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "470520",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "RCE on Steam Client via buffer overflow in Server Info"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "484745",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 3000,
+      "cwe": "Stack Overflow",
+      "report": {
+        "title": "GoldSrc: Buffer Overflow in DELTA_ParseDelta function leads to RCE"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "495789",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Memory Corruption - Generic",
+      "report": {
+        "title": "Malformed .WAV triggers an Access Violation on GoldSRC (hl.exe)"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "495793",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Memory Corruption - Generic",
+      "report": {
+        "title": "Malformed .MDL triggers an Access Violation on GoldSRC (hl.exe)"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "508894",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Malware",
+      "report": {
+        "title": "Vulnerability in GoldSource Engine allows to upload and run an arbitrary DLL on client"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "542180",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 10000,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Malformed NAV file leads to buffer overflow and code execution in Left4Dead2.exe"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "733267",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 5000,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "[Portal 2] Remote Code Execution via voice packets"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "1974296",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": 750,
+      "cwe": null,
+      "report": {
+        "title": "Steam Deck Single Click Root Remote Code Execution "
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "584603",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": 9000,
+      "cwe": "Out-of-bounds Read",
+      "report": {
+        "title": "RCE on CS:GO client using unsanitized entity ID in EntityMsg message"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "349681",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Information Disclosure",
+      "report": {
+        "title": "Aapp name leakage on economy history page"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "541020",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Information Disclosure",
+      "report": {
+        "title": "GetGlobalAchievementPercentagesForApp is missing the same release checks as GetSchemaForGame"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "780167",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Information Disclosure",
+      "report": {
+        "title": "Hidden scheduled partner events are propagated to Steam clients in CMsgClientClanState"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "590279",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": 750,
+      "cwe": "Improper Access Control - Generic",
+      "report": {
+        "title": "[CS 1.6] Map cycle abuse allows arbitrary file read/write"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "402566",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": 1500,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "[Half-Life 1] Malformed map name leads to memory corruption and code execution"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "949361",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "OS Command Injection",
+      "report": {
+        "title": "Shell command injection in https://partner.steamgames.com/admin/game/publish/ via screenshot URL"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "926169",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "OS Command Injection",
+      "report": {
+        "title": "Shell command injection in https://partner.steamgames.com/bundles/savestore/ via overwriting asset_path_identifier"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "1168557",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Information Disclosure",
+      "report": {
+        "title": "https://srcds.valve.net/find/ is leaking server config / API keys"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "840243",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "Command Injection - Generic",
+      "report": {
+        "title": "Shell command injection in https://partner.steamgames.com/apps/communityitems/ via file extension of item_image_small and item_image_large"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "2270633",
+      "disclosed": true,
+      "severity_rating": "Low",
+      "total_awarded_amount": null,
+      "cwe": null,
+      "report": {
+        "title": "Web API key registration allows registering multiple keys by reusing `request_id` "
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "652649",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "Command Injection - Generic",
+      "report": {
+        "title": "WG call injection in /economy/contextcommand"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "518348",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "Command Injection - Generic",
+      "report": {
+        "title": "RCE on partner.steampowered.com"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "852091",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Privilege Escalation",
+      "report": {
+        "title": "Privilege Escalation vulnerability in steam's Remote Play feature leads to arbitrary kernel-mode driver installation"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "1079561",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": null,
+      "cwe": "Information Disclosure",
+      "report": {
+        "title": "Big Picture web browser leaks login cookies and discloses sensitive information (may lead to account takeover)"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "351106",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": 750,
+      "cwe": "Improper Authentication - Generic",
+      "report": {
+        "title": "resetreportedcount & updatetags doesn't verify appid param"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "354660",
+      "disclosed": true,
+      "severity_rating": "Low",
+      "total_awarded_amount": 500,
+      "cwe": "Improper Access Control - Generic",
+      "report": {
+        "title": "Suspended users can bypass UGC upload ban"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "350937",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": 750,
+      "cwe": "Privacy Violation",
+      "report": {
+        "title": "GetReports works for hubs you don't have access to"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "351014",
+      "disclosed": true,
+      "severity_rating": "Critical",
+      "total_awarded_amount": null,
+      "cwe": "Classic Buffer Overflow",
+      "report": {
+        "title": "Malformed .BSP Access Violation in CS:GO can lead to Remote Code Execution"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "351171",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": 750,
+      "cwe": "Cross-site Scripting (XSS) - Stored",
+      "report": {
+        "title": "Stored XXS @ https://steamcommunity.com/search/users/#text= via Profile Name"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "353334",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Cross-site Scripting (XSS) - Stored",
+      "report": {
+        "title": "Unfiltered input allows for XSS in \"Playtime Item Grants\" fields"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "407971",
+      "disclosed": true,
+      "severity_rating": "High",
+      "total_awarded_amount": 2500,
+      "cwe": "Business Logic Errors",
+      "report": {
+        "title": "[help.steampowered.com] Account takeover bruteforcing SteamGuard"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    },
+    {
+      "__typename": "HacktivityDocument",
+      "_id": "390429",
+      "disclosed": true,
+      "severity_rating": "Medium",
+      "total_awarded_amount": null,
+      "cwe": "Cross-site Scripting (XSS) - Reflected",
+      "report": {
+        "title": "Reflected XSS on help.steampowered.com"
+      },
+      "team": {
+        "handle": "valve"
+      }
+    }
+  ],
+  "terms": {
+    "Steam Client": {
+      "total": 4,
+      "items": [
+        {
+          "id": "667242",
+          "sev": "Medium",
+          "award": 750,
+          "cwe": "Write-what-where Condition",
+          "title": "[steam client] Opening a specific steam:// url overwrites files at an arbitrary location",
+          "disclosed": true
+        },
+        {
+          "id": "583184",
+          "sev": "High",
+          "award": 1250,
+          "cwe": "Privilege Escalation",
+          "title": "Arbitrary File Write as SYSTEM from unprivileged user",
+          "disclosed": true
+        },
+        {
+          "id": "470520",
+          "sev": "Critical",
+          "award": null,
+          "cwe": "Classic Buffer Overflow",
+          "title": "RCE on Steam Client via buffer overflow in Server Info",
+          "disclosed": true
+        },
+        {
+          "id": "409850",
+          "sev": "Critical",
+          "award": 7500,
+          "cwe": "Cross-site Scripting (XSS) - Stored",
+          "title": "XSS in steam react chat client",
+          "disclosed": true
+        }
+      ]
+    },
+    "steamservice": {
+      "total": 0,
+      "items": []
+    },
+    "mobile": {
+      "total": 1,
+      "items": [
+        {
+          "id": "2270633",
+          "sev": "Low",
+          "award": null,
+          "cwe": null,
+          "title": "Web API key registration allows registering multiple keys by reusing `request_id` ",
+          "disclosed": true
+        }
+      ]
+    },
+    "trade": {
+      "total": 1,
+      "items": [
+        {
+          "id": "745447",
+          "sev": "Medium",
+          "award": null,
+          "cwe": "Business Logic Errors",
+          "title": "Steam chat - trade offer presentation vulnerability",
+          "disclosed": true
+        }
+      ]
+    },
+    "inventory": {
+      "total": 0,
+      "items": []
+    },
+    "workshop": {
+      "total": 3,
+      "items": [
+        {
+          "id": "365504",
+          "sev": "Low",
+          "award": null,
+          "cwe": "Insecure Direct Object Reference (IDOR)",
+          "title": "Comment restriction in subsection \"Workshop\" of domain \"steamcommunity.com\" can be bypassed using IDOR",
+          "disclosed": true
+        },
+        {
+          "id": "351106",
+          "sev": "Medium",
+          "award": 750,
+          "cwe": "Improper Authentication - Generic",
+          "title": "resetreportedcount & updatetags doesn't verify appid param",
+          "disclosed": true
+        },
+        {
+          "id": "542180",
+          "sev": "Critical",
+          "award": 10000,
+          "cwe": "Classic Buffer Overflow",
+          "title": "Malformed NAV file leads to buffer overflow and code execution in Left4Dead2.exe",
+          "disclosed": true
+        }
+      ]
+    },
+    "wishlist": {
+      "total": 0,
+      "items": []
+    },
+    "market": {
+      "total": 2,
+      "items": [
+        {
+          "id": "577584",
+          "sev": "High",
+          "award": null,
+          "cwe": "Improper Access Control - Generic",
+          "title": "ISteamAssets gives partners control over unrelated community market transactions",
+          "disclosed": true
+        },
+        {
+          "id": "1295844",
+          "sev": "Critical",
+          "award": 7500,
+          "cwe": "Business Logic Errors",
+          "title": "Modify in-flight data to payment provider Smart2Pay",
+          "disclosed": true
+        }
+      ]
+    },
+    "partner": {
+      "total": 7,
+      "items": [
+        {
+          "id": "577584",
+          "sev": "High",
+          "award": null,
+          "cwe": "Improper Access Control - Generic",
+          "title": "ISteamAssets gives partners control over unrelated community market transactions",
+          "disclosed": true
+        },
+        {
+          "id": "690349",
+          "sev": "Critical",
+          "award": null,
+          "cwe": "SQL Injection",
+          "title": "SQL injection in /errors/viewbuild/",
+          "disclosed": true
+        },
+        {
+          "id": "383127",
+          "sev": "Critical",
+          "award": 25000,
+          "cwe": "SQL Injection",
+          "title": "SQL Injection in report_xml.php through countryFilter[] parameter",
+          "disclosed": true
+        },
+        {
+          "id": "780167",
+          "sev": "Medium",
+          "award": null,
+          "cwe": "Information Disclosure",
+          "title": "Hidden scheduled partner events are propagated to Steam clients in CMsgClientClanState",
+          "disclosed": true
+        },
+        {
+          "id": "745447",
+          "sev": "Medium",
+          "award": null,
+          "cwe": "Business Logic Errors",
+          "title": "Steam chat - trade offer presentation vulnerability",
+          "disclosed": true
+        },
+        {
+          "id": "975212",
+          "sev": "Critical",
+          "award": null,
+          "cwe": "Improper Access Control - Generic",
+          "title": "Access to microtransaction sales data for lots of apps from 2014 to present at /valvefinance/sanity/",
+          "disclosed": true
+        },
+        {
+          "id": "541020",
+          "sev": "Medium",
+          "award": null,
+          "cwe": "Information Disclosure",
+          "title": "GetGlobalAchievementPercentagesForApp is missing the same release checks as GetSchemaForGame",
+          "disclosed": true
+        }
+      ]
+    },
+    "API key": {
+      "total": 2,
+      "items": [
+        {
+          "id": "674800",
+          "sev": "High",
+          "award": null,
+          "cwe": "Server-Side Request Forgery (SSRF)",
+          "title": "/applications/dpc_(get|post) provide full access to api.steampowered.com with the Dota2 API key",
+          "disclosed": true
+        },
+        {
+          "id": "2270633",
+          "sev": "Low",
+          "award": null,
+          "cwe": null,
+          "title": "Web API key registration allows registering multiple keys by reusing `request_id` ",
+          "disclosed": true
+        }
+      ]
+    },
+    "account takeover": {
+      "total": 3,
+      "items": [
+        {
+          "id": "407971",
+          "sev": "High",
+          "award": 2500,
+          "cwe": "Business Logic Errors",
+          "title": "[help.steampowered.com] Account takeover bruteforcing SteamGuard",
+          "disclosed": true
+        },
+        {
+          "id": "1079561",
+          "sev": "High",
+          "award": null,
+          "cwe": "Information Disclosure",
+          "title": "Big Picture web browser leaks login cookies and discloses sensitive information (may lead to account takeover)",
+          "disclosed": true
+        },
+        {
+          "id": "470520",
+          "sev": "Critical",
+          "award": null,
+          "cwe": "Classic Buffer Overflow",
+          "title": "RCE on Steam Client via buffer overflow in Server Info",
+          "disclosed": true
+        }
+      ]
+    },
+    "SteamGuard": {
+      "total": 1,
+      "items": [
+        {
+          "id": "407971",
+          "sev": "High",
+          "award": 2500,
+          "cwe": "Business Logic Errors",
+          "title": "[help.steampowered.com] Account takeover bruteforcing SteamGuard",
+          "disclosed": true
+        }
+      ]
+    },
+    "community": {
+      "total": 6,
+      "items": [
+        {
+          "id": "577584",
+          "sev": "High",
+          "award": null,
+          "cwe": "Improper Access Control - Generic",
+          "title": "ISteamAssets gives partners control over unrelated community market transactions",
+          "disclosed": true
+        },
+        {
+          "id": "354660",
+          "sev": "Low",
+          "award": 500,
+          "cwe": "Improper Access Control - Generic",
+          "title": "Suspended users can bypass UGC upload ban",
+          "disclosed": true
+        },
+        {
+          "id": "357952",
+          "sev": "Low",
+          "award": 500,
+          "cwe": "Improper Authentication - Generic",
+          "title": "Deleting other people's comments on ModeratorMessages",
+          "disclosed": true
+        },
+        {
+          "id": "351171",
+          "sev": "Medium",
+          "award": 750,
+          "cwe": "Cross-site Scripting (XSS) - Stored",
+          "title": "Stored XXS @ https://steamcommunity.com/search/users/#text= via Profile Name",
+          "disclosed": true
+        },
+        {
+          "id": "541020",
+          "sev": "Medium",
+          "award": null,
+          "cwe": "Information Disclosure",
+          "title": "GetGlobalAchievementPercentagesForApp is missing the same release checks as GetSchemaForGame",
+          "disclosed": true
+        },
+        {
+          "id": "631956",
+          "sev": "Critical",
+          "award": null,
+          "cwe": "Code Injection",
+          "title": "Panorama UI XSS leads to Remote Code Execution via Kick/Disconnect Message",
+          "disclosed": true
+        }
+      ]
+    },
+    "remote play": {
+      "total": 1,
+      "items": [
+        {
+          "id": "852091",
+          "sev": "Medium",
+          "award": null,
+          "cwe": "Privilege Escalation",
+          "title": "Privilege Escalation vulnerability in steam's Remote Play feature leads to arbitrary kernel-mode driver installation",
+          "disclosed": true
+        }
+      ]
+    },
+    "Steam Deck": {
+      "total": 1,
+      "items": [
+        {
+          "id": "1974296",
+          "sev": "High",
+          "award": 750,
+          "cwe": null,
+          "title": "Steam Deck Single Click Root Remote Code Execution ",
+          "disclosed": true
+        }
+      ]
+    }
+  }
+}

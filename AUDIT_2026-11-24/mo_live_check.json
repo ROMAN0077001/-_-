@@ -1,0 +1,14 @@
+{
+ "started": "2026-11-23T22:28:14.906Z",
+ "errors": [],
+ "chainId": "0x3e7",
+ "block": 52069479,
+ "blockTs": 1795472896,
+ "blockIso": "2026-11-23T22:28:16.000Z",
+ "wall": "2026-11-23T22:28:16.313Z",
+ "feedA": {
+  "address": "0xbe2dda7150a972b03f5685cb0c0be9a5f8ca2d04"
+ },
+ "fatal": "TypeError: Cannot convert undefined to a BigInt\n    at BigInt (<anonymous>)\n    at file:///E:/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA%20%D1%83%D1%8F%D0%B7%D0%B2%D0%B8%D0%BC%D0%BE%D1%81%D1%82%D0%B5%D0%B9/AUDIT_2026-11-24/mo_live_check.mjs:74:23\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)",
+ "finished": "2026-11-23T22:28:17.411Z"
+}

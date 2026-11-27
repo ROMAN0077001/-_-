@@ -1,0 +1,7 @@
+[package]
+name = "mvlabs"
+version = "1.0.0"
+authors = ["mvlabs lab"]
+
+[addresses]
+mvlabs = "_"

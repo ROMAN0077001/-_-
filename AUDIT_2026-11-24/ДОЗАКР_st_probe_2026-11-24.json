@@ -1,0 +1,50 @@
+{
+ "started": "2026-11-24T19:42:13.718Z",
+ "targets": [
+  {
+   "host": "app.strato.nexus",
+   "wallStart": "2026-11-24T19:42:13.719Z",
+   "dns": [
+    "8.47.69.0",
+    "8.6.112.0"
+   ],
+   "tcp": [
+    {
+     "ok": true,
+     "ms": 75
+    }
+   ],
+   "tcpBudgetMs": 75,
+   "tcpUp": true,
+   "http": {
+    "status": 200,
+    "ms": 428,
+    "bodyHead": "{\"id\":1,\"jsonrpc\":\"2.0\",\"result\":{\"baseFeePerGas\":\"0x316de1515\",\"difficulty\":\"0x1\",\"extraData\":\"0x0001000000000000000000000000000000000000000000000000000000000000\",\"gasLimit\":\"0x927c0\",\"gasUsed\":\"0x0\",\"hash\":\"0x17bac1f6331dd81aff7d2c74574f1341b853acb7ca8ce67c17448fae0752ff21\",\"logsBloom\":\"0x02000010"
+   },
+   "wallEnd": "2026-11-24T19:42:15.453Z"
+  },
+  {
+   "host": "noderpc.strato.nexus",
+   "wallStart": "2026-11-24T19:42:16.334Z",
+   "dns": [
+    "8.47.69.0",
+    "8.6.112.0"
+   ],
+   "tcp": [
+    {
+     "ok": true,
+     "ms": 92
+    }
+   ],
+   "tcpBudgetMs": 92,
+   "tcpUp": true,
+   "http": {
+    "status": 200,
+    "ms": 834,
+    "bodyHead": "{\"id\":1,\"jsonrpc\":\"2.0\",\"result\":{\"baseFeePerGas\":\"0x316de1515\",\"difficulty\":\"0x1\",\"extraData\":\"0x0001000000000000000000000000000000000000000000000000000000000000\",\"gasLimit\":\"0x927c0\",\"gasUsed\":\"0x0\",\"hash\":\"0x17bac1f6331dd81aff7d2c74574f1341b853acb7ca8ce67c17448fae0752ff21\",\"logsBloom\":\"0x02000010"
+   },
+   "wallEnd": "2026-11-24T19:42:18.478Z"
+  }
+ ],
+ "finished": "2026-11-24T19:42:18.478Z"
+}
