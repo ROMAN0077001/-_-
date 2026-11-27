@@ -1,0 +1,31 @@
+name: camp-mainnet
+status: DEPRECATED
+eid: CAMP_V2_MAINNET
+token_messaging: true
+credit_messaging: true
+tokens:
+  eth:
+    type: oft
+  usdc:
+    type: oft
+treasurer:
+  tokens:
+    eth: true
+    usdc: true
+unwire:
+  token_messaging:
+    direction: both
+    allowed_peers:
+      - camp-mainnet
+    deprecated_peers:
+      - metis-mainnet
+      - gravity-mainnet
+      - goat-mainnet
+  credit_messaging:
+    direction: both
+    allowed_peers:
+      - camp-mainnet
+    deprecated_peers:
+      - metis-mainnet
+      - gravity-mainnet
+      - goat-mainnet

@@ -1,0 +1,20 @@
+name: superposition-mainnet
+eid: SUPERPOSITION_V2_MAINNET
+token_messaging: true
+credit_messaging: true
+tokens:
+  usdc:
+    type: oft
+treasurer:
+  tokens:
+    usdc: true
+status: DEPRECATED
+unwire:
+  token_messaging:
+    direction: both
+    allowed_peers:
+      - superposition-mainnet
+  credit_messaging:
+    direction: both
+    allowed_peers:
+      - superposition-mainnet

@@ -1,0 +1,21 @@
+name: edu-mainnet
+eid: EDU_V2_MAINNET
+token_messaging: true
+credit_messaging: true
+tokens:
+  usdc:
+    type: oft
+treasurer:
+  tokens:
+    usdc: true
+# deprecation
+status: DEPRECATED
+unwire:
+  token_messaging:
+    direction: both
+    allowed_peers:
+      - edu-mainnet
+  credit_messaging:
+    direction: both
+    allowed_peers:
+      - edu-mainnet

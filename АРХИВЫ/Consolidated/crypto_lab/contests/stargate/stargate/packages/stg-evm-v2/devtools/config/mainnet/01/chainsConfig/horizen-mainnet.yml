@@ -1,0 +1,20 @@
+name: horizen-mainnet
+status: DEPRECATED
+eid: HORIZEN_V2_MAINNET
+token_messaging: true
+credit_messaging: true
+tokens:
+  usdc:
+    type: oft
+treasurer:
+  tokens:
+    usdc: true
+unwire:
+  token_messaging:
+    direction: both
+    allowed_peers:
+      - horizen-mainnet
+  credit_messaging:
+    direction: both
+    allowed_peers:
+      - horizen-mainnet
