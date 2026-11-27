@@ -28,7 +28,7 @@ for (const line of regText.split('\n')) {
   rows.push({
     id,
     status: cells[5],
-    evidence: cells[6].split(/[,;]\s*/).filter(Boolean),
+    evidence: cells[6].split(/[,;]| — /).map((s) => s.replace(/`/g, '').trim()).filter(Boolean),
     updated: cells[8] || '',
   });
 }
@@ -85,6 +85,7 @@ for (const row of rows) {
     const p = ev.replace(/`/g, '').split(' ')[0];
     if (!p || p === '—') continue;
     if (!existsSync(join(ROOT, p))) bad(`${row.id}: evidence-путь не существует: ${p}`);
+    else if (statSync(join(ROOT, p)).isFile() === false && !p.includes(' ')) { /* каталог — ок */ }
   }
 }
 
