@@ -3,7 +3,7 @@ id: METRIC-QUOTE
 status: FP
 severity: Info
 updated: 2026-11-28
-blocker: "не уязвимость: FeedStalled — задокументированный fail-closed (oracle-overview.md «Freshness and delivery», anchored-price-provider.md:191); пул дважды перепроверяет 0<bid<ask (MetricOmmPool.sol:769-771), swap/getSellAndBuyPrices — единственные потребители; пути кражи нет, только временная недоступность квот/свопов"
+blocker: "не уязвимость: (1) FeedStalled — задокументированный fail-closed (oracle-overview.md «Freshness and delivery», anchored-price-provider.md:191); пул дважды перепроверяет 0<bid<ask (MetricOmmPool.sol:769-771), swap/getSellAndBuyPrices — единственные потребители; пути кражи нет, только временная недоступность квот/свопов; (2) quote-vs-fill в одном блоке — delta 0 wei в обоих направлениях (WETH/USDC #273, блоки 26512258/59/67), квотер возвращает ровно исполнение; манипулированные гипотетические цены отклоняются пулом"
 ---
 
 # ВЕРДИКТ METRIC-QUOTE — интермиттирующий FeedStalled в AnchoredPriceProvider (Ethereum/Base)
@@ -76,3 +76,41 @@ Evidence: `crypto_lab/tmp/hunt_20261128/METRIC-QUOTE/` — `probe_quotes.mjs` + 
 ## Рекомендация
 
 **DO NOT SEND / FP.** Клейм верно описывает поведение (`FeedStalled`-окна, кражи нет), но это задокументированный fail-closed по политике свежести — ожидаемое поведение безопасного оракула, а не уязвимость; impact = временная недоступность квот/свопов, без потери средств и без обхода гардов. Программе такое не отправлять. Оператору Metric — заметка: пересмотреть `maxStaleness` (10–15 с) у пулов 263/23/76/139/250, иначе половина пулов торгует с перерывами.
+
+---
+
+## Дополнение 07:40–07:52 UTC (суб-агент quote-vs-fill) — главная гипотеза METRIC-QUOTE опровергнута воспроизведением
+
+Блокер METRIC-V1 («сравнение quote ↔ eth_call swap в одном блоке») закрыт. Скрипты/артефакты: `crypto_lab/tmp/hunt_20261128/METRIC-QUOTE/` — `race_fill.mjs`, `quote_fill3.mjs`, `race_fill_result.json`, `quote_fill_result.json`, `census2.mjs`, `census_result.json` (полный ценз 274 пулов), `feed_timing.mjs`.
+
+### A. Quote-vs-fill в одном блоке — delta 0 wei (класс quote-manipulation не подтверждён)
+
+Метод (read-only): quote = `Quoter.quoteLiveExactInSingle(pool, sender=Router, zeroForOne, amountIn, priceLimit)`; fill = `Router.exactInputSingle(...)` через `eth_call` **на том же блоке** с `state override` (balance+allowance tokenIn у фиктивного плательщика 0x…beef0: WETH slots 3/4, USDC slots 9/10 — подобраны перебором; состояние не меняется); amountIn = 0.1% глубины стороны из лензы (`getLiquidityDepthLive(pool,2)`, последний уровень); все вызовы атомарно на одном блоке («гонка за живой блок» — фид моргает вокруг staleness 15 с).
+
+Пул #273 WETH/USDC, блок 26512267 (bid/ask/ref = 1655.359 / 1655.8225 / 1655.6599):
+
+| Направление | amountIn (0.1% depth) | QUOTE | FILL | delta |
+|---|---|---|---|---|
+| WETH → USDC (`zeroForOne=true`) | 1 217 099 485 207 784 wei | **2 014 739** | **2 014 739** | **0 wei (0.0000%)** |
+| USDC → WETH (`zeroForOne=false`) | 2 274 171 | **1 373 436 335 160 717** | **1 373 436 335 160 717** | **0 wei (0.0000%)** |
+
+Повторы: USDC→WETH на блоках 26512258 и 26512259 — delta 0 wei в обоих. Квотер возвращает ровно то, что исполняет роутер; расхождений quote↔fill нет ни в одном направлении.
+
+### B. quoteHypothetical — не врёт на валидных ценах, кривые отклоняет
+
+- `quoteHypotheticalExactInputSingle` с bid/ask/reference с провайдера того же блока → **IDENTICAL** с `quoteLive` (2 блока). Ошибка параллельной пробы (`0xcd759e46` на live) — это `WrappedError(address,bytes4,bytes)` квотера: при amountIn=1e6 wei (0.000001 WETH ≈ 0.0017 USDC) пул ревертит `FinalAmountIsZero` (0x2e5a4599) — сумма ниже операционного минимума, не дефект квотера.
+- Манипулированные гип-цены (bid=ref/2) отклоняются: на #56 wstETH/WETH (asymmetry=512) — `BidAskRefAsymmetryOutOfBounds` (0x7f043c76); на #273 (asymmetry=65535, disabled) — отдельная live-ошибка 0x4b07ac52 (нет в клоне, не расшифрована; пул отказывает). «Подсунуть» кривую цену в котировку и получить исполнимый филл нельзя — `swap` валидирует цены провайдера независимо.
+- Selectors decode: `0xcd759e46`=`WrappedError(address,bytes4,bytes)`, `0x658b6cb7`=`simulateSwapAndRevert(...)`, `0x2e5a4599`=`FinalAmountIsZero()`, `0x2c5211c6`=`InvalidAmount()`, `0x7f043c76`=`BidAskRefAsymmetryOutOfBounds()`.
+
+### C. FeedStalled — fail-closed подтверждён и на fill-пути
+
+Дополнение к §2–3 выше: в stalled-окне `Router.exactInputSingle` → `pool.swap` на #273 → **реверт** `0x46a14930` (обёртка Router-пути) с вложенным `FeedStalled` (0x9a0423af). Цены по «последней хорошей» не возвращаются, своп по мёртвой цене не исполняется — fail-closed и на fill-пути (пул не запаузен, pauseLevel=0, но торговля в окне невозможна).
+
+### D. Ценз и админ-модель (дополняет census)
+
+- Полный ценз фабричными геттерами (getLogs не понадобился): `nextPoolIdx()=275` → 274 пула, **224 live (pause=0) / 50 paused**, 262 уникальных price-провайдера (anchored v1.1.0 и two-sided-1.0.0, все читают offchain-оракул; `oracle.price()` refTime==block.timestamp — фид WETH/USDC обновляется каждые секунды).
+- #273: провайдер immutable (`priceProviderTimelock = type(max)`), fee protoSpread 25% + adminSpread 10%, asymmetry disabled (65535).
+- #263 WPRL/USDC: **mutable-провайдер с timelock=0** — пул-админ 0xBC8C4BD50a69a1915e5D808EF50c2B2b05106248 может подменить провайдера мгновенно (per-pool дизайн; у большинства пулов timelock 3600/86400 с или max). Info-наблюдение, не репортится: доверие к админу конкретного пула, TVL минимален.
+- Оффчейн-оракул #263 жив (67k `FeedUpdated`/`PriceRead` за 5000 блоков, включая текущий) — FeedStalled на two-sided-провайдере #263 бракует цену WPRL сам провайдер (насыщенный спред), а не смерть источника.
+
+**Итог дополнения: оба класса гипотезы METRIC-QUOTE (quote-manipulation, fail-open на stalled) — FP. Общий статус неизменен: DO NOT SEND.**

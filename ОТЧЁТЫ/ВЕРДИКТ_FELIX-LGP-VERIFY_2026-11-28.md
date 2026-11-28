@@ -1,5 +1,5 @@
 ---
-id: FELIX-LGP
+id: FELIX-LGP-VERIFY
 status: NEEDS-MORE
 severity: Info (dormant + unreachable in current config; устаревшая под-гипотеза «staleness 16 суток» опровергнута)
 updated: 2026-11-28
