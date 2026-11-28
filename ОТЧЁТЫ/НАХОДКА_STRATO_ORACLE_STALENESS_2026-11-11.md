@@ -1,10 +1,10 @@
 ---
 id: STRATO-01
-status: VERDICT-SEND
+status: DO-NOT-SEND
 severity: Medium (conditional)
-updated: 2026-11-27
+updated: 2026-11-28
 registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
-note: в тексте ниже статус 24.11 — DO-NOT-SEND «как новая уязвимость»; реестр 27.11 — VERDICT-SEND (отправка как informational/precendent, честная формулировка про отсутствие гейта)
+note: 28.11 снят — техфакт давно публичен в самом репо Strato (issue #5297 от 2025-10-21, #5365 от 2025-10-24, оба closed; PR #5308/#5386 merged) → known/dup, не платят; в тексте ниже статус 24.11 — DO-NOT-SEND «как новая уязвимость», в реестре 27.11 был VERDICT-SEND
 ---
 
 # НАХОДКА: STRATO CDP / LendingPool — оракул без enforcement свежести (+ неверная семантика timestamp)

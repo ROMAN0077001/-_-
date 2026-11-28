@@ -1,11 +1,13 @@
 ---
 id: HYPURRFI-P9
-status: VERDICT-SEND
+status: HOLD
 severity: Medium (conditional)
-updated: 2026-11-27
+updated: 2026-11-28
 registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
-blocker: нужен свежий live-rerun и подпись перед отправкой
+blocker: баунти-программы нет (Immunefi/H1/Cantina 404) → $0; impact не материален (0/10 позиций пересекают HF 1.0, худший реализованный недобор $93.07)
 ---
+
+> **Статус 2026-11-28 (проверка клейма GLM 5.3):** техфакт подтверждён live (age 105.32 ч, `StalePrice` ревертит), но заявленная «−1.91 %» к текущей котировке на самом деле **+1.51 %** (знак обратный), программы на выплату нет. Отчёт держим для responsible disclosure, в баунти не отправляем. Разбор — `ОТЧЁТЫ/ВЕРДИКТ_GLM53_HYPURRFI_2026-11-28.md`.
 
 # [MEDIUM, conditional] HypurrFi WHYPE oracle path accepts stale Pyth HYPE/USD prices without a maximum-age check
 

@@ -2,9 +2,9 @@
 id: MORPHO-USD
 status: HOLD
 severity: Low/Info
-updated: 2026-11-27
+updated: 2026-11-28
 registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
-blocker: KYC Cantina, до 03.12
+blocker: Cantina KYC + $30; 28.11: фид age 40.8ч, LTV 54%, нужно −40.8% до bad debt, оракулы third-party — известный дизайн
 ---
 
 # 06+08 — Аудит репортов Morpho и STRATO (NN1, 2026-11-24)
