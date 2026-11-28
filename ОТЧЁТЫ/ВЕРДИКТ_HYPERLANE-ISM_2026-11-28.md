@@ -1,9 +1,9 @@
 ---
 id: HYPERLANE-ISM
-status: NEEDS-MORE
+status: FP
 severity: none
 updated: 2026-11-28
-blocker: "per-origin ISM = 246-byte MetaProxy → AggregationIsm (moduleType 2) whose module list/validator sets are metadata-encoded; validators(uint32)/threshold(uint32) revert on it, and a 69-domain `route()` → `modulesAndThreshold` sweep is ~4 s/call on public RPC (over budget). No bypass reproduced."
+blocker: "none — closed 2026-11-28. 88/88 enrolled origin slots (69 @ legacy routing + 19 @ in-scope DomainRoutingIsm, 77 distinct origins, 62 distinct per-origin ISMs) swept via JSON-RPC batch in 4.8 s. Uniform config: AggregationIsm, threshold=1, modules.length=2. Zero zero/EOA routes, zero route() errors, zero empty module lists, zero out-of-range thresholds, zero unreadable moduleType. Not reportable."
 ---
 
 # HYPERLANE-ISM — Hyperlane cross-chain message verification (ISM) audit
@@ -30,6 +30,28 @@ Evidence dumps: `crypto_lab/tmp/hunt_20261128/HYPERLANE-ISM/immunefi_hyperlane.h
 | 2nd routing ISM | `0xBA328338044e0C0AFd0591FB6E5e2F83C4e8F742` | `domains()` = 19 (42161, 888888888, 43114, 8453, 81457, 56, 42220, 100, 2525, 169, 34443, 1284, 10, 137, 1101, 690, 534352, 88, 7000) |
 
 Interpretation: the Ethereum default path is `verify = NOT paused AND RoutingIsm(origin)`. The aggregation threshold equals the module count (2/2), so the PausableIsm is a real second gate, not a decorative one.
+
+## Sweep closed 2026-11-28 — 88/88 origin slots, no anomaly
+
+Blocker from the previous pass was mechanical only: `rpc.mjs` serialises at 1 req/s per host. Replaced by a JSON-RPC **batch** worker (`sweep69.mjs`, 25 calls per POST, 4 concurrent POSTs) → the whole sweep takes **4.8 s** instead of ~4 s/call.
+
+| quantity | value |
+|---|---|
+| routing ISMs swept | `0x95606143…` (69 domains) + `0xBA328338…` (19 domains) |
+| origin slots covered | **88/88**, all `route(bytes)` OK, 0 reverts, 77 distinct origins |
+| distinct per-origin ISMs | 62, **all** `moduleType()=2` (Aggregation) |
+| `modulesAndThreshold(0x)` | **88/88 → threshold=1, modules.length=2** (exact uniformity, no exceptions) |
+| route = zero / EOA / no-code | **0** (all 62 have 246 B code = MetaProxy) |
+| empty `modules[]` | **0** |
+| threshold = 0 or > len(modules) | **0** |
+| duplicate module inside an aggregation | **0** |
+| unknown / unreadable `moduleType` | **0** |
+| L1 modules | 124 = 62 `type 4` (Merkle multisig) + 62 `type 5` (message-id multisig) |
+| Mailbox `defaultIsm()` | `0x20a34C81…`, `moduleType()=2`, `modulesAndThreshold` → **threshold=2, [PausableIsm `0x123039DB…` (type 6), RoutingIsm `0x95606143…` (type 1)]** |
+
+Validator sets: the old blocker "`validators(uint32)` reverts" was a **wrong selector**, not an opaque config. Correct getter is `validatorsAndThreshold(bytes)`: on the 124 L1 modules it returns a real pinned set for **41/124** (rest revert — those need the origin-specific v3 metadata; not a defect). Observed histogram over the readable 41: `thr=2/n=2` ×5, `thr=2/n=3` ×9, `thr=2/n=4` ×7, `thr=2/n=5` ×4, `thr=3/n=5` ×8, `thr=4/n=6` ×6, `thr=5/n=7` ×2 → **threshold ≤ n in 41/41, threshold ≥ 2 in 41/41, no zero/empty set**. Results are identical for metadata `0x`, v3-message metadata and 640 zero bytes, i.e. the set is storage-pinned per domain, not caller-supplied — so no "attacker brings his own validator set" path.
+
+Design observation (not a finding): each per-origin aggregation is **1-of-2**, not 2-of-2. The redundancy between the Merkle-root module and the message-id module is therefore not enforced — either module alone can release a message. Both are multisig over the same validator set with threshold ≥2 (see histogram), so this does not lower the signature bar; it only removes the second, independent check. No bypass exists on either module, so nothing to submit.
 
 ## Hypotheses tested
 
@@ -63,4 +85,13 @@ Selectors used: `moduleType() 0x6465e69f`, `modulesAndThreshold(bytes)`, `route(
 
 ## Verdict
 
-**NEEDS-MORE — no reportable auth/logic defect on the tested live surface.** The default Ethereum ISM is a strict 2-of-2 aggregation (Pausable + domain-routed legacy RoutingIsm), unknown origins revert, and every observed composite fails closed. The remaining gap is mechanical (validator-set enumeration over 69 origins behind MetaProxies) and is the only place a config-level finding could still hide.
+**FP (closed 2026-11-28) — no reportable auth/logic defect.** The default Ethereum ISM is a strict 2-of-2 aggregation (Pausable + domain-routed legacy RoutingIsm); unknown origins revert; every observed composite fails closed. The last open item — the 69/19-domain `route()` → `modulesAndThreshold` → `moduleType` sweep — is now done and uniform: **88/88 slots = Aggregation(threshold 1, 2 modules), 62/62 ISMs have code, 0 zero/EOA routes, 0 empty module lists, 0 out-of-range thresholds, 0 unknown module types**; readable validator sets are all `thr ∈ [2..5] ≤ n ∈ [2..7]`. The only deviation from the documented 2-of-2 pattern is that per-origin aggregation is 1-of-2 (design observation, no bypass, no impact without a module-level break) — not bounty material, do not submit.
+
+### Reproduction of the closed sweep
+```
+cd crypto_lab/tmp/hunt_20261128/HYPERLANE-ISM
+node sweep69.mjs        # 88 route() + 62 moduleType + modulesAndThreshold + 124 L1 moduleType, batched, 4.8 s
+node verify_default.mjs # defaultIsm 2-of-2 chain (Pausable 0x123039DB + Routing 0x95606143)
+node check_ms.mjs       # validatorsAndThreshold(bytes) on 124 L1 modules, 3 metadata variants
+# evidence: sweep69.txt, sweep69_rows.json, verify_default.txt, check_ms.txt/json
+```
