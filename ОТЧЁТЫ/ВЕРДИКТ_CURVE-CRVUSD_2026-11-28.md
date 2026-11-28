@@ -2,9 +2,9 @@
 id: CURVE-CRVUSD
 title: "Curve crvUSD — LLAMMA: диапазоны p_oracle_up/down, active_band, price_oracle (live-обзор 9 рынков)"
 status: FP
-severity: none (FP: аномалии №2/№3 закрыты в раунде 2)
+severity: none (FP: аномалии №1/№2/№3 закрыты — раунд 2 (sfrxETH v2) и раунд 3 (wstETH/WETH + amm_price))
 updated: 2026-11-28
-blocker: "по sfrxETH v2 блокеров нет (FP с живыми числами, см. РАУНД 2). Открыто отдельной задачей: аномалия №1 — wstETH/WETH (price_oracle ниже p_oracle_down(active_band)), в раунде 2 не проверялась. Scope Immunefi для FP не требуется"
+blocker: "блокеров нет. Аномалия №1 (wstETH/WETH) = штатное состояние: дрейф 1 полоса, гэп AMM↔оракул 1.27 % < dynamic_fee 1.9 %, покрытие 185.6 %/155.2 %, bad debt ≤ 24 crvUSD пыли. Внешних потребителей controller.amm_price() не найдено (13 репо curvefi: только ABI/тесты/off-chain витрина). Scope Immunefi для FP не требуется"
 chain: ethereum
 targets:
   - ControllerFactory 0xC9332fdCB1C491Dcc683bAe86Fe3cb70360738BC (n_collaterals=9)
@@ -127,7 +127,7 @@ Block **26 512 407** (2026-11-28 08:03:47Z), только `eth_call`. Скрип
 Bad debt нет, измеримых потерь нет.
 
 ### Р2.4 Это штатное состояние v2
-Прямая цитата из верифицированного Controller (`src_ctrl.vy:426`): «Let's not rely on active_band corresponding to
+Прямая цитата из верифицированного Controller (`src_ctrl.vy:429`): «Let's not rely on active_band corresponding to
 price_oracle: this will be not correct if we are in the area of empty bands». `_calculate_debt_n1` считает `n1`
 смещением от `active_band` с `p_oracle_up(active_band)` — множитель `p_base/p_o` и `+n0` взаимно компенсируются.
 Под расхождение заведён весь API: `active_band_with_skip()`, `can_skip_bands()`, `MAX_SKIP_TICKS=1024`,
@@ -146,3 +146,47 @@ ControllerFactory `0xC9332fdC…38BC`, `n_collaterals()` = 9: на sfrxETH дв�
 - Момент, когда `active_band` ушёл на −8, неизвестен: публичный RPC без архива (`−32602 Archive requests require a
   personal token`). Последний прямой `exchange` на AMM — 2026-06-09 (`0x1971d2f2…`, ~1 171 crvUSD/sfrxETH).
 - **Аномалия №1 (wstETH/WETH) в раунде 2 не перепроверялась** — отдельный рынок с непустыми полосами.
+
+## РАУНД 3 (2026-11-28) — аномалия №1 (wstETH/WETH) = штатное состояние; потребителей `amm_price()` нет
+
+Блоки **26 512 532–26 512 615**, только `eth_call` (сеть `ethereum`). Скрипты и сырые hex:
+`crypto_lab/tmp/hunt_20261128/CURVE-CRVUSD/round3/` (`РАУНД3_ИТОГ.md`, `r3_lib.mjs`, `s20_amm.mjs`, `s21_ctrl.mjs`,
+`s22_curbounds.mjs`, `s24_derive.mjs`, `s25_activity_blockscout.mjs`, `s26_dynfee.mjs`, `s20_*/s21_*/s22_*/s26_*.json`).
+
+### Р3.1 Вердикт по Q1 — **(а) штатное состояние** (не «б» — поломки/bad debt, не «в» — миграция)
+| | wstETH (`0x37417B22…706e4` / Controller `0x100dAa78…C6CE`) | WETH (`0x1681195C…C4ee` / Controller `0xA920De41…9635`) |
+|---|---|---|
+| `price_oracle()` | 2 066.870618866095555196 | 1 653.528770781153 |
+| `active_band()` = `…_with_skip()` | 33 | 38 |
+| `p_oracle_down(active)` | 2 067.984302732796 | 1 663.410889742173 |
+| истинная полоса (бисекция `p_oracle_up`) / дрейф | 34 / **1 полоса** | 39 / **1 полоса** |
+| оракул ниже пола активной полосы | −0.054 % (5.3 % шага) | −0.594 % (58.8 % шага) |
+| `get_p()` = `amm_price()` | 2 040.572566 / 2 040.630061 (−1.27 %) | 1 632.455564 / 1 632.410970 (−1.27 %) |
+| `get_p` внутри `p_current_down…up(active)` | 2 023.141…2 064.226 → да | 1 601.021…1 633.528 → да |
+| `dynamic_fee()` (гэп 1.27 % < fee) | 0.019 (`0x4380663abb8000`) | 0.019 (`0x4380663abb8000`) |
+| `total_debt` / `n_loans` | 8 770 115.36 / 83 | 2 495 072.68 / 190 |
+| залог в AMM | 7 877.119545 wstETH = $16.28 M | 2 341.629292 WETH = $3.87 M |
+| покрытие по оракулу / безубыток | **185.6 %** / 1 113.37 (−46.1 %) | **155.2 %** / 1 065.53 (−35.6 %) |
+| `users_to_liquidate()` | 5 пылинок, 0.0727 crvUSD (остаток ≤ 0.03) | 51 пылинка, 52.60 crvUSD (остаток ≤ 23.7) |
+
+Полосы непустые, `x→y` переход ровно на границе активной полосы (wstETH: 33 — `x` 3 757.012 + `y` 2.577, 34 — `y` 4.412; WETH: 38 — `x` 16 254.013 + `y` 0.474). `active_band` двигает только `exchange`
+(`src_amm.vy:1125`) по цене AMM, поэтому отставание на 1 полосу — штатное; гэп 1.27 % **меньше** `dynamic_fee` 1.9 %, т.е. арбитраж
+убыточен и цена AMM законно стоит ниже оракула. Это не sfrxETH (раунд 2: 29–30 полос, полосы пустые, гэп 44.7 % ≫ fee).
+Рынки живые (Controller: `repay_extended`/`borrow_more` 2026-11-27; AMM: `exchange_dy` 2026-11-11, `exchange` 2026-02-04 / 2026-09-11),
+в фабрике `0xC9332fdC…38BC` каждый по одному разу → миграции нет. Bad debt нет: худший остаток 23.7 crvUSD = 9.5·10⁻⁶ от `total_debt`.
+
+### Р3.2 Вердикт по Q2 — внешних потребителей `controller.amm_price()` **не найдено**
+`amm_price()` определён как `return AMM.get_p()` (`src_ctrl.vy:1179-1183`). Склонированы 13 репо curvefi (`round3/repos/`):
+`curve-stablecoin`, `curve-core`, `curve-api`, `curve-frontend`, `curve-stablecoin-js`, `curve-lending-js`, `curve-llamalend.js`,
+`curve-external-integrations`, `third-party-vault-oracles`, `crypto_lp_pricing`, `curve-stable-peg`, `llv2-integration`, `llamma-simulator_v2`.
+39 вхождений `amm_price` в 15 файлах — **все** ABI-дампы (`*-js/src/constants/abis/…`, `curve-api/constants/abis/lending/controller.json`),
+тесты (`curve-stablecoin/tests/zaps/partial_liquidation/calculations/calculations.py`, `tests/unitary/configurator/test_set_price_oracle_c.py`)
+и off-chain витрина (`curve-frontend/packages/prices-api/src/{crvusd,llamalend}/schema.ts`, `apps/main/src/llamalend/queries/market-list/llama-markets.ts:76,165`, Cypress-фикстуры).
+Ни одного `.vy`/`.sol`/`.rs` вызова; каталог `price_oracles/` (`AggregateStablePrice*`, `v2/ChainOracle`, `CurvePoolOracle`, `ERC4626EMAOracle`,
+`OracleFromCurvePools`, `adapters/`) AMM-цену не читает — `price_oracle` LLAMMA берётся из внешних агрегаторов
+(`CryptoWithStablePriceWsteth 0xc1793A29…06Ad`, `CryptoWithStablePriceETH 0x966cBDec…cA06`, verified).
+Итог: остаток «Р2.6» закрыт, котировка `get_p()` на пустой полосе (2 617 vs 1 935.9) — чисто отображательный артефакт.
+
+### Р3.3 Не проверено
+- Глобальный code-search недоступен (`grep.app` 429, GitHub `search/code` 401 без токена), поэтому Q2 ограничен 13 репо + верифицированными исходниками.
+- История `active_band` по блокам: публичный RPC без архива (`−32602`), активность снята через Blockscout REST (`s25_activity_blockscout.json`).
