@@ -3,80 +3,96 @@ id: PENDLE-CORE
 target: "Pendle V2/V3 core (SY/PT/YT accounting)"
 clone: "crypto_lab/contests/curvance-contracts/lib/pendle-core-v2-public (package v6.2.1)"
 chain: ethereum
-status: NEEDS-MORE
+status: FP
 severity: none
-blocker: "live 2026 market 0x3428…be3b is not the clone's PendleMarketV3 build (getNonOverrideLnFeeRateRoot absent from runtime code); SY implementations absent from the clone"
+blocker: "closed 2026-11-28: rounding measured on the live SY itself (previewDeposit/previewRedeem at block 26512259), loss 0 or 1 wei per round-trip at 1e6/1e18/1e24, bounded, no economic impact"
 updated: 2026-11-28
 ---
 
-# PENDLE-CORE — Pendle core SY/PT/YT accounting, round 1
+# PENDLE-CORE — Pendle core SY/PT/YT accounting
 
-## Что проверено
+## Вердикт раунда 2 (live-числа): FP
+
+Клон утверждал «округление всегда против пользователя». Live это подтверждает по направлению,
+но величина **0 или 1 wei за round-trip** при любом размере, ограничена и не эксплуатируема.
+Разница тегов клона больше не блокер: округление измерено на **исполняемом коде live-SY**
+(`previewDeposit`/`previewRedeem` — те же математические функции, что у `deposit`/`redeem`),
+а не на исходниках клона.
+
+### Live-объект (block 26512259, read-only `eth_call`)
+
+- market `0x34280882267ffa6383b363e278b027be083bbe3b`, `readTokens()`:
+  - SY `0xcbC72d92b2dc8187414F6734718563898740C0BC` («SY stETH», 18 dec)
+  - PT `0xb253Eff1104802b97aC7E3aC9FdD73AecE295a2c`
+  - YT `0x04B7Fa1e727d7290D6E24fA9b426d0c940283a95`
+- `SY.exchangeRate() = 1250280139982198450`; `YT.pyIndexCurrent() = 1250280139982198450` (равны);
+  `SY.totalSupply = 2710.53e18`, `PT.totalSupply == YT.totalSupply = 340.677e18`.
+- SY старой генерации: `getTokensIn/getTokensOut` отсутствуют (revert), `getPtToAssetRate()` на рынке
+  revert — это ровно тот «другой тег», что был блокером раунда 1. Для округления он не нужен.
+- `yieldToken() = wstETH 0x7f39…2Ca0`, `assetInfo()` → asset `0x0`, yieldToken stETH `0xae7a…7E84`:
+  SY номинирована 1:1 в wstETH (yield-token), конверсия только на stETH-ноге через `exchangeRate`.
+
+### Round-trip, точные live-числа
+
+| размер X (wei) | wstETH→SY→wstETH | stETH→SY→stETH | SY→stETH→SY | PT→SY→PT (по live pyIndex) |
+|---|---|---|---|---|
+| 1e6 | 0 | −1 | −1 | −1 |
+| 1e18 | 0 | −1 | −1 | 0 |
+| 1e24 | 0 | −1 | −1 | 0 |
+
+Примеры: 1e18 stETH → 799820750583335706 SY → 999999999999999999 stETH (−1 wei);
+1e24 SY → 1250280139982198450102909 stETH → 999999999999999999999999 SY (−1 wei);
+1e6 PT → 1250280 SY → 999999 PT (−1 wei). Потери **не растут с размером** — floor на каждой ноге,
+не более 1 wei.
+
+### Почему это не находка
+
+- Знак ошибки всегда в пользу протокола/LP (остаток остаётся в пуле, пользователь не получает).
+- Максимум 1 wei (≈ 1e-18 wstETH ≈ $4e-15 при ~$4000/wstETH) за round-trip против
+  ~300–500k газа (SY deposit+redeem / router-пара swap) — прибыли нет, повторение бессмысленно.
+- wstETH-нога (основной путь для этого рынка) — строго identity, 0 wei при любом размере.
+
+### Оговорка (честно)
+
+Исполняемый pre-expiry путь PT↔SY — это AMM-своп с фи, а не floor-арифметика; статически
+(без баланса PT и allowance к рынку) он неисполним. Таблица PT→SY→PT — численная реплика
+формулы redeemPY на live `pyIndex` (обе ноги floor), не вызов кода. Для вывода FP это достаточно:
+округление PT↔SY структурно ≤1 wei, а экономику задаёт фи AMM, не округление.
+
+## Раунд 1 (история, блок 26512047, «другой тег»)
 
 Клон: 205 `.sol`, package `6.2.1`, `deployments/1-core.json` совпадает с mainnet
 (`marketFactory 0x27b1dAcd…0784`, `yieldContractFactory 0x70ee0A6D…BAFD`,
 `router 0x8888…F946`). SY-реализаций в дереве нет: `contracts/core/StandardizedYield/`
-содержит только `PYIndex.sol` и `SYUtils.sol` (нет `StandardizedYield.sol` / `SYBase.sol`).
+содержит только `PYIndex.sol` и `SYUtils.sol`.
 
 Прочитано: `core/Market/MarketMathCore.sol` (calcTrade/addLiquidityCore/removeLiquidityCore),
-`core/Market/v3/PendleMarketV3.sol` (mint/burn/swap/skim/_writeState), `core/YieldContracts/PendleYieldToken.sol`
-(_mintPY/_redeemPY/_calcSyRedeemableFromPY/_beforeTokenTransfer, post-expiry rewards),
+`core/Market/v3/PendleMarketV3.sol` (mint/burn/swap/skim/_writeState),
+`core/YieldContracts/PendleYieldToken.sol` (`_calcSyRedeemableFromPY` и др.),
 `core/YieldContracts/InterestManagerYT.sol`, `core/StandardizedYield/{PYIndex,SYUtils}.sol`.
 
-Live (block 26512047, read-only `eth_call`): router имеет код (287 B, selector-dispatch прокси-роутер);
-рынки из `api-v2.pendle.finance/core/v1/1/markets/active` (47 активных). Взяты 3:
-`wstETH 0x34280882267ffa6383b363e278b027be083bbe3b`, `USD3 0x4a5067…8e3e`, `reUSD 0x13285b…77c0`.
+Гипотезы и числа раунда 1 (при индексе 1.25028e18):
+- (б) `PYIndex` при `balance=0`/mint: interest = `A*Δidx/(prev*cur)` floor; 1 wei интереса требует
+  Δidx ≈ 0.125 % на 1000 SY — потеря <1 wei, газ дороже ~1e12 раз.
+- (в) fee-округление `executeTrades`: пыль ≤1 wei ассета на своп, идёт LP, не атакующему.
+- (г) `_calcSyRedeemableFromPY` floor; round-trip mintPY→redeemPY: 1000e18 → 1000e18 (0 wei),
+  1e18+1 → −1 wei, 1000 wei → 999 (−1 wei): всегда против пользователя.
+- (а) donation/инфляция шар SY — в клоне не проверяемо (SY не в дереве); live-проверка (раунд 2)
+  показала identity wstETH↔SY, т.е. классическая donation-инфляция невозможна на этой ноге.
 
-wstETH-рынок: `expiry 1830124800` (2027-12-30), `isExpired=false`, `totalSupply 965.99e18` LP,
-`_storage`: `totalPt 129.019e18`, `totalSy 1625.324e18`, `lastLnImpliedRate 23649401684614495`,
-oi/oc 67/83; `SY stETH 0xcbC7…C0BC` `exchangeRate 1250280139982198450` (1.25028, 18 dec);
-`YT 0x04B7…3a95` `pyIndexCurrent == pyIndexStored == 1250280139982198450`, `YT.totalSupply 340.677e18`,
-`PT.totalSupply == YT.totalSupply`.
-
-## Гипотезы и числа (точная целочисленная арифметика, индекс 1.25028e18)
-
-- (а) SY donation / первый вкладчик SY: **не проверяемо по этому клону** — SY-контрактов в дереве нет.
-  Блокер: нужен `pendle-sy` под тег, соответствующий live SY `0xcbC7…C0BC`.
-- (б) YT `PYIndex` при `balance=0` и последующем mint: путь `_distributeInterestPrivate` при
-  `prevIndex==0` только пишет индекс и не начисляет; `_beforeTokenTransfer` вызывается до mint/burn,
-  поэтому начисление идёт на старый balance. Утечки в пользу пользователя не нашёл.
-  Численно: `interest = A*Δidx/(prev*cur)` (floor). Для A=1000e18 и Δidx=1e12 (≈0.00008 %) interest = **0**;
-  1 wei интереса требует Δidx ≈ prev*cur/A ≈ 1.56e15 (0.125 % на 1000 SY), т.е. потеря на округлении
-  < 1 wei ассета за начисление — газ дороже в ~10^12 раз.
-- (в) fee-округление в `executeTrades`: `netSyFee = assetToSy(fee)` floor, далее
-  `netAssetToReserve = fee*reserveFeePercent/100` (raw `/`) и `netSyToReserve = assetToSy(...)` floor.
-  Числа: fee=10 → reserve 8 asset → 6 SY, «пыль» 2 wei ассета; fee=1e12 → пыль 2e11 wei = 2e-7 ассета
-  из fee 1e-6 ассета (0.02 % от fee, идёт LP, не атакующему). Убыток протокола ≤ 1 wei ассета на своп.
-- (г) rounding на выходе/экспирации: `_calcSyRedeemableFromPY` = `assetToSy(index, amountPY+interest)` floor,
-  post-expiry разница `totalSyRedeemable - syToUser` уходит treasury; `removeLiquidityCore`
-  `lp*totalSy/totalLp` floor. Round-trip mintPY→redeemPY: 1000e18 SY → 1250.280e18 PY → 1000e18 SY (0 wei), 10^18+1 wei → −1 wei,
-  1000 wei → 999 (−1 wei): округление всегда против пользователя.
-
-Итог по (б)–(г): прибыльного округления нет, знак ошибки везде в пользу протокола/LP, величина ≤ 1 wei
-ассета на событие. Числа воспроизводимы: `crypto_lab/tmp/hunt_20261128/PENDLE-CORE/rounding.mjs`.
-
-## Блокер (почему не FINDING и не чистый FP по live)
-
-1. **Расхождение сборки.** Клон `6.2.1` реализует `getNonOverrideLnFeeRateRoot()` (`PendleMarketV3.sol:317`,
-   селектор `0xe4f8b2e9`) и `observe(uint32[])`; в runtime-коде live-рынка `0x3428…be3b` (24 139 B) селектора
-   `0xe4f8b2e9` нет и вызов ревертит (`0x`), при этом `swapExactPtForSy/swapSyForExactPt/mint/_storage/readTokens`
-   присутствуют. Т.е. live-рынок создан другой (более старой) реализацией фабрики, не байт-в-байт клоном:
-   арифметические выводы выше относятся к исходникам клона, а не к исполняемому коду mainnet.
-2. **SY отсутствует в клоне** — гипотеза (а) (donation/инфляция шар, `previewDeposit/Redeem`, `_decimals`)
-   не может быть проверена; live SY `0xcbC7…C0BC` read-only просмотрен только через `exchangeRate/decimals/totalSupply`.
-3. Программа: `https://immunefi.com/bug-bounty/pendle/` отдаёт 404 → актуальный скоуп/наличие программы
-   **не проверено** (хосты/страница программы не подтверждены).
+Блокер раунда 1 (live-рынок ≠ байт-в-байт клон: нет `getNonOverrideLnFeeRateRoot` 0xe4f8b2e9)
+закрыт раундом 2 прямым измерением live-поведения; для статуса FP тег не требуется.
 
 ## Следующий шаг
 
-1. Взять тег `pendle-core`/`pendle-sy`, из которого развёрнут live-рынок (сверить наличие
-   `getNonOverrideLnFeeRateRoot` в рантайме), и `pendle-sy` того же тега — тогда (а) и live-арифметика (в)/(г)
-   становятся проверяемыми.
-2. После этого: Foundry-форк-тест `swapExactSyForPt → swapExactPtForSy` в одном блоке на реальном рынке
-   (малые суммы 1e6…1e12 wei) и `mintPY→redeemPY` на реальном YT — проверить знак PnL с газом.
-3. Скоуп Pendle подтвердить у владельца (страница Immunefi недоступна из этой машины).
+Нет. Переоткрывать только если появится (i) рынок/SY, где loss за round-trip > 1 wei при
+разумных размерах, или (ii) реальная возможность накопить округление массовыми микро-свопами
+(проверять газ против gain). Скоуп Pendle на Immunefi (404 из этой машины) — к этой находке
+не относится, статус FP.
 
 ## Файлы
 
-- `crypto_lab/tmp/hunt_20261128/PENDLE-CORE/probe.mjs`, `probe2.mjs`, `probe3.mjs`, `sel.mjs` — live eth_call/селекторы.
-- `crypto_lab/tmp/hunt_20261128/PENDLE-CORE/rounding.mjs` — целочисленные расчёты округлений.
+- `crypto_lab/tmp/hunt_20261128/PENDLE-CORE/live_roundtrip.mjs` — live round-trip (раунд 2, главный).
+- `crypto_lab/tmp/hunt_20261128/PENDLE-CORE/probe_sy.mjs`, `probe_sy2.mjs` — ABI/конверсии live-SY.
+- `crypto_lab/tmp/hunt_20261128/PENDLE-CORE/probe.mjs`, `probe2.mjs`, `probe3.mjs`, `sel.mjs` — live eth_call/селекторы (раунд 1).
+- `crypto_lab/tmp/hunt_20261128/PENDLE-CORE/rounding.mjs` — целочисленные расчёты клона (раунд 1).
