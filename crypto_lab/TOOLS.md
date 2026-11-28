@@ -19,7 +19,8 @@
 
 | Файл | Назначение | Сеть | Статус |
 |---|---|---|---|
-| `rpc.mjs` | JSON-RPC хелпер: `ENDPOINTS` (10 сетей), `ARCHIVE_ENDPOINTS`, `rpc()`, `blockNumber()`, `getLogs()`, `getCode()`, `getMints()`, `toBigInt()`, `fmt18()`, CLI `node rpc.mjs <chain>`. Троттлинг 1 req/s на хост | RPC | ✅ проверено: eth block 26504874, hyperliquid 52364010/chainId 999; 3 параллельных вызова = 2.1 с |
+| `rpc.mjs` | JSON-RPC хелпер: `ENDPOINTS` (10 сетей), `ARCHIVE_ENDPOINTS`, `ALLOWED_METHODS` (read-only белый список — посторонний метод отклоняется ДО fetch), `rpc()`, `blockNumber()`, `getLogs()`, `getCode()`, `getMints()`, `toBigInt()`, `fmt18()`, CLI `node rpc.mjs <chain>`. Троттлинг 1 req/s на хост | RPC | ✅ проверено: eth block 26504874, hyperliquid 52364010/chainId 999; 3 параллельных вызова = 2.1 с; selftest 27.11 PASS |
+| `rpc_selftest.mjs` | Self-тест read-only гейта на заглушке fetch (без сети): запрещённые методы не доходят до fetch, разрешённые проходят | offline | ✅ прогнан 27.11 (PASS) |
 | `novel_class_scan.mjs` | Offline-скан `contests/`: P1 combo-drain, P2 writable-snapshot, P3 flash-redemption | offline | ✅ прогнан |
 | `kava_class_scan.mjs` | Статический скан Kava-класса (Compound-fork/4626, div-by-supply) по каталогу | offline | ✅ прогнан (`node kava_class_scan.mjs poc`) |
 | `collateral_gap.mjs` | Сверка supply vs backing по конфигу или `--demo` | RPC для конфига | ✅ `--demo` работает |

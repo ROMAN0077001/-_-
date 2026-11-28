@@ -1,0 +1,8 @@
+[profile.default]
+src = "test"
+test = "test"
+out = "out"
+libs = ["../../contests/monolith/lib"]
+remappings = ["forge-std/=../../contests/monolith/lib/forge-std/src/", "solmate/=../../contests/monolith/lib/solmate/src/", "ds-test/=../../contests/monolith/lib/forge-std/lib/ds-test/src/"]
+via_ir = false
+optimizer = true

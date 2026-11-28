@@ -50,7 +50,10 @@ per-host троттлинг (1 запрос/сек, включая паралл�
 
 ## Правила безопасности
 
-- Только read-only: `eth_call`, `eth_getLogs`, `eth_blockNumber`, `eth_getBlockByNumber`.
+- Только read-only: `eth_call`, `eth_getLogs`, `eth_blockNumber`, `eth_getBlockByNumber` (+ `eth_getCode`,
+  `eth_getBlockByHash`, `eth_chainId`). Это не только договорённость, но и код: `rpc.mjs` держит белый
+  список `ALLOWED_METHODS` и отклоняет любой посторонний метод ДО сетевого запроса. Проверка —
+  `node rpc_selftest.mjs` (работает на заглушке, без сети).
   Транзакции не отправляются; ключи модуль не читает.
 - Проверки эксплойтов — только на локальном форке (`forge test`), не на mainnet.
 - Сеть в этом окружении работает через `node -e "fetch(...)"`; curl может отдавать 000.

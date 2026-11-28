@@ -1,10 +1,10 @@
 ---
 id: STARGATE-INTENTPOOL
-status: NEEDS-MORE
-severity: Low/Info (не маппится)
+status: DO-NOT-SEND (no-live-deploy)
+severity: Critical-класс при живом деплое; фактически Low/Info
 updated: 2026-11-27
 registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
-blocker: нет живого деплоя IntentPoolNative; KYC — решение юзера
+blocker: живой деплой IntentPoolNative не существует (закрыто вердиктом 27.11); KYC-блокер потерял актуальность вместе с находкой
 ---
 
 # Stargate IntentPool — scope/submission verdict 2026-11-25

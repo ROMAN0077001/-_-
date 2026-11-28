@@ -32,6 +32,18 @@ export const ARCHIVE_ENDPOINTS = {
 
 let reqId = 1;
 
+// Read-only method whitelist: anything outside this set is rejected BEFORE any
+// network request is made. Keep in sync with the lab README security rules and AGENTS.md §2.
+export const ALLOWED_METHODS = new Set([
+  "eth_chainId",
+  "eth_blockNumber",
+  "eth_call",
+  "eth_getCode",
+  "eth_getLogs",
+  "eth_getBlockByNumber",
+  "eth_getBlockByHash",
+]);
+
 // Rate limit: at most one request per RATE_LIMIT_MS per host (reserves a slot so
 // concurrent callers also serialize). Host -> earliest next-allowed timestamp.
 const RATE_LIMIT_MS = 1000;
@@ -53,6 +65,10 @@ export async function rpc(chain, method, params, { endpoint, archive = false, ti
     host = new URL(url).host;
   } catch {
     throw new Error(`invalid endpoint "${url}"`);
+  }
+  if (!ALLOWED_METHODS.has(method)) {
+    // Fail fast: a non-read-only method must never reach fetch, even on a private chain.
+    throw new Error(`method "${method}" is not on the read-only whitelist`);
   }
   let lastErr;
   for (let i = 0; i <= retries; i++) {

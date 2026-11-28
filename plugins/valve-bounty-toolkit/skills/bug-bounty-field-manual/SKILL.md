@@ -13,6 +13,11 @@ rejects advice that is outdated or that conflicts with program exclusions.
 program says a class is out of scope, the class is out of scope even if this manual lists it as a
 valid bug class in general.
 
+**Subagents (user rule 2026-11-28):** any hunt with two or more targets runs as parallel subagents —
+one target (or two related ones) per subagent. The lead agent picks targets, hands each subagent the
+clone path, live address, bug class and a private work directory, then integrates the verdicts and
+updates the registry itself. See `AGENTS.md` §8 for the exact brief template.
+
 ## Non-negotiable rules
 
 1. **Authorization.** Only test targets in a public bug bounty/VDP scope, a private invite, or with

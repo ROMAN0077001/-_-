@@ -24,7 +24,7 @@ for (const line of regText.split('\n')) {
   const cells = line.split('|').map((c) => c.trim());
   if (cells.length < 8) continue;
   const id = cells[1];
-  if (!/^[A-Z][A-Z0-9-]*$/.test(id) || id === 'ID') continue; // шапка/разделитель
+  if (!/^[A-Z][A-Za-z0-9_-]*$/.test(id) || id === 'ID') continue; // шапка/разделитель (ID могут содержать строчные, напр. L1READ-census)
   rows.push({
     id,
     status: cells[5],
@@ -90,10 +90,38 @@ for (const row of rows) {
 }
 
 // --- 4. Чистота корня ----------------------------------------------------------
+const ALLOWED_ROOT_DIRS = new Set([
+  'СТАТУС', 'ОТЧЁТЫ', 'WORKSPACE', 'recon', 'crypto_lab', 'ОХОТА', 'extracted', 'ДАННЫЕ',
+  'ИНСТРУМЕНТЫ', 'plugins', '.agents', 'АРХИВЫ', 'AUDIT_2026-11-24', '_TEMP', 'ВХОДЯЩИЕ',
+  '_ARCHIVE_QODER_C', '_ARCHIVE_ZCODE_C', 'АРХИВ_С_ДИСКА_C', '_ARCHIVE_QODER_C_new',
+]);
 for (const e of readdirSync(ROOT, { withFileTypes: true })) {
   if (e.isFile() && !ALLOWED_ROOT.has(e.name)) bad(`корень: лишний файл ${e.name}`);
+  if (e.isDirectory() && !e.name.startsWith('.') && !ALLOWED_ROOT_DIRS.has(e.name))
+    bad(`корень: неожиданная папка ${e.name}/ (не в белом списке КОНВЕНЦИЯ §1)`);
 }
 good('корень: проверен');
+
+// --- 4.5 Журнал отправок ↔ реестр -----------------------------------------------
+// В "Готовые к отправке" могут попадать только пакеты, у которых в реестре статус VERDICT-SEND.
+const SUBMISSIONS = join(ROOT, 'СТАТУС', 'ОТПРАВКИ.md');
+if (existsSync(SUBMISSIONS)) {
+  const subText = readFileSync(SUBMISSIONS, 'utf8');
+  const readySection = subText.split('## Готовые к отправке')[1] || '';
+  for (const line of readySection.split('\n')) {
+    if (!line.trim().startsWith('|') || line.includes('Пакет |') || /^[\s|:-]+$/.test(line)) continue;
+    const cells = line.split('|').map((c) => c.trim());
+    if (cells.length < 3) continue;
+    const id = cells[2];
+    if (!id || id === '—') continue;
+    const row = rows.find((r) => r.id === id);
+    if (!row) bad(`ОТПРАВКИ: пакет "${cells[1]}" ссылается на неизвестный ID "${id}"`);
+    else if (row.status.split(/\s+/)[0] !== 'VERDICT-SEND')
+      bad(`ОТПРАВКИ: пакет "${cells[1]}" (${id}) числится готовым, но в реестре статус "${row.status}" — уберите строку или исправьте реестр`);
+    else good(`ОТПРАВКИ: ${id} (${row.status}) ✓`);
+  }
+  // Строки-заглушки вида "| — | — | …" игнорируются.
+} else bad('ОТПРАВКИ: журнал СТАТУС/ОТПРАВКИ.md не найден');
 
 // --- 5. Синхронизация плагина (read-only сравнение) ----------------------------
 const SRC = join(ROOT, '.agents', 'skills');

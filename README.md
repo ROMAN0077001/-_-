@@ -28,20 +28,15 @@
 - `recon/` — сырые результаты web2-разведки: заголовки, JS-сканы, DNS, GraphQL, evidence.
 
 ### Скилы — `.agents/skills/` (единственный источник истины)
-Valve/Steam: `valve-bug-bounty`, `bug-bounty-field-manual`, `bounty-claim-verification`.
-Крипта: `crypto-exploit-hunting` (таксономия M1–M7, инварианты INV1–6, лаборатория, stateful-фаззинг),
-`lending-airloan-assessment` (три двери, fork-vs-native триаж), `oracle-path-analysis` (трасса цены),
-`kava-class-scan` (инфляция interest-index в Compound-fork/ERC4626), `crypto-news-verification`.
-
-Маппинг «задача → скил» — в `AGENTS.md` §3. ZCode/ML AI Code подхватывают скилы автоматически;
-явно: `/skill crypto-exploit-hunting`.
+Полный список и маппинг «задача → скил» — таблица в `AGENTS.md` §3 (не дублировать здесь счётчик:
+состав меняется). ZCode/ML AI Code подхватывают скилы автоматически; явно: `/skill crypto-exploit-hunting`.
 
 ### Инструменты
 `bug-bounty-field-manual/scripts/`: `check_scope.mjs`, `h1_scope.mjs`, `safe_headers.mjs`,
 `js_secret_scan.mjs`, `reflection_check.mjs`, `ct_dns_check.mjs`, `capture.mjs`.
 
 ### Локальный плагин
-`plugins/valve-bounty-toolkit/` — снимок всех 8 скилов + команд + инструментов; `plugins/marketplace.json` — marketplace.
+`plugins/valve-bounty-toolkit/` — снимок скилов + команд + инструментов; `plugins/marketplace.json` — marketplace.
 Снимок собирается скриптом, вручную не редактируется:
 ```bash
 node ИНСТРУМЕНТЫ/sync_plugin.mjs   # копирует .agents/skills → plugins/.../skills и проверяет diff
