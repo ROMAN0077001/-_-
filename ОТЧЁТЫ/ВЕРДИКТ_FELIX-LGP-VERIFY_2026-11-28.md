@@ -1,14 +1,14 @@
 ---
 id: FELIX-LGP-VERIFY
-status: NEEDS-MORE
-severity: Info (dormant + unreachable in current config; устаревшая под-гипотеза «staleness 16 суток» опровергнута)
+status: FP
+severity: Info (осиротевший фид, impact 0; после live-проверки 2026-11-28 статус исправлен NEEDS-MORE → FP)
 updated: 2026-11-28
 registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
-supersedes_note: уточняет ОТЧЁТЫ/ВЕРДИКТ_FELIX-LGP_2026-11-28.md (те же факты, две поправки: порог 1 сутки, ветка недостижима при slot2=0)
+supersedes_note: уточняет ОТЧЁТЫ/ВЕРДИКТ_FELIX-LGP_2026-11-28.md (порог 1 сутки) и ИСПРАВЛЯЕТ мою же поправку «ветка недостижима при slot2=0» — она была прочитана со storage импла, а не прокси; в storage прокси slot2 = 0x36b7bd65276eda7cdc5f730da5cdb7ee7736672e
 chain: HyperEVM 999
 target: PriceFeed (proxy TransparentUpgradeable) 0xf59f338424062dd1d44a9b4dd2721128a45358ab → impl 0x28c7fe8418b1473b4d28733522621ff231a32201
-blocker: fallback-ветка выполняется только при byte2(slot0)=1, а byte2 ставится лишь внутри catch-пути, который сперва зовёт guard-контракт из slot2; slot2 == 0 → вызов падает по EXTCODESIZE → fetchPrice ревертит вместо возврата lastGoodPrice. slot2 пишется только при init-флаге (slot0 bit8) ⇒ штатно не включается без апгрейда прокси (admin 0x44a600c031dbdf652500f4a6d84b168056f13692).
-verdict: PARTIAL (REFUTED для эксплуатируемого сценария)
+blocker: нечего отправлять — фид 0xf59f выведен из ветки: tx 0x488e4694… (блок 3 584 126, 2025-05-09) эмитит NewPriceFeed/PriceFeedChanged(0xb9bE1AeD5Ba289510cDfeF80700d22d4f25459A8); slot1 (lastGoodPrice 108 081.7083e18) не менялся на блоках 20 000 000 / 26 500 000 / latest ⇒ фид не вызывается ~13 мес; в storage прокси slot2 = 0x36b7bd65… (guard подключён), флаг byte2(slot0)=0, slot0=0x01 — штатная конфигурация, но путь никому не нужен; impact 0
+verdict: REFUTED (эксплуатируемого сценария нет; клейм GLM оставлен как Footgun только на случай возврата фида апгрейдом)
 ---
 
 # FELIX-LGP — скептическая проверка клейма GLM (цикл 269)
