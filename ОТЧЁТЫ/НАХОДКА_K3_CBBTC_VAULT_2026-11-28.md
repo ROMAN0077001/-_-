@@ -1,11 +1,13 @@
 ---
 id: K3-CBBTC-VAULT
-status: NEEDS-MORE
+status: FP
 updated: 2026-11-28
 type: finding
 protocol: "K3 Capital — K3 cbBTC Vault (k3cbBTC), ERC-7540 epoch vault, Ethereum mainnet"
 class: "audit: ERC-7540 epoch mechanics + deployment transparency + trust model"
 session: "субагент, 2026-11-28"
+recheck: 2026-11-28 (crypto_lab/tmp/2026-11-28_k3_cbbtc_vault/recheck/)
+blocker: "снят 2026-11-28: доки отстают, код аудирован — beacon.impl = 0xa1E654a7 без изменений с блока 26 002 799 (2026-09-18T07:10:11Z), байткод 18 911/19 167 B совпал с tip-клоном (разница только CBOR auxdata), double-claim нет (Σ minted 1 399 118 124, Σ unclaimed 199 447 116 == Staging.balanceOf), claim сверх claimable ревертит"
 ---
 
 # НАХОДКА — K3 cbBTC Vault: аудит ERC-7540 вольта с $1.47M (14.03 cbBTC)
@@ -250,3 +252,77 @@ caller≠owner → isOperator(owner,caller) И controller==owner (чужой buc
 ## 11. Готовая строка для РЕЕСТР_НАХОДОК.md (реестр не редактировался)
 
 | K3-CBBTC-VAULT | K3 Capital cbBTC Vault (ERC-7540 epoch vault, Ethereum 0x009c02a7…3709, $1.47M/14.03 cbBTC, active) | аудит: ERC-7540 механика + верификация сорса + трасса активов | clean по 8 классам (очереди/claims, donation, settle, fee, reentrancy, sBOLD-аналог) + 1 код-находка | NEEDS-MORE | ОТЧЁТЫ/НАХОДКА_K3_CBBTC_VAULT_2026-11-28.md; crypto_lab/tmp/2026-11-28_k3_cbbtc_vault/ (dump/: impl_*.hex, proxy_events.json, claim_checks.json, live_state.json) | Шаг 0: живой impl 0xa1E654a7d819A71F97cA1B3E717b0BE5344cB4d4 = коммит 856de706 (KOP-217 virtual accounting, 2026-08-28; bytecode 18,911/19,167 байт совпадение), задокументированный 0xC7685290 = старый 46abe42 — доки не обновлены после апгрейда бикона 18.09.2026 (block 26,002,799, tx 0xe0f60bc0…); НАХОДКА: KOP-217 снял guard supply==0&&nav>0 (старый 46abe42 ревертил) — при пустом supply settle с nav>0 минтит floor(D/(nav+1))≈0 шейров и sweep'ом забирает депозит в smartAccount (тихая конфискация, live-состояние недостижимо сегодня: supply=1,398,894,251); чисто: double-claim (claimable=request−claimed, live сошлось: Staging-шейры 199,447,116 = unclaimed mint эп.17), donation (донат cbBTC→sweep в smartAccount, не в цену; totalAssets=учёт, не баланс), fee (нет on-chain), reentrancy, sBOLD-класс (нет пользовательского assets→shares по балансам); деньгами вольт не владеет: cbBTC=0 во всех 6 вольт-адресах, totalAssets=учёт оператора, физически: sweep→EOA 0x034d1E09 (7702 снят, сырой EOA)→ops-EOA 0xd11A33D9…2f7B→Aave v3 (закрыто 05.11)/Pendle PT-sUSDS-26NOV2026 (истекли 26.11, не отыграны)/хаб «Midnight» 0x471686c42792F93528B000beF54bC10E3aa2045f (1,453.65 cbBTC, касса K3, смешение фондов); owner=beacon owner=один EOA 0x349bB895…5504, апгрейд мгновенный без таймлока | 2026-11-28 |
+## 12. ПОВТОРНАЯ ПРОВЕРКА 2026-11-28 (блокер из реестра закрыт)
+
+Состояние на блоке **26 512 713** (2026-11-28T09:05:11Z, `eth_blockNumber`), read-only: `eth_call` / `eth_getCode` / `eth_getBlockByNumber` / Blockscout REST v2 / `cast storage`.
+
+### 12.1 Апгрейд: живой impl не менялся, «последний апгрейд» = 18.09.2026
+
+| Что | Значение | Откуда |
+|---|---|---|
+| EIP-1967 beacon-слот прокси `0x009c02a7…3709` | `0x…7b80bdb8f0777f52a6054a0e48afc15200b780b8` | `cast storage` слот `0xa3f0ad74…3d50` (полная 32-байт строка в `dump/slotprobe*`, значение = beacon) |
+| `beacon.implementation()` | `0xa1E654a7d819A71F97cA1B3E717b0BE5344cB4d4` | `dump/live_state.json` |
+| `beacon.owner()` | `0x349bB895dB64f74Ab9788693a16Ee03776195504` | там же |
+| Полная история `Upgraded` бикона | **2 события**: 25 680 513 (2026-08-04T09:00:35Z) → `0xc7685290…831a` (init) + `OwnershipTransferred`; 26 002 799 (**2026-09-18T07:10:11Z**) → `0xa1e654a7…b4d4` | Blockscout `/addresses/{beacon}/logs`, `next_page_params = null` → `dump/beacon_upgrade_logs.json` |
+
+Проверка полноты: REST вернул 3 лога и `next_page_params = null` — пагинации нет, значит после 26 002 799 апгрейдов не было; `eth_getLogs` на publicnode для старого окна отказывает (архив требует токена), поэтому опора на полный REST-список + живой `implementation()`.
+
+### 12.2 Байткод: живой код = публичный аудированный код (не «чужой» коммит)
+
+- Живой impl: **19 167 B**, keccak `0xf4d0c11d7afddfdbdb423cc3ac14e7f3c54cb84fb7b0cecf8f77e8bc0482ab85` (`dump/code_implLiveNow.hex`); задокументированный `0xC7685290`: 18 868 B, keccak `0x42163474…9d2b` — **другой код**.
+- Локальный билд tip-клона (`0dff3752` = upstream HEAD): `out/SmartAccountWrapper.sol/SmartAccountWrapper.json`, deployedBytecode 19 167 B → **совпадает 18 911 / 19 167 байт**; различаются ровно **64 байта**, все — внутри CBOR auxdata (две 32-байтные ipfs-меты: live `…082208fe6a28…`/`…c029be3d…` vs build `…f481c3eb…`/`…e6bd3b0a…`).
+- Компилятор совпадает: live CBOR tail `a264697066735822…64736f6c634300081e` → solc **0.8.30** (+commit.73712a01), optimizer 200 — как в `foundry.toml` и в артефакте.
+- Upstream не ушёл вперёд: GitHub API `K3-Capital/erc7540-wrapper` — tip `0dff3752` (2026-10-15T03:41:16Z), `pushed_at 2026-10-15T03:41:20Z`, новых коммитов нет; `git diff 856de706..HEAD -- src/` = 1 файл, +4/−1 строк **только в комментарии** `IEpochSettlementPreview.sol` ⟹ логика аудированного `856de706` == tip.
+- Независимо: Blockscout verified-source живого impl = `SmartAccountWrapper`, solc 0.8.30+73712a01, opt 200, verified 2026-09-23.
+- Storage-layout sanity (дизассемблер живого байткода, геттеры): `currentEpochId` = `SLOAD & 0xffffffffff` (offset 0), `frozenEpochId` = `SLOAD >> 40`, `staging` = `SLOAD >> 80` + address-mask `0xffff…ffff` — совпадает с порядком полей `src/EpochStagedERC7540Vault.sol:57-60`; сырой слот `0xd3ac…f200` = `0x000021636c226e113d7dd59da2987eaa7dabbe4159c7…0012` (Staging + epochId 18). Т.е. раскладка хранения тоже от аудированного сорса.
+- Доки: `deployments/1/0x009c02a7…/deployment.json` всё ещё указывает impl `0xC7685290` / коммит `46abe42`.
+
+**Вердикт шага 1: доки отстают — косметика.** Риск «на контракте код не из аудированного коммита» снят.
+
+### 12.3 ERC-7540 claims: симуляции + консервация (double-claim невозможен)
+
+Симуляции `eth_call` с `from = controller` на живом состоянии (`dump/step2_sims.json`), коды ошибок = селекторы из `SmartAccountWrapper.json`:
+
+| Вызов (from) | Результат |
+|---|---|
+| `deposit(200 000 000, C2, C2)` (C2) | OK → **199 447 116** шейров (`0x0be3524c`) — ровно minted ep17 |
+| `deposit(200 000 001, C2, C2)` (C2) | revert `0x44b791ff` = `SA__ExceedsClaimable(200 000 001, 200 000 000)` |
+| `mint(199 447 117, C2, C2)` (C2) | revert `SA__ExceedsClaimable(199 447 117, 199 447 116)` |
+| `mint(199 447 116, C2, C2)` (C2) | OK → **200 000 000** assets (ровно, без ceil-перебора в пользу клеймера) |
+| `deposit(200 000 000, C2, C2)` (посторонний `0x…9a001`) | revert `0x048fdb1f` = `SA__NotAuthorized` |
+| `claimableDepositRequest(18, C2)` | 0 — открытая эпоха не клеймится |
+| `deposit(1, C2, C2)` (C2) | OK, 0 шейров — самосписывание 1 сатоши своей заявки (self-only, вреда нет) |
+
+Консервация по всем 17 эпохам (`dump/step2b_invariants.json`, raw storage через `cast storage`):
+все эпохи `closed=1, settled=1`; **Σ minted = 1 399 118 124**, **Σ unclaimed = 199 447 116 == `Staging.balanceOf(shares)` = 199 447 116** — побайтовое равенство; ep16: `depositAssets[C2]=200 000 000`, `assetsClaimed=200 000 000`, `sharesClaimed=199 447 116` (закрыт полностью, указатель сдвинут → `claimable(16)=0`); ep17: `depositAssets[C2]=200 000 000`, claimed `0/0`.
+
+Граничные случаи класса:
+- **claim в той же tx, что request** — request попадает в `currentEpochId=18` (`requestDeposit` :263), claim читает только settled-эпоху: `_oldestDepositClaimEpoch` :712 возвращает 0, если эпоха не settled; `closeEpoch` :344 / `settleEpoch` :358 — `onlySmartAccount` ⟹ путь закрыт.
+- **«чужой requestId»** — `requestId == epochId` (per-epoch bucket, `_pullRequest`/`requestDeposit` :263-316), в claim-путях requestId вообще не параметр: `deposit(assets, receiver, controller)` :482, `mint(shares, receiver, controller)` :494; клейм-бакет привязан к `controller`, авторизация `_isAuthorized` :131 (controller | operator). Чужой бакет недоступен (симуляция → `SA__NotAuthorized`).
+- **двойное списание** — `_consumeDepositClaim` :550 (`assets == 0 → SA__ZeroAmount`, `assetsClaimed/sharesClaimed += x`) + `_advanceDepositEpoch` :726 при полном списании; повторный claim либо видит `claimable = request − claimed = 0`, либо `NoClaimableEpoch` (указатель уже на следующей/нулевой эпохе). Доказано кодом и живым ep16.
+
+State-override PoC (принудительно `assetsClaimed = full`) на публичных RPC **не работает**: publicnode/1rpc/drpc/flashbots игнорируют `stateDiff` (проверено — `claimableDepositRequest(17,C2)` остаётся 200 000 000), поэтому доказательство = код + живые клеймы.
+
+### 12.4 Экономика (числа)
+
+| Метрика | Значение |
+|---|---|
+| `totalAssets()` (= `activeAssets`, учёт) | **1 402 772 100** (14.02772100 cbBTC) |
+| `totalSupply()` | **1 398 894 251** (13.98894251 шейра) |
+| Цена шейра сейчас | **1.002772081590318866** cbBTC (было 1.0 на ep2–ep8) |
+| Эпох | 17, все closed+settled; `currentEpochId=18`, `frozenEpochId=0` |
+| Последняя эпоха ep17 | D = **200 000 000** (2 cbBTC), minted **199 447 116**, R = 0 |
+| Невыкуплено (весь клейм-объём) | ровно одна заявка: C2 ep17 = 2 cbBTC → 199 447 116 шейров |
+| cbBTC на 6 вольт-адресах (proxy/staging/impl/smartAccount/2 EOA) | **0** у всех — NAV остаётся учётной цифрой оператора |
+
+Динамика pps по эпохам (`dump/step3_economics.json`): 1.000000 (ep2–8) → 1.001456912 (ep9) → 1.001690313 (ep10) → 1.001740181 (ep11) → 1.002521054 (ep13) → 1.002772081 (ep15–16) → 1.002772081 (ep17); NAV-идентичность сейчас: `totalAssets = navSnapshot17 (1 202 772 100) + D17 (200 000 000)`.
+
+«Сверх нормы» получить нельзя: потолок = ровно заявка (200 000 000 / 199 447 116), +1 wei → revert. Если бы double-claim существовал, украсть можно было бы максимум **2 cbBTC** (единственные unclaimed; всё остальное закрыто), и потерял бы их C2 — других держателей с непогашенными клеймами нет.
+
+### 12.5 Что осталось
+
+1. KOP-217 guard (`supply==0 && nav>0`) — латентно, на живом supply 1.4B недостижимо (только операторский `settleEpoch`); fork-PoC не запускался.
+2. Trust-model: beacon owner/operator = один EOA `0x349bB895…5504`, апгрейд мгновенный; инвентарь K3 в Midnight `0x471686c4` — отдельная карточка `K3-MIDNIGHT-POS` (HOLD/NEEDS-MORE).
+3. ERC-20 cbBTC (blacklist/pause Coinbase) не проверялись.
+
+**Вердикт: FP** (внешний атакующий: нечего забирать; блокер реестра закрыт).
