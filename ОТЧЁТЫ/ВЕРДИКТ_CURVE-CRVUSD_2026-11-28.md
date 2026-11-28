@@ -1,10 +1,10 @@
 ---
 id: CURVE-CRVUSD
 title: "Curve crvUSD — LLAMMA: диапазоны p_oracle_up/down, active_band, price_oracle (live-обзор 9 рынков)"
-status: NEEDS-MORE
-severity: unproven (кандидат Medium только при подтверждении десинка полос/оракула)
+status: FP
+severity: none (FP: аномалии №2/№3 закрыты в раунде 2)
 updated: 2026-11-28
-blocker: "не проверено: price_oracle()/last_prices()/last_prices_timestamp() ревертят на живых AMM (деплой ≠ ABI v1 — вероятно LLAMMA v2), исходник не прочитан; семантика active_band в v2 не установлена, поэтому расхождение 'оракул вне полосы active_band' на рынках wstETH/WETH и пустые полосы x=y=0 на sfrxETH-рынках (0 и 4) НЕ квалифицированы. Scope Immunefi Curve живьём в этой сессии не перепроверен"
+blocker: "по sfrxETH v2 блокеров нет (FP с живыми числами, см. РАУНД 2). Открыто отдельной задачей: аномалия №1 — wstETH/WETH (price_oracle ниже p_oracle_down(active_band)), в раунде 2 не проверялась. Scope Immunefi для FP не требуется"
 chain: ethereum
 targets:
   - ControllerFactory 0xC9332fdCB1C491Dcc683bAe86Fe3cb70360738BC (n_collaterals=9)
@@ -96,3 +96,53 @@ sfrxETH v2 2.13 M (аномалии №2/№3). Нет PoC → impact не за�
 3. Доснять рынки 5–8 и полосы ±1..±2, проверить, где реально лежит ликвидность (bands_x/y по диапазону).
 4. Отдельно: выяснить, почему `price_oracle`/`last_prices` ревертят — если это прокси на v2 с иным ABI, все прошлые
    v1-выводы по crvUSD неприменимы.
+
+## РАУНД 2 (2026-11-28) — аномалии №2/№3 (sfrxETH v2): **FP**, состояние корректно для LLAMMA v2
+
+Block **26 512 407** (2026-11-28 08:03:47Z), только `eth_call`. Скрипты + сырые hex-ответы:
+`crypto_lab/tmp/hunt_20261128/CURVE-CRVUSD/round2/` (`s00`…`s18`), сводка — `round2/РАУНД2_ИТОГ.md`.
+
+### Р2.1 Аномалия №4 раунда 1 опровергнута
+`price_oracle()` **не ревертит**: `0x…68f1cf8fc3cdb88f23` = `1935885687220245925667` (1 935.885687).
+Ревертят только v1-геттеры `last_prices()` (0xc146bf94) и `last_prices_timestamp()` (0x6112c747) — селекторов нет
+в байткоде. Деплой верифицирован на Blockscout как `LLAMMA - crvUSD AMM`, vyper 0.3.9, `@author Curve.Fi 2020-2023`,
+т.е. **LLAMMA v2**; исходник — `round2/src_amm.vy` (1 723 строки), ABI — `round2/abi_amm.json`.
+
+### Р2.2 «−44.7%» = `get_p()` на пустой полосе, а не цена рынка
+Полоса `n` покрывает `[p_oracle_down(n), p_oracle_up(n)]`, цена падает с ростом `n`.
+`price_oracle` = 1 935.886 ∈ (`p_oracle_up(22)`=1 935.047, `p_oracle_up(21)`=1 954.4) → истинная полоса **21/22**;
+`active_band` = **−8** → дрейф **29–30 полос** (≈ −26% по цене). `bands_x=y=0` не только в −8: сплошной скан −20…30 (51 полоса, `round2/s03_amm_live.json`) — **0 ненулевых**,
+точечно 33/35 тоже 0; ликвидность начинается с полосы 36 (76.62 sfrxETH). При `x=y=0` `get_p()` возвращает середину
+диапазона полосы (2 589–2 616) → 1 070.86; на истинной полосе 22 было бы ≈ **1 957.1** (−45.3%).
+`active_band_with_skip()` = **−1032** = `n0 − MAX_SKIP_TICKS` — штатный сентинел «вниз до `min_band` ни одного x»
+(`src_amm.vy:629-631`), а не сломанное значение.
+
+### Р2.3 Рынок здоров (ветка «в» отпадает)
+`n_loans()` = 22, `total_debt()` = 2 131 711.90 crvUSD. Все 22 позиции — чистый залог (`x = 0`), полосы 36…240,
+Σ залога 1 801.860146 sfrxETH = **ровно** `sfrxETH.balanceOf(AMM)` (1 801.860145632155306845); в AMM **0 crvUSD**;
+`admin_fees_x/y` = 0/0. `users_to_liquidate()` = **`[]`**, health от **+21.46%** (user 0, debt 644 297) до +834%.
+Покрытие по оракулу 163.6% (3 488 195 crvUSD против 2 131 712), цена безубыточности рынка 1 183.06 (−38.9%).
+`AMM.withdraw(user0, 1e18)` из адреса Controller → `(0, 437599153462313807919)` — залог выводится полностью,
+средства не заперты. Ликвидация идёт через `AMM.withdraw` (band-local `_get_x`), `active_band` в ней не участвует.
+Bad debt нет, измеримых потерь нет.
+
+### Р2.4 Это штатное состояние v2
+Прямая цитата из верифицированного Controller (`src_ctrl.vy:426`): «Let's not rely on active_band corresponding to
+price_oracle: this will be not correct if we are in the area of empty bands». `_calculate_debt_n1` считает `n1`
+смещением от `active_band` с `p_oracle_up(active_band)` — множитель `p_base/p_o` и `+n0` взаимно компенсируются.
+Под расхождение заведён весь API: `active_band_with_skip()`, `can_skip_bands()`, `MAX_SKIP_TICKS=1024`,
+`repay(..., max_active_band)`. `active_band` двигает только `exchange` (`src_amm.vy:1125`), депозит — нет.
+
+### Р2.5 Ветка «б» (миграция) тоже отпадает
+ControllerFactory `0xC9332fdC…38BC`, `n_collaterals()` = 9: на sfrxETH два рынка — #0 старый (`total_debt` = 309 crvUSD)
+и **#4 этот** (`total_debt` = 2 131 716). Этот рынок действующий: последние tx Controller — `borrow_more`/`repay`
+2026-11-25/26.
+
+### Р2.6 Осталось неизвестным / не impact
+- `get_dy(0,1,1 000e18)` = 0.382 sfrxETH → 2 617.8 crvUSD/sfrxETH (на 5 M — 3 913) при оракуле 1 935.9:
+  котировки `exchange` считаются от устаревшей полосы; `get_dy(1,0,·)` = 0 (в AMM нет crvUSD). Рынок как swap-площадка
+  неработоспособен, но протокольные пути (`deposit_range`, `withdraw`, ликвидация) `exchange` не используют → потерь нет.
+  Не проверено: внешние контракты, читающие `controller.amm_price()` (= `get_p()`) как цену залога.
+- Момент, когда `active_band` ушёл на −8, неизвестен: публичный RPC без архива (`−32602 Archive requests require a
+  personal token`). Последний прямой `exchange` на AMM — 2026-06-09 (`0x1971d2f2…`, ~1 171 crvUSD/sfrxETH).
+- **Аномалия №1 (wstETH/WETH) в раунде 2 не перепроверялась** — отдельный рынок с непустыми полосами.
