@@ -16,7 +16,17 @@ valid bug class in general.
 **Subagents (user rule 2026-11-28):** any hunt with two or more targets runs as parallel subagents —
 one target (or two related ones) per subagent. The lead agent picks targets, hands each subagent the
 clone path, live address, bug class and a private work directory, then integrates the verdicts and
-updates the registry itself. See `AGENTS.md` §8 for the exact brief template.
+updates the registry itself. See `AGENTS.md` §8 for the exact brief template. A subagent that returns
+numbers must also leave the raw hex/json on disk: the lead re-runs the load-bearing call before the
+verdict enters the registry (this has caught two wrong verdicts in one day).
+
+**Historical events on free RPC (2026-11-28):** public endpoints cap `eth_getLogs` at ~100–1000 blocks,
+so factory `PoolCreated` / `RoleGranted` history looks unreachable. Do not conclude "needs paid archive
+RPC" — try in this order: (1) view enumeration on the factory (`pools(uint256)`, `poolsLength()`,
+`nextPoolIdx()`), which needs no logs at all; (2) transaction hashes from docs/changelog; (3) the
+cascade in `crypto_lab/logscan.mjs` (Blockscout v2 → Blockscout v1 chunks → Tenderly gateway → RPC
+chunks), which closed four targets that had been stuck on this for days. Four targets (PROPAMM, BOROS,
+SPECTRA, METRIC-V1) were blocked by this single cause; expect the same root behind a "log range" blocker.
 
 ## Non-negotiable rules
 
