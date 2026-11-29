@@ -1,10 +1,10 @@
 ---
 id: HYPERBRIDGE-TRON-IG2
-status: NEEDS-MORE
+status: DO-NOT-SEND
 severity: Medium-conditional (при mainnet-деплое tron-порта) / Low (evm dust)
-updated: 2026-11-27
+updated: 2026-11-29
 registry: ОТЧЁТЫ/РЕЕСТР_НАХОДОК.md
-blocker: tron IntentGatewayV2 задеплоен только на Nile TESTNET — живых денег нет; канал есть (Hyperbridge bounty, tiers $200/$2-5K/$5-15K/~$50K), но pre-mainnet скоуп не подтверждён
+blocker: нет живого mainnet-деплоя (29.11: indexer config-mainnet без tron, README — только Nile); триггер переоткрытия — анонс tron mainnet
 ---
 
 # НАХОДКА: Hyperbridge Tron-порт IntentGatewayV2 — расхождения аккаунтинга с EVM-портом (pre-mainnet review)
@@ -66,3 +66,14 @@ CallDispatcher `TA9XyBPuXL9ecXcLpcFV1g778fzstke2Eh`. Mainnet-tron деплой �
 - [Hyperbridge bounty tiers coverage (Binance Square, 15.05.2026)](https://www.binance.com/en-AE/square/post/05-15-2026-hyperbridge-323376816158802)
 - [Intent Gateway V2 announcement](https://blog.hyperbridge.network/intent-gateway-v2)
 - Локальные источники: `crypto_lab/contests/hyperbridge/evm/src/apps/intentsv2/*`, `…/evm/tron/contracts/apps/IntentGatewayV2.sol`, `…/tron/README.md` (Nile-адреса)
+
+## ДОДЕЛАНО 2026-11-29 — триггер всё ещё не сработал, статус DO-NOT-SEND
+
+Проверка по ветке `main` репозитория `polytope-labs/hyperbridge` (сегодня, read-only):
+
+- `evm/tron/.env.mainnet.example` **есть** — заготовка деплоя под mainnet (PARA_ID=3367, `NETWORK=mainnet`, fee-token USDT `TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t`, `SOLVER_SELECTION=false`, `PROTOCOL_FEE_BPS=0`). Это только шаблон: `PRIVATE_KEY=`/`ADMIN=`/`CONSENSUS_STATE=` пусты, `UNISWAP_V2=` пуст, каталога с mainnet-адресами деплоя в репозитории нет.
+- `sdk/packages/indexer/src/configs/config-mainnet.json` — **ни одного tron-ключа**, строки `728126428` нет. То есть mainnet-порт не заведён даже в индексатор.
+- Changelog индексера `2026-10-09-stop-indexing-optimism-gnosis-pharos-tron.md`: из testnet-конфига **удалён `tron-nile`** вместе с Optimism Sepolia и Pharos Atlantic. Индексация Tron вообще прекращена, не только mainnet.
+- `evm/tron/README.md` по-прежнему перечисляет контракты только с `nile.tronscan.org`; mainnet-раздел не появился.
+
+Вывод: живого Tron-деплоя IntentGatewayV2 нет, и признаков скорого запуска в коде тоже нет. Medium-условие («при mainnet-деньгах») не наступило → **DO-NOT-SEND**, а не NEEDS-MORE: держать цель в активной очереди нечего. Триггер переоткрытия — анонс mainnet-деплоя Tron у Hyperbridge либо появление `tron-mainnet` в `config-mainnet.json`; тогда §2 этого документа сразу превращается в готовый репорт (канал: Hyperbridge bounty / security@polytope-labs / GitHub advisory).
