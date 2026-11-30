@@ -17,6 +17,10 @@ crypto_lab/**/out/
 .env
 *.mnemonic
 *.keystore
+plugins/plugins.zip
+.DS_Store
+Thumbs.db
+*.pyc
 АУДИТ_2026-11-24/hf_aave_src_*/
 АУДИТ_2026-11-24/_web_cache/
 # junctions и внешние архивы (не трогать)

@@ -11,6 +11,12 @@
   мосты всегда + займ под пустые токены/эмиссия всегда.
 - Новые файлы, если категория не ясна — в `ВХОДЯЩИЕ/`; разбирать до конца сессии.
 
+## Быстрый старт (после клонирования)
+1. Node 22+ (`node --version`), Foundry отдельно (`E:/Tools/foundry` или `foundryup`).
+2. Зависимости лаборатории: `npm --prefix crypto_lab install`.
+3. Проверка живости: `node ИНСТРУМЕНТЫ/check_registry.mjs` → `PASS`; `node crypto_lab/fixtures/run_fixtures.mjs` → 10/10.
+4. Секреты не коммитим: `.env`, `wallet/`, keystore — уже в `.gitignore`.
+
 ## Что здесь
 
 ### Крипто-исследования

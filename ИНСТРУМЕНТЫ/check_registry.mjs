@@ -8,7 +8,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const REGISTRY = join(ROOT, 'ОТЧЁТЫ', 'РЕЕСТР_НАХОДОК.md');
 const SCAN_DIRS = ['ОТЧЁТЫ', 'WORKSPACE', 'AUDIT_2026-11-24', 'crypto_lab/tmp'];
 const ALLOWED_ROOT = new Set([
-  'AGENTS.md', 'README.md', 'ИНДЕКС.md', 'КОНВЕНЦИЯ.md', '.gitignore',
+  'AGENTS.md', 'README.md', 'ИНДЕКС.md', 'КОНВЕНЦИЯ.md', '.gitignore', '.gitattributes',
 ]);
 
 const problems = [];

@@ -1,0 +1,29 @@
+# Нормализация текста: единые LF в репозитории, CRLF только при checkout на Windows.
+* text=auto
+
+*.md   text eol=lf
+*.mjs  text eol=lf
+*.js   text eol=lf
+*.json text eol=lf
+*.yml  text eol=lf
+*.yaml text eol=lf
+*.sol  text eol=lf
+*.toml text eol=lf
+*.sh   text eol=lf
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+
+# Бинарные артефакты — без преобразований.
+*.zip  binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.pdf  binary
+*.woff binary
+*.woff2 binary
+*.keystore binary
+
+# Скрипты и данные лаборатории не считаем «документацией» в статистике GitHub.
+crypto_lab/** linguist-documentation
+ОТЧЁТЫ/** linguist-documentation
