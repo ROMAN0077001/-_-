@@ -1,6 +1,6 @@
 ---
 id: LOMBARD-CCIP-POOL
-status: NEEDS-MORE
+status: FP
 severity: none
 date: 2026-11-30
 class: bridge (CCIP token pool auth / rate limit / mint authority)
@@ -50,3 +50,14 @@ eth_call {to:POOL, data:0x*, from:0x1111…}             # releaseOrMint -> reve
 ```
 
 **Статус: NEEDS-MORE** (не отправлять; нет воспроизведения уязвимости).
+
+## Закрытие 2026-11-30 (главный агент, live)
+
+Пул найден: Chainlink `TokenAdminRegistry 1.5.0` `0xb22764f98dD05c789929716D677382Df22C05Cb6`,
+`getPool(LBTC 0x8236…4494)` → **`0x626BdEe51E85A127eb6A08ed79c68a4b7AC80b4A`** (`LombardTokenPool 2.1.0`,
+verified source). Live: router=`0x80226fc0…6f7D` (официальный CCIP), `i_bridge`=`0x451c…0A2D`,
+rate limiter Base жив (5e9), Arbitrum-селектор не поддержан; в контракте нет mint — движение токенов
+делает Lombard verifier, пул только валидирует CCIP-сообщение (`_validateReleaseOrMint`) и двигает
+существующие токены. Полные данные — `crypto_lab/tmp/hunt_20261130/LOMBARD-CCIP-POOL/LIVE_EVIDENCE.md`.
+
+**Статус: FP.** Не проверено: подписи RMN/offRamp (вне контракта пула).
